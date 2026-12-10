@@ -1,7 +1,25 @@
 {{ define "main" }}
+{{/* 課程總覽：依 data/nav.yaml 中 courses: true 的選單組自動產生，選單改了這裡就跟著改 */}}
 <nav class="breadcrumb"><a href="{{ "/" | relURL }}">首頁</a> › <span>{{ .Title }}</span></nav>
 <h1>{{ .Title }}</h1>
 <p class="intro">{{ .Description }}</p>
-{{ partial "course-cards.html" . }}
+{{ $prices := dict }}{{ range site.Data.courses }}{{ $prices = merge $prices (dict .url .price) }}{{ end }}
+{{ range site.Data.courses }}{{ if .featured }}
+<div class="cards courses"><a class="card featured" href="{{ .url }}">{{ with .badge }}<span class="badge">{{ . }}</span>{{ end }}<div class="icon">{{ .icon }}</div><h3>{{ .title }}</h3><p>{{ .desc }}</p><p class="aud"><b>適合：</b>{{ .audience }}</p><span class="more">看課程內容 →</span></a></div>
+{{ end }}{{ end }}
+<p class="vtoc">{{ range site.Data.nav.groups }}{{ if .courses }}<a class="tag" href="#c-{{ .title | urlize }}">{{ .title }}</a> {{ end }}{{ end }}</p>
+{{ range site.Data.nav.groups }}{{ if .courses }}
+<section class="csec" id="c-{{ .title | urlize }}"><h2>{{ .title }}</h2><div class="cards courses">
+{{ range .items }}
+  {{ $url := "" }}{{ $name := "" }}
+  {{ if reflect.IsMap . }}{{ $url = .url }}{{ $name = .name }}{{ else }}{{ $url = . }}{{ end }}
+  {{ if and (hasPrefix $url "/p/") (not (strings.Contains $url "#")) (not (strings.Contains $url "faq")) (not (strings.Contains $url "film-scoring")) }}
+  {{ with site.GetPage (strings.TrimSuffix ".html" (strings.TrimPrefix "/p/" $url)) | default (index (where site.Pages "RelPermalink" $url) 0) }}
+  <a class="card" href="{{ .RelPermalink }}"><h3>{{ $name | default .Title }}</h3><p>{{ .Description | plainify | truncate 70 }}</p>{{ with index $prices $url }}<p class="price">{{ . }}</p>{{ end }}<span class="more">看課程內容 →</span></a>
+  {{ end }}{{ end }}
+{{ end }}
+</div></section>
+{{ end }}{{ end }}
 <p class="note">※ 費用為每小時鐘點費，完整說明請見<a href="/p/learnmusic.html">課程種類與費用</a>。</p>
+<p><a class="btn" href="/p/learnmusic.html">看課程與費用</a> {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 諮詢</a>{{ end }}</p>
 {{ end }}

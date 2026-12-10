@@ -1,31 +1,44 @@
-# 主選單（6 大項，分組下拉）。items 可以是頁面網址（自動抓標題），或 {name, url}。
+# 主選單（分組下拉），也是 /courses/ 課程總覽的資料來源（courses: true 的組）。items 可以是頁面網址（自動抓標題），或 {name, url}；group 有 url 時為直接連結。
 groups:
-  - title: Film Scoring 留學
-    url: /p/film-scoring.html
-  - title: 關於我們
+  - title: 音樂理論
+    courses: true   # 這組課程也會自動出現在 /courses/ 課程總覽
     items:
-      - /p/blog-page_10.html
-      - { name: Facebook 粉絲專頁, url: "https://www.facebook.com/learnmusic.fans" }
-  - title: 課程與費用
-    items:
-      - { name: 課程總覽, url: "/courses/" }
-      - /p/film-scoring.html
-      - /p/learnmusic.html
       - /p/blog-page_19.html
       - /p/blog-page_7675.html
       - /p/blog-page_2330.html
       - /p/blog-page_12.html
-      - /p/blog-page.html
-      - /p/blog-page_44.html
-      - /p/blog-page_04.html
       - /p/blog-page_7.html
-      - /p/blog-page_27.html
+      - /p/blog-page_44.html
+  - title: 創作課程
+    courses: true   # 這組課程也會自動出現在 /courses/ 課程總覽
+    items:
+      - { name: Film Scoring 留學（主力課程）, url: "/p/film-scoring.html" }
+      - /p/blog-page.html
       - /p/blog-page_3640.html
       - /p/blog-page_26.html
       - /p/blog-page_6.html
+  - title: 樂器演奏
+    courses: true   # 這組課程也會自動出現在 /courses/ 課程總覽
+    items:
+      - /p/blog-page_27.html
+      - { name: 鋼琴主修師資, url: "/p/blog-page_10.html#鋼琴主修師資" }
+      - { name: 大提琴主修師資, url: "/p/blog-page_10.html#大提琴主修師資" }
+  - title: Film Scoring 留學
+    url: /p/film-scoring.html
+  - title: 升學輔導
+    courses: true   # 這組課程也會自動出現在 /courses/ 課程總覽
+    items:
+      - { name: 課程總覽, url: "/courses/" }
+      - /p/blog-page_04.html
       - /p/blog-page_1347.html
       - /p/blog-page_25.html
-  - title: 學習影片
+      - /p/faq.html
+      - /p/faq_21.html
+      - /p/faq_5.html
+      - { name: 文章分類, url: "/categories/" }
+      - { name: 所有文章, url: "/posts/" }
+      - { name: 搜尋文章, url: "/search/" }
+  - title: 音樂知識談
     items:
       - { name: 全部影片, url: "/videos/" }
       - { name: AI 音樂創作, url: "/videos/#ai" }
@@ -34,16 +47,12 @@ groups:
       - { name: 和聲、對位、配器與配樂, url: "/videos/#theory" }
   - title: 錄取成果
     url: /p/blog-page_4.html
-  - title: 升學 FAQ・文章
+  - title: 課程與費用
+    url: /p/learnmusic.html
+  - title: 關於與聯絡
     items:
-      - /p/faq.html
-      - /p/faq_21.html
-      - /p/faq_5.html
-      - { name: 文章分類, url: "/categories/" }
-      - { name: 所有文章, url: "/posts/" }
-      - { name: 搜尋文章, url: "/search/" }
-  - title: 報名與聯絡
-    items:
+      - /p/blog-page_10.html
+      - { name: Facebook 粉絲專頁, url: "https://www.facebook.com/learnmusic.fans" }
       - /p/blog-page_30.html
       - /p/blog-page_11.html
       - /p/blog-page_76.html

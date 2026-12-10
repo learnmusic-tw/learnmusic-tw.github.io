@@ -25,7 +25,7 @@ Kevin 的數位音樂作品 Youtube 播放清單：
 <https://www.youtube.com/playlist?list=PLoLJk2LkhzFPHZgazpf0nYgcUwmsnL8O3>  
   
 
-**升國小、國中、高中音樂班、大學音樂系之基礎樂理、視唱聽寫課程**：  
+<strong>升國小、國中、高中音樂班、大學音樂系之基礎樂理、視唱聽寫課程</strong>：  
   
 
 黃瓊慧 老師 (實體上課地點在台北市圓山、亦可提供遠距教學）
@@ -164,7 +164,7 @@ Gahl、西班牙加泰隆尼亞音樂院跟隨Lluis Claret、美國印第安納�
 Ensemble樂團成員。自2011年回台定居，加入胡乃元老師帶領的TC樂團。定期與Gunnar Berg Ensemble 巡迴於歐洲與亞洲之間。自2015年加入台灣絃樂團和台弦四重奏。現任教/
 光復國小、雙十國中、蔦松國中、麥寮高中、彰化高中、南投高中音樂班。  
 
-**學歷**：  
+<strong>學歷</strong>：  
 1986年
 就讀光復國小音樂班跟隨黃洪娟老師學習大提琴。
 
@@ -180,7 +180,7 @@ Foederkreis Muenchen獎學金，以優異成績於薩爾茲堡莫札特音樂院
 以優異成績在薩爾茲堡莫札特音樂院獲得碩士文憑，並以優異成績獲得奧地利駐外深造獎學金遠赴美國印第安那大學 Indiana University跟隨大師史塔克 Janos Starker。  
 2005年 12月:於美國印第安那大學大師史塔克 Janos Starker班上獲得 Performance Diploma演奏家文憑。  
 
-**大師班**：  
+<strong>大師班</strong>：  
 1998年
 赴克羅埃西雅參加
 Eleonare Schoenfeld大師班,並公開演奏柴可夫斯基洛可可大提琴變奏曲。
@@ -194,7 +194,7 @@ Violoncello(源自卡薩爾斯音樂節) B.
 Greenhaus大師班。  
 2003年6月經過篩選受邀赴美國洛杉磯參加 Piatigorsky Seminar會議,並公演巴哈第六號大提琴組曲。  
 
-**室內樂、樂團經歷**：  
+<strong>室內樂、樂團經歷</strong>：  
 2000-2006年
 擔任”Salzburg
 Aspekte new music Ensemble”薩爾茲堡觀點新音樂樂團擔任大提琴首席。  
@@ -213,7 +213,7 @@ Festival Orchestra Academy音樂節樂團演出。
 加入胡乃元帶領的TC樂團 。  
 自2015年加入台灣絃樂團。  
 
-**樂評**：
+<strong>樂評</strong>：
 
 2006年
 大師史塔克受訪美國音樂雜誌
@@ -221,7 +221,7 @@ Strings Magazine 8/9月刊中給予極高讚賞。
 2010年 3月
 12日受邀德國”Passauer Saiten” 帕紹之弦音樂節開幕音樂會,給予吉它、大提琴二重奏音樂會，隔日於德國帕紹報紙 Passauer Neue Presse樂評中獲得極高讚賞。  
 
-**教學經歷**：
+<strong>教學經歷</strong>：
 
 2006-2010年
 擔任薩爾茲堡Sinne

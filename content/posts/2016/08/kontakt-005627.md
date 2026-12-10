@@ -42,16 +42,16 @@ categories: ["數位音樂與編曲"]
   
 另外補充: 有時候在 pc 上安裝會有不明原因導致雖然已經顯示音色庫已經存在，卻無法顯示在 Kontakt 中，此時若是想要完全清除此安裝失敗的音色庫登錄檔，便需要以下步驟 :  
   
-If that wont help ( lets say library is not corrupted in any way from internet download) only thing left is to clean up **Windows registry**.  
+If that wont help ( lets say library is not corrupted in any way from internet download) only thing left is to clean up <strong>Windows registry</strong>.  
   
-During "**Lib Add**" Kontakt is checking each time what Lib Name is already installed not by looking at Player window - its going straight to registry.  
+During "<strong>Lib Add</strong>" Kontakt is checking each time what Lib Name is already installed not by looking at Player window - its going straight to registry.  
 If there is something over there with same name string , it will assume You want to add already existing entry and it will stop You.  
   
   
 1.Delete the registry key related to that library  
-**HKEY\_LOCAL\_MACHINE\SOFTWARE\Native Instruments\(LibName)**  
+<strong>HKEY\_LOCAL\_MACHINE\SOFTWARE\Native Instruments\(LibName)</strong>  
 2.Delete the from registry value related to that library  
-**HKEY\_LOCAL\_MACHINE\SOFTWARE\Native Instruments\Content**  
+<strong>HKEY\_LOCAL\_MACHINE\SOFTWARE\Native Instruments\Content</strong>  
   
 3.Delete the xml file related to that libary  
-**%Program Files%\Common Files\Native Instruments\Service Center**
+<strong>%Program Files%\Common Files\Native Instruments\Service Center</strong>

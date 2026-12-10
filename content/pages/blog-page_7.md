@@ -40,7 +40,7 @@ The Berklee Book of Jazz Harmony （作者：Joe Mulholland & Tom Hojnacki)
 <https://www.amazon.com/Berklee-Book-Harmony-Online-Audio/dp/0876391420>  
 <https://www.musiker.com.tw/MusicBook.asp?id=29650>
 
-**課程概要：**（上課時數依照學生的樂理能力而不同，約為 30 堂課）
+<strong>課程概要：</strong>（上課時數依照學生的樂理能力而不同，約為 30 堂課）
 
 1. 基礎樂理
 2. 大調和弦與和弦音階（chord scale)

@@ -5,21 +5,21 @@ lastmod: 2020-03-31T18:11:41.050-07:00
 url: "/p/faq_21.html"
 description: "申請國外學校音樂碩士班需要具有哪些能力證明？ 留學申請國外音樂碩士，主修科目最為重要，演奏碩士會要求有演奏錄音或錄影，作曲碩士則會要求有作品（主要可分器樂創作、與實驗電子音樂創作兩類），通常只要大學在學成績不差（GPA 在 4.0 以上為佳"
 ---
-- **申請國外學校音樂碩士班需要具有哪些能力證明？**
+- <strong>申請國外學校音樂碩士班需要具有哪些能力證明？</strong>
 
   
 留學申請國外音樂碩士，主修科目最為重要，演奏碩士會要求有演奏錄音或錄影，作曲碩士則會要求有作品（主要可分器樂創作、與實驗電子音樂創作兩類），通常只要大學在學成績不差（GPA 在 4.0 以上為佳），主修能力達到一定標準，TOEFL 事先達到標準 (ibt 要達到 100 為佳），申請到的機率很大，非科班大學畢業生則在音樂能力達到一定標準下，也有機會申請得到碩士班入學許可，但通常會被要求補修部分大學部的必修學分或參加考試測驗。主修科目不夠好的人，建議仍必須找老師學習，建議需要找留學歸國的老師學習，以任教音樂系為佳，一方面解決推薦信的問題，一方面可以獲得更多留學相關資訊。  
   
   
 
-- **申請美國的碩士班，英文需具備何種能力？**
+- <strong>申請美國的碩士班，英文需具備何種能力？</strong>
 
   
 申請國外學校時，GRE 或 TOEFL 的審核，跟音樂碩士班資格的審核是分開的。 GRE 或 TOEFL 會由學校不分科系統一審核，若 TOEFL 沒過，則會被要求去念該校附設的語言學校，GRE 沒過則會被要求修「補救課程」，修完後還是得再考，因為 GRE 在美國被視為進入研究所就讀的基本能力，有一些美國人自己也考不過，但近來已有許多學校目前已經取消 GRE 的要求。  
   
   
 
-- **申請美國學校的入學考試通常會包括哪些科目？**
+- <strong>申請美國學校的入學考試通常會包括哪些科目？</strong>
 
   
 關於音樂科目的準備，美國的學校會採取入學考試制度，儘管不影響是否能入學，但影響是否能畢業。沒通過者需要補修大學部學分，美國的學分費最便宜的地區，也至少台幣一萬五千起跳，通常會高達我列的這個數字的四倍以上，以中價位的南加大為例，每學分為 US＄1249 （台幣三萬五以上），每一個科目以兩學分記，就是七萬台幣。許多學校收費更在這個之上，因此留學生無不想盡辦法考過入學考。  
@@ -34,7 +34,7 @@ description: "申請國外學校音樂碩士班需要具有哪些能力證明？
   
   
 
-- **英美數位音樂、電影配樂相關的碩士學位有哪些學校可申請？有哪些能力要求？**
+- <strong>英美數位音樂、電影配樂相關的碩士學位有哪些學校可申請？有哪些能力要求？</strong>
 
   
 許多學生在問如何申請影視配樂相關的碩士、非音樂科班可否申請等，本中心也有一些學員正在準備明年度的影視配樂碩士班申請，因此特別列出一些相關學校的入學要求中，音樂相關的要求，提供給同學們做參考。另外，也列出歐美最有名的十間影視配樂學校之文章介紹。  
@@ -44,7 +44,7 @@ description: "申請國外學校音樂碩士班需要具有哪些能力證明？
 原則上，作品的要求都會需要有總譜，也至少要有一些作品包含真實樂器演奏錄音。因此在準備上，傳統的作曲理論、作曲技巧、樂器學的能例都不能少。此外，數位音樂的相關經驗也是需要的，但運用自動編曲、自動演奏的方式所做的數位音樂都行不通，因為要繳交樂譜，而不是靠剪輯素材的方式製作音樂。以下僅列美國的影視配樂相關碩士之入學音樂作品要求，其中教育部承認的碩士學位包括 MM、MA、MFA，其餘則非教育部承認的碩士學位：  
   
   
-**紐約大學：Scoring for Film and Multimedia (碩士文憑 MM)**  
+<strong>紐約大學：Scoring for Film and Multimedia (碩士文憑 MM)</strong>  
 http://steinhardt.nyu.edu/music/scoring  
   
 入學之音樂相關要求：  
@@ -63,7 +63,7 @@ http://steinhardt.nyu.edu/music/scoring
 <http://www.cheers.com.tw/article/article.action?id=5030292&page=1>  
   
   
-**哥倫比亞音樂院：Music Composition for the Screen  (碩士文憑 MFA)**  
+<strong>哥倫比亞音樂院：Music Composition for the Screen  (碩士文憑 MFA)</strong>  
 <http://www.colum.edu/admissions/requirements/graduate.html>  
   
 入學之音樂相關要求：  
@@ -73,7 +73,7 @@ http://steinhardt.nyu.edu/music/scoring
 4. 所有作品錄音，都必須同時繳交樂譜。  
   
   
-**西雅圖電影研究所：Master of Music for Film Composition (碩士文憑 MM)**  
+<strong>西雅圖電影研究所：Master of Music for Film Composition (碩士文憑 MM)</strong>  
 <http://seattlefilminstitute.com/graduate/mm/master-music-film-composition-application>  
   
 入學之音樂相關要求：  
@@ -84,7 +84,7 @@ http://steinhardt.nyu.edu/music/scoring
 這間學校網頁看起來不怎樣，音樂師資也列得很少，但有電影配樂的大師 Hummie Mann 擔任授課師資。  
   
   
-**北凱羅萊納大學電影音樂作曲碩士班: MFA program in Film Composition (碩士文憑 MFA)**  
+<strong>北凱羅萊納大學電影音樂作曲碩士班: MFA program in Film Composition (碩士文憑 MFA)</strong>  
 <http://www.uncsa.edu/filmmaking/prog_filmmusic.htm>  
   
 入學之音樂相關要求：  
@@ -95,12 +95,12 @@ http://steinhardt.nyu.edu/music/scoring
 此碩士學位是設在 Filmmaking 學院，非在音樂院底下。  
   
   
-**舊金山藝術學院視覺媒體與音樂製作碩士班: School of Music Production & Sound Design for Visual Media (碩士文憑 MFA)**  
+<strong>舊金山藝術學院視覺媒體與音樂製作碩士班: School of Music Production & Sound Design for Visual Media (碩士文憑 MFA)</strong>  
  http://www.academyart.edu/academics/music\_production  
 入學之音樂相關要求: (尚無資料)  
   
   
-**白克理 (Berklee) 音樂學院：Scoring for film, TV, and Video Games (一年期碩士文憑 MM），西班牙分校。**  
+<strong>白克理 (Berklee) 音樂學院：Scoring for film, TV, and Video Games (一年期碩士文憑 MM），西班牙分校。</strong>  
 https://www.berklee.edu/graduate/master-music-scoring-film-television-and-video-games  
 https://www.berklee.edu/sites/default/files/Graduate-Bulletin-14-15-Web.pdf  
 http://valencia.berklee.edu/admissions-berklee-valencia/#.tab\_how-to-apply  
@@ -124,7 +124,7 @@ http://music.usc.edu/admission/appreqs/scoring/
   
   
 
-- **流行音樂或配樂為何需要到國外念？國內的流行音樂相關系所與美國的流行音樂、配樂相關系所有何不同？**
+- <strong>流行音樂或配樂為何需要到國外念？國內的流行音樂相關系所與美國的流行音樂、配樂相關系所有何不同？</strong>
 
 以美國為例，由於地大物博，也是國際流行音樂的領頭者，且專業分工較細，加上系所的規模較大，因此學校的師資往往都能各有專精；國內的數位音樂、流行音樂、配樂等相關系所，則在師資聘任上非常混亂，脫不了人脈與人情，由於流行音樂師資若聘任「業界教師」，比較容易逃避學術圈對學歷要求的基本門檻（本科系碩士以上學歷才能具備講師資格），因此你會看到國內音樂系流行音樂相關的組別所聘任的專任師資，最高學歷有政治碩士、有美工專科畢業、也有傳播畢業的專任師資等，而這些人在業界並沒有特別高的名氣，很難不讓人聯想是特殊人脈關係而進入學界（因為國內已有不少在國外名校念流行音樂、數位音樂的碩士、博士回國，多半也都有豐富的業界經驗，學、經歷相當合適在此類科系任教，但音樂系找的專任師資，卻仍是學歷專長不符、業界經歷也很普通，便可推知箇中端倪），再加上國內的系所的規模都非常小，要針對一種專業聘任多種師資極端困難。故國內的流行音樂、數位音樂創作相關科系，在先天不良（系所規模小、師資不足）以及後天失調（聘任不當）的情況下，學生畢業僅能學到音樂製作上的皮毛，偏偏這類流行音樂相關科系又在南部居多，因此有名氣、有實力的兼任老師也很難有意願為了微薄的鐘點費而下鄉教學，導致課程內容無法專業化。  
   
@@ -133,7 +133,7 @@ http://music.usc.edu/admission/appreqs/scoring/
   
   
 
-- **非科班申請國外電影配樂、遊戲配樂相關碩士班所需要的準備時程為何？**
+- <strong>非科班申請國外電影配樂、遊戲配樂相關碩士班所需要的準備時程為何？</strong>
 
   
 
@@ -145,14 +145,14 @@ http://music.usc.edu/admission/appreqs/scoring/
 
 若學生即興能力已經不錯了，那麼便可以兩週上一次課（每次一小時），這樣也比最後一年一週上一次課來得好，因為音樂的東西是實做的經驗，需要一點時間讓自己將所學到的理論內化為自身的音樂能力。若學習者即興能力不佳，則現在開始學，每週上一次（每次一小時），兩年也可以有一些好作品出來，可以作為申請學校的準備。另一種折衷的方式是每次上一小時半，兩週上一次，可以節省交通時間，又不至於每次作業負擔太重。總之，創作或任何音樂相關能力，分散學習的效果會遠比密集學習更佳。
 
-- **Certificate、Diploma（文憑）與 Degree （學位）有何不同？是否該同時申請兩者？**
+- <strong>Certificate、Diploma（文憑）與 Degree （學位）有何不同？是否該同時申請兩者？</strong>
 
 Certificate 或 Diploma 非教育部所承認的學位，在申請上也通常沒有嚴格的限制，只要修完課程就可拿到 Certificate、Diploma，課程通常濃縮在一年以內，非科班的同學若經濟能力許可，且出國留學申請志在必得的情況下，建議兩者同時申請，通常念完了 Certificate 或Diploma 課程，再申請碩士班，成功的機率會大許多。國內有許多非科班轉演奏碩士的音樂家，便是透過這種管道，進入正統的音樂院碩士班。但若您只念 Certificate 或 Diploma，雖然可以學到東西，回台之後，卻很難進入大專或音樂班任教，因此建議不要只念 Certificate，因為在台灣還是非常重視學位的地方，唸完碩士會是最佳的選擇，教學、創作、演奏較能發展無礙。  
 (Film Scoring 的 Certificate 可參考 UCLA 的相關課程：<https://www.uclaextension.edu/pages/ProgramDetails.aspx?reg=CF513>）  
   
   
 
-- **LearnMusic 為 Film Scoring 碩士班留學申請者所規劃的課程內容為何？**
+- <strong>LearnMusic 為 Film Scoring 碩士班留學申請者所規劃的課程內容為何？</strong>
 
 考量碩士班申請者的學習效益以及需求，LearnMusic 為同學所設計的課程主要包含下列幾個部分（依照學生音樂能力，約需一年至兩年完成留學申請的作品準備工作）：
 
@@ -170,7 +170,7 @@ Certificate 或 Diploma 非教育部所承認的學位，在申請上也通常�
   
   
 
-- **國內非科班大學畢業，出國轉念音樂碩士的案例：**
+- <strong>國內非科班大學畢業，出國轉念音樂碩士的案例：</strong>
 
 台大大氣系出身的吳沛綾，為優秀的小提琴演奏者，2016 年申請上紐約大學(NYU) 電影配樂碩士班。  
   
@@ -197,6 +197,6 @@ Certificate 或 Diploma 非教育部所承認的學位，在申請上也通常�
 
 國內知名作曲家陳樹熙老師，念完台大外文系之後至維也納學習指揮與作曲並取得文憑，曾任台灣交響樂團副指揮與副團長、高雄市交響樂團團長、[台北市立交響樂團](http://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E4%BA%A4%E5%93%8D%E4%B9%90%E5%9B%A2 "台北市立交響樂團")副團長。現任台南藝術大學應用音樂系系主任。（ <http://appliedmusic.tnnua.edu.tw/releaseRedirect.do?unitID=186&pageID=7193> ）
 
-- **台灣的配樂工作環境而言，文憑很重要嗎？**（回覆網友的疑問）
+- <strong>台灣的配樂工作環境而言，文憑很重要嗎？</strong>（回覆網友的疑問）
 
 請參考這篇：[文憑對於台灣配樂的工作是否重要呢？](/2020/03/blog-post.html)

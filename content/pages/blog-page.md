@@ -14,7 +14,7 @@ description: "本中心提供升國高中音樂班、大學音樂系共同科目
   
 ### FAQ:
 
-**想更進一步瞭解音樂系理論作曲在學些什麼、理論作曲出路、理論作曲主修者該怎麼做生涯規劃，請參考這篇文章：**  
+<strong>想更進一步瞭解音樂系理論作曲在學些什麼、理論作曲出路、理論作曲主修者該怎麼做生涯規劃，請參考這篇文章：</strong>  
 [認識「理論作曲」主修](/2015/10/blog-post_10.html)  
   
 
@@ -46,7 +46,7 @@ Form in Tonal Music / Douglas Green （目前無中文翻譯，本中心課程�
 A Guide to Musical Analysis / Nicholas Cook  (本中心備有中文講義。）  
   
   
-**現代音樂：**Materials and Techniques of Twentieth-Century Music / Kostka  
+<strong>現代音樂：</strong>Materials and Techniques of Twentieth-Century Music / Kostka  
   
   
 ### 管弦樂法：

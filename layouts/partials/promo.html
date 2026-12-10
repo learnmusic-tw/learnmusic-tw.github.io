@@ -10,6 +10,7 @@
 {{ end }}
 </div>
 <div class="hero-dots">{{ range $i, $p := site.Data.promo }}<button type="button" aria-label="{{ .btn }}"{{ if eq $i 0 }} class="on"{{ end }}></button>{{ end }}</div>
+<p class="hero-since">1998 年成立・面授與遠距線上課程</p>
 <script>
 (function(){
   var s=document.querySelectorAll('.hero-slide'),d=document.querySelectorAll('.hero-dots button'),n=s.length,cur=Math.floor(Math.random()*n),t=null;

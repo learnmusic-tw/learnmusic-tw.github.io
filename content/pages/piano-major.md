@@ -47,7 +47,7 @@ description: "考國中、高中音樂班，大學音樂系與音樂碩士班（
 
 詳見[課程與費用](/p/learnmusic.html)。
 
-<a class="btn line-btn" href="https://lin.ee/XOWrNHg" rel="noopener">💬 LINE 諮詢鋼琴主修課程</a>
+<a class="btn line-btn" href="https://lin.ee/XOWrNHg" rel="noopener">💬 LINE 課程諮詢</a>
 
 ## 延伸閱讀
 

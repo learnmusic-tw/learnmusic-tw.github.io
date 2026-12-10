@@ -61,7 +61,7 @@ description: "考國內應用音樂、流行音樂、數位音樂碩士班與大
 
 詳見[課程與費用](/p/learnmusic.html)。
 
-<a class="btn line-btn" href="https://lin.ee/XOWrNHg" rel="noopener">💬 LINE 諮詢應用音樂課程</a>
+<a class="btn line-btn" href="https://lin.ee/XOWrNHg" rel="noopener">💬 LINE 課程諮詢</a>
 
 ## 延伸閱讀
 

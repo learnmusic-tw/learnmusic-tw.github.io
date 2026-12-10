@@ -7,7 +7,7 @@
     <h1>{{ .Title }}</h1>
     <p class="lead">{{ $d.lead }}</p>
     <ul class="fs-dur">{{ range $d.duration }}<li><b>{{ .who }}</b>{{ .time }}</li>{{ end }}</ul>
-    <p class="fs-btns">{{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 諮詢留學規劃</a>{{ end }} <a class="btn" href="/p/blog-page_30.html">預約升學面談</a></p>
+    <p class="fs-btns">{{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 課程諮詢</a>{{ end }} <a class="btn" href="/p/blog-page_30.html">預約升學面談</a></p>
   </header>
 
   <section class="fs-pillars">
@@ -26,12 +26,12 @@
   <p class="note">下方「各校申請要求」是過往整理，學校每年會調整，送件前請以官網最新公告為準。</p>
 
   <section class="cta"><p>想知道自己需要準備多久、適合哪些學校？用 LINE 問我們，會為你安排合適的老師。</p>
-  {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 諮詢</a>{{ end }} <a class="btn" href="/p/blog-page_30.html">預約升學面談</a></section>
+  {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 課程諮詢</a>{{ end }} <a class="btn" href="/p/blog-page_30.html">預約升學面談</a></section>
 
   <h2 id="fs-detail">完整課程內容與常見問題</h2>
   {{ if ge (len (findRE `<h[23]` .Content)) 3 }}<details class="toc"><summary>本段目錄</summary>{{ .TableOfContents }}</details>{{ end }}
   <div class="body">{{ .Content }}</div>
 </article>
 <section class="cta"><p>開始準備你的電影配樂作品集</p>
-  {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 諮詢</a>{{ end }} <a class="btn" href="/p/blog-page_30.html">課程報名＆預約面談</a> <a class="btn" href="/p/learnmusic.html">課程費用</a></section>
+  {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 課程諮詢</a>{{ end }} <a class="btn" href="/p/blog-page_30.html">課程報名＆預約面談</a> <a class="btn" href="/p/learnmusic.html">課程費用</a></section>
 {{ end }}

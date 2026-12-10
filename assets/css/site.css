@@ -220,3 +220,17 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .hero-glow{position:absolute;z-index:-2;right:6%;top:18%;width:42%;height:70%;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,rgba(255,196,110,.32),transparent 62%);mix-blend-mode:screen;animation:glowPulse 6s ease-in-out infinite}
 @keyframes glowPulse{0%,100%{opacity:.35}50%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.hero-glow{animation:none;opacity:.5}}
+/* videos */
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.content .vgrid{grid-template-columns:repeat(3,1fr)}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vthumb{position:relative;display:block;width:100%;padding:0;border:0;cursor:pointer;aspect-ratio:16/9;overflow:hidden;background:#000}
+.vthumb img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:transform .2s}
+.vthumb:hover img{transform:scale(1.04);opacity:1}
+.vthumb .play{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;background:rgba(139,30,63,.9);color:#fff;font-size:1.4rem;display:flex;align-items:center;justify-content:center}
+.vcard iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+.vt{padding:10px 12px;margin:0;font-size:.92rem;line-height:1.5;font-weight:500}
+.vno{display:inline-block;background:var(--gold);color:#2b1a0e;border-radius:4px;font-size:.75rem;padding:0 6px;margin-right:6px}
+.vsec{margin-top:28px}.vtoc{margin:10px 0 0}
+@media (max-width:1100px){.vgrid,.content .vgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.vgrid,.content .vgrid{grid-template-columns:1fr}}

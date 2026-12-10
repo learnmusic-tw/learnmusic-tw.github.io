@@ -1,0 +1,11 @@
+{{ define "main" }}
+<nav class="breadcrumb"><a href="{{ "/" | relURL }}">首頁</a> › <span>學習影片</span></nav>
+<h1>{{ .Title }}</h1>
+<div class="intro">{{ .Content }}</div>
+<p class="vtoc">{{ range site.Data.videos.topics }}<a class="tag" href="#{{ .id }}">{{ .title }}</a> {{ end }}</p>
+{{ range site.Data.videos.topics }}
+<section class="vsec" id="{{ .id }}"><h2>{{ .title }}</h2><p class="intro">{{ .desc }}</p>
+<div class="vgrid">{{ range .items }}{{ partial "video-card.html" . }}{{ end }}</div></section>
+{{ end }}
+{{ partial "video-js.html" . }}
+{{ end }}

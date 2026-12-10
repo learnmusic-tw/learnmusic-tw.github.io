@@ -1,9 +1,8 @@
-# 主選單（5 大項，分組下拉）。items 可以是頁面網址（自動抓標題），或 {name, url}。
+# 主選單（6 大項，分組下拉）。items 可以是頁面網址（自動抓標題），或 {name, url}。
 groups:
   - title: 關於我們
     items:
       - /p/blog-page_10.html
-      - /p/blog-page_55.html
       - { name: Facebook 粉絲專頁, url: "https://www.facebook.com/learnmusic.fans" }
   - title: 課程與費用
     items:
@@ -25,6 +24,13 @@ groups:
       - /p/blog-page_25.html
       - /p/film-scoring.html
       - /p/film-scoring_9.html
+  - title: 學習影片
+    items:
+      - { name: 全部影片, url: "/videos/" }
+      - { name: AI 音樂創作, url: "/videos/#ai" }
+      - { name: 虛擬歌手與數位音樂工具, url: "/videos/#tools" }
+      - { name: 遊戲與互動音樂, url: "/videos/#game" }
+      - { name: 和聲、對位、配器與配樂, url: "/videos/#theory" }
   - title: 錄取成果
     url: /p/blog-page_4.html
   - title: 升學 FAQ・文章

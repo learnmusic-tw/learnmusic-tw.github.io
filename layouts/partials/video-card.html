@@ -1,0 +1,3 @@
+<div class="vcard"><button type="button" class="vthumb" data-yt="{{ .id }}" aria-label="播放：{{ .title }}">
+  <img src="https://i.ytimg.com/vi/{{ .id }}/hqdefault.jpg" alt="{{ .title }}" width="480" height="360" loading="lazy" decoding="async"><span class="play">▶</span></button>
+  <p class="vt">{{ with .no }}<span class="vno">{{ . }}</span>{{ end }}{{ .title }}</p></div>

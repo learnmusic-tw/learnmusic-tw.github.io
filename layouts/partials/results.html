@@ -1,4 +1,5 @@
 <div class="stats">{{ range site.Data.results.stats }}<div><b>{{ .num }}</b><span>{{ .label }}</span></div>{{ end }}</div>
+<p class="note center small-note">一位學員錄取多所學校時分別計算。</p>
 <div class="cards results">
 {{ range site.Data.results.items }}
   <div class="card result"><h3>{{ .school }}</h3><p class="prog">{{ .program }}</p><p class="bg">學員背景：{{ .background }}</p></div>

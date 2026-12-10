@@ -330,3 +330,4 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .line-modal img{display:block;margin:10px auto;border:6px solid #06c755;border-radius:12px;background:#fff}
 .line-modal .lm-close{position:absolute;top:8px;right:12px;border:0;background:none;font-size:1.8rem;line-height:1;cursor:pointer;color:#777}
 .hero-since{font-size:.9rem;opacity:.85;letter-spacing:.08em;margin:0 0 12px}.hero-dots{margin-bottom:6px}
+.small-note{font-size:.85rem;color:var(--muted);margin:6px 0 16px}

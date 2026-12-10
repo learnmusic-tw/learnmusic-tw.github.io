@@ -2,10 +2,6 @@
 groups:
   - title: Film Scoring 留學
     url: /p/film-scoring.html
-  - title: 關於我們
-    items:
-      - /p/blog-page_10.html
-      - { name: Facebook 粉絲專頁, url: "https://www.facebook.com/learnmusic.fans" }
   - title: 創作課程
     items:
       - { name: Film Scoring 留學（主力課程）, url: "/p/film-scoring.html" }
@@ -13,16 +9,18 @@ groups:
       - /p/blog-page_3640.html
       - /p/blog-page_26.html
       - /p/blog-page_6.html
-      - /p/blog-page_7.html
-  - title: 升學課程
+  - title: 音樂理論
     items:
-      - { name: 課程總覽, url: "/courses/" }
-      - /p/learnmusic.html
       - /p/blog-page_19.html
       - /p/blog-page_7675.html
       - /p/blog-page_2330.html
       - /p/blog-page_12.html
+      - /p/blog-page_7.html
       - /p/blog-page_44.html
+  - title: 升學課程
+    items:
+      - { name: 課程總覽, url: "/courses/" }
+      - /p/learnmusic.html
       - /p/blog-page_04.html
       - /p/blog-page_1347.html
       - /p/blog-page_25.html
@@ -48,8 +46,10 @@ groups:
       - { name: 文章分類, url: "/categories/" }
       - { name: 所有文章, url: "/posts/" }
       - { name: 搜尋文章, url: "/search/" }
-  - title: 報名與聯絡
+  - title: 關於與聯絡
     items:
+      - /p/blog-page_10.html
+      - { name: Facebook 粉絲專頁, url: "https://www.facebook.com/learnmusic.fans" }
       - /p/blog-page_30.html
       - /p/blog-page_11.html
       - /p/blog-page_76.html

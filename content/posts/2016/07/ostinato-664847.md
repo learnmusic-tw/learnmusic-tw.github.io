@@ -5,6 +5,8 @@ lastmod: 2016-08-12T17:46:06.187-07:00
 url: "/2016/07/ostinato.html"
 tags: ["10 數位音樂創作與編曲學習"]
 blogger_id: "5039701125532664847"
+description: "史詩風格一直是歐美國家商用配樂很流行的一種音樂風格，一般而言都會需要用到 ostinato，若是 ostinato 要一個音一個音的鍵入，那麼會非常耗時間、耗眼力。以下這首筆者最近創作的史詩風格 demo 作品，開頭的小提琴 ostinat"
+categories: ["數位音樂與編曲"]
 ---
 史詩風格一直是歐美國家商用配樂很流行的一種音樂風格，一般而言都會需要用到 ostinato，若是 ostinato 要一個音一個音的鍵入，那麼會非常耗時間、耗眼力。以下這首筆者最近創作的史詩風格 demo 作品，開頭的小提琴 ostinato 就是使用這種專用的工具來完成，雖然 ostinato 很短的時候，不一定要用這種工具，但是若全曲都需要 ostinato ，則專用的 ostinato 可以幫作曲家省下不少時間。以下是筆者測試 vienna instrument pro 這套軟體的 ostinato 的功能所寫的一首曲子。開頭與接近結尾的小提琴 ostinato 便是使用 vienna instrument pro 的 ostinato 工具進行製作。  
   

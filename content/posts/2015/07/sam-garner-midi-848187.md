@@ -5,6 +5,8 @@ lastmod: 2016-02-06T09:40:11.572-08:00
 url: "/2015/07/sam-garner-midi.html"
 tags: ["04 數位音樂資訊", "10 數位音樂創作與編曲學習"]
 blogger_id: "567600900796848187"
+description: "此系列的教學主要集中在 epic style 風格的遊戲配樂之 MIDI 管弦樂配器方式，主要的概念在於 doubling, layering, humanize 三個核心，藉由樂器的八度或同度疊和(doubling)、不同音色的疊和(la"
+categories: ["數位音樂與編曲"]
 ---
 Sam Garner 的 MIDI 管弦樂影片教學
 

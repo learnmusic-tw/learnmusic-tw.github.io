@@ -5,6 +5,8 @@ lastmod: 2017-07-19T08:02:59.828-07:00
 url: "/2017/04/best-service-era-ii-vocal-codex.html"
 tags: ["10 數位音樂創作與編曲學習"]
 blogger_id: "6759828807093739789"
+description: "Era II Vocal Codex 是 Best Service 在 2016 年年底出品的人聲獨唱以及一些音景特效。這款人聲比較另我感到興趣的地方是其人聲的 legato 相較於其他的人聲獨唱音色庫，算是做得非常自然。相較之下，8dio"
+categories: ["數位音樂與編曲"]
 ---
 Era II - Vocal Codex 是 Best Service 在 2016 年年底出品的人聲獨唱以及一些音景特效。這款人聲比較另我感到興趣的地方是其人聲的 legato 相較於其他的人聲獨唱音色庫，算是做得非常自然。相較之下，8dio 的 Laurie 獨唱音色庫雖有民族式的唱腔之句子樣本，但有時難以控制其被觸發的是哪一個音色檔，且 Legato 設計得較不自然。Era II - Vocal Codex 則包含了四種不同唱腔與音域的人聲獨唱，其特色在於 legato 非常自然，且人聲可以拉得比較長，操作起來，可以用 modulation wheel 操控母音 A - E- I - O - U，至於不同的咬字則是使用 key switch 的功能來切換，兩者可相互合併使用，但仍有一些缺憾 :  
   

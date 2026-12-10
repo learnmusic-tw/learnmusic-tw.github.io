@@ -15,7 +15,8 @@
 | `layouts/`、`static/css/site.css` | 版型與樣式 |
 | `hugo.toml` | 網站名稱、描述、網址等設定 |
 | `_archive/blogger/` | 舊 Blogger 原始匯出資料（僅供參考，不要修改） |
-| `scripts/blogger_convert.py` | 當初從 Blogger 轉換的程式 |
+| `scripts/blogger_convert.py` | 當初從 Blogger 轉換的程式（**不要再執行**，會覆蓋之後所有修改） |
+| `layouts/partials/head-seo.html` | SEO 標題、描述、社群分享標籤、結構化資料（JSON-LD） |
 
 ## 常見工作
 
@@ -36,6 +37,10 @@ tags: ["02 非科班考音樂系所"]
 - 圖片放到 `static/images/2026/`，內文以 `![說明](/images/2026/xxx.jpg)` 引用。
 - YouTube 影片：`{{< youtube 影片ID >}}`。
 - 草稿：front matter 加 `draft: true`。
+- **SEO**：請填 `description:`（約 80–120 字摘要，會用於 Google 搜尋結果與社群分享）與 `categories:`（從下方分類擇一或多個）。
+- **分類**：`研究所升學`、`大學升學`、`留學申請`、`音樂理論`、`數位音樂與編曲`、`音樂生涯漫談`（分類頁介紹文字在 `content/categories/<分類>/_index.md`）。
+- **站內連結**：內文第一次提到課程名稱（和聲學、對位法、理論作曲…）時，請連到對應課程頁，例如 `[和聲學](/p/blog-page_7675.html)`。文章底部的「延伸閱讀」會依標籤與分類自動產生。
+- **小標**：段落標題請用 `### 標題`，超過 3 個小標的文章會自動產生「本文目錄」。
 
 ### 修改課程頁面
 直接編輯 `content/pages/` 下對應檔案。要把頁面放進選單，在 `data/nav.yaml` 加入它的網址（例如 `/p/learnmusic.html`）。

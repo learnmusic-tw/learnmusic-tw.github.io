@@ -5,6 +5,8 @@ lastmod: 2012-08-27T22:14:49.842-07:00
 url: "/2012/08/vienna-symphonic-orchestra.html"
 tags: ["04 數位音樂資訊"]
 blogger_id: "4053097165387402114"
+description: "玩過取樣軟體的人，便會知道 Vienna Symphonic Orchestra 系列的取樣音色，在弦樂器的模擬上，幾乎與真實無異，目前並無其他家廠商有辦法做到這樣逼真的程度。目前 Vienna 公司已經將 DVD 的產品改為下載的產品，因"
+categories: ["數位音樂與編曲"]
 ---
 玩過取樣軟體的人，便會知道 Vienna Symphonic Orchestra 系列的取樣音色，在弦樂器的模擬上，幾乎與真實無異，目前並無其他家廠商有辦法做到這樣逼真的程度。目前 Vienna 公司已經將 DVD 的產品改為下載的產品，因此當使用者擁有 Vienna Key 之後，將可以透過線上購買省去一大筆運費與關稅（雖然台灣政府說網路購物，超過 3000 台幣，消費者要自行申報 5%的貨物稅）。
 

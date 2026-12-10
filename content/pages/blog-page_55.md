@@ -3,6 +3,7 @@ title: "Learnmusic 音樂學習影片"
 date: 2025-10-25T10:39:00.000-07:00
 lastmod: 2026-03-02T07:48:00.499-08:00
 url: "/p/blog-page_55.html"
+description: "AI 衝擊下的作曲家新思維與進修之路 Learnmusic 音樂新舊知識談 01 Suno AI：你的即時共同作曲家？ Learnmusic 音樂新舊知識談 02 從 AI 新奇玩具到創作夥伴 Suno AI v5 與 Suno Studi"
 ---
 AI 衝擊下的作曲家新思維與進修之路
 

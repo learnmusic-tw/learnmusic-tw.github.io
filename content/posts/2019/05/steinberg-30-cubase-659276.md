@@ -5,6 +5,8 @@ lastmod: 2019-05-10T22:19:50.869-07:00
 url: "/2019/05/steinberg-30-cubase.html"
 tags: ["10 數位音樂創作與編曲學習"]
 blogger_id: "8471086503477659276"
+description: "Steinberg 公司目前正在 30 週年慶當中，因此有難不錯的優惠，Cubase Pro 10 專業版 279.5 歐元（原價 559 歐元），比平常的學生價還要便宜，但就不知道國內代理商有沒有提供這種價格？筆者為何推薦 Cubase "
+categories: ["數位音樂與編曲"]
 ---
 Steinberg 公司目前正在 [30 週年慶當中，因此有難不錯的優惠](https://new.steinberg.net/cubase/celebrate/?_sp=12626412-2447-48e9-a320-0e9eede8d8b4.1557285729784&fbclid=IwAR1vZcpQPIpI_XINNBNnCn_JtziEIM7XBrvwIgAKB3ag84D688knex-0SDI)，Cubase Pro 10 專業版 279.5 歐元（原價 559 歐元），比平常的學生價還要便宜，但就不知道國內代理商有沒有提供這種價格？筆者為何推薦 Cubase 呢，因為這大概是目前市面上唯一一款可以輸入和弦名稱就能幫你編寫四部和聲的音樂編曲軟體，此外其他功能也都一樣好。
 

@@ -3,9 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}｜{{ site.Title }}{{ end }}</title>
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary | plainify | truncate 150 }}{{ else }}{{ site.Params.description }}{{ end }}{{ end }}">
-<link rel="canonical" href="{{ .Permalink }}">
+{{ partial "head-seo.html" . }}
 <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
 </head>
@@ -21,6 +19,7 @@
     {{ range site.Data.nav.groups }}<div class="dd"><button>{{ .title }} ▾</button><div class="dd-menu">
       {{ range .items }}{{ with index $byURL . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
     </div></div>{{ end }}
+    <a href="{{ "/categories/" | relURL }}">文章分類</a>
     <a href="{{ "/posts/" | relURL }}">所有文章</a>
     <a href="{{ "/search/" | relURL }}">搜尋</a>
   </div></nav>

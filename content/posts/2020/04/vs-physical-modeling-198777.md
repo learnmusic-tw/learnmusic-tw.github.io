@@ -5,6 +5,8 @@ lastmod: 2020-05-30T19:37:29.759-07:00
 url: "/2020/04/vs-physical-modeling.html"
 tags: ["06 Learnmusic 私房筆記", "10 數位音樂創作與編曲學習"]
 blogger_id: "900744046064198777"
+description: "虛擬樂器這幾年似乎進步得非常快，除了取樣音色庫之外，依照樂器的發聲的原理，利用音響學結合「演算法」所設計的虛擬樂器也進步得非常驚人，此種合成法被稱為 physical modeling。Physical Modeling 的鍵盤樂器比較容易"
+categories: ["數位音樂與編曲", "音樂生涯漫談"]
 ---
 虛擬樂器這幾年似乎進步得非常快，除了取樣音色庫之外，依照樂器的發聲的原理，利用音響學結合「演算法」所設計的虛擬樂器也進步得非常驚人，此種合成法被稱為 physical modeling。Physical Modeling 的鍵盤樂器比較容易使用，因為不用太多即時參數控制，聲音就非常逼真，還可以作音響上的微調，可能比超過 100G 大小的 spitfire audio 的鋼琴音色庫還更逼真？  
   
@@ -91,7 +93,7 @@ blogger_id: "900744046064198777"
 {{< youtube s0a3tAZoHUg >}}
 
   
-4. 延伸的 MIDI 控制器：若陽春的 MIDI 鍵盤的控制紐、拉桿有限，可以考慮添購一些簡易的MIDI 控制器，例如 KorgNanoKontrol 2，可以作為音樂軟體如 cubase 的分軌音量控制器，也可以作為一般 MIDI CC 控制碼的控制器，兩種不同的模式可以透過 Korg Editor 來修改切換。請參考此影片的設定教學：  
+4. 延伸的 MIDI 控制器：若陽春的 MIDI 鍵盤的控制紐、拉桿有限，可以考慮添購一些簡易的MIDI 控制器，例如 KorgNanoKontrol 2，可以作為[音樂軟體](/p/blog-page_6.html)如 cubase 的分軌音量控制器，也可以作為一般 MIDI CC 控制碼的控制器，兩種不同的模式可以透過 Korg Editor 來修改切換。請參考此影片的設定教學：  
   
 
 {{< youtube zUjVFNzMt_s >}}

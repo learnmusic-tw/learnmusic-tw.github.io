@@ -3,6 +3,7 @@ title: "國外音樂院大學部留學申請準備課程"
 date: 2020-01-10T01:23:00.001-08:00
 lastmod: 2020-01-10T01:23:19.693-08:00
 url: "/p/film-scoring_9.html"
+description: "國外的音樂院、音樂系大學之應用音樂、音樂創作留學申請，依照各校的要求而有不同，傳統的音樂院需要不錯的演奏能力。然而，也有一些學校是走應用音樂相關的方向，其中，Berklee 音樂學院每年都會來台招生，可以直接在台灣面試。以 Berklee "
 ---
 國外的音樂院、音樂系大學之應用音樂、音樂創作留學申請，依照各校的要求而有不同，傳統的音樂院需要不錯的演奏能力。然而，也有一些學校是走應用音樂相關的方向，其中，Berklee 音樂學院每年都會來台招生，可以直接在台灣面試。以 Berklee 音樂院為例，面試的項目包含三部分來準備：樂器演奏、視唱聽音、基本的即興能力。以下是給學生們的建議：
 
@@ -28,7 +29,7 @@ Berklee 面試流程：
 
 <https://www.berklee.edu/admissions/undergraduate/auditionandinterview?utm_medium=social&utm_source=youtube&utm_campaign=bcm-ug-youtube-how-to-audition>
 
-**其他申請國外音樂院大學部之相關 FAQ：**
+### 其他申請國外音樂院大學部之相關 FAQ：
 
 出國留學哪一個時期 CP 值最高？學士、碩士、博士？
 

@@ -5,6 +5,8 @@ lastmod: 2016-02-06T09:39:47.040-08:00
 url: "/2015/07/cubase-midi.html"
 tags: ["04 數位音樂資訊", "10 數位音樂創作與編曲學習"]
 blogger_id: "3829599341123814335"
+description: "前些日子，學生詢問我要如何解決 Alesis 的 MIDI 主控鍵盤亂發 pitch bend 的訊息的問題。搜尋了資料，終於找到一個比較簡單的方法，直接可以在軟體中解決，亦即利用 Cubase 的 In Put Transformer 直"
+categories: ["數位音樂與編曲"]
 ---
 前些日子，學生詢問我要如何解決 Alesis 的 MIDI 主控鍵盤亂發 pitch bend 的訊息的問題。搜尋了資料，終於找到一個比較簡單的方法，直接可以在軟體中解決，亦即利用 Cubase 的 In Put Transformer 直接把 pitch bend 的直接過濾掉。此類硬體亂發 MIDI 訊息的現象，我自己也遇到過，但國內的廠商極少有硬體維修的服務，因此我自己的 M-audio Axiom Pro 也是一直擱著沒用，又回到使用有十年歷史的 MIDI 舊琴。我查過國外的相關討論，竟然各種廠牌都會發生這樣的問題，包括較貴的 Akai MPK 61 也有同樣的問題，但沒有人能提供真正的解決辦法，大概只能由原廠去做硬體處理吧。  
   

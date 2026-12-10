@@ -11,6 +11,7 @@ summaryLength = 80
 
 [taxonomies]
   tag = "tags"
+  category = "categories"
 
 [markup.goldmark.renderer]
   unsafe = true
@@ -18,7 +19,32 @@ summaryLength = 80
 [outputs]
   home = ["HTML", "RSS", "JSON"]
 
+[related]
+  includeNewer = true
+  threshold = 60
+  toLower = false
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "categories"
+    weight = 60
+  [[related.indices]]
+    name = "date"
+    weight = 10
+
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
+
+[sitemap]
+  changeFreq = "weekly"
+
 [params]
   description = "Learnmusic 音樂研究所考試輔導中心：非科班考音樂研究所、音樂系、留學申請、理論作曲、和聲、對位、曲式分析、數位音樂編曲課程。"
   facebook = "https://www.facebook.com/learnmusic.fans"
+  tagline = "非科班考音樂研究所・音樂系升學・留學申請輔導"
+  keywords = ["音樂研究所", "非科班考音樂研究所", "音樂系升學", "理論作曲", "和聲學", "對位法", "樂曲分析", "應用音樂", "數位音樂編曲", "電影配樂留學", "音樂碩士留學"]
+  image = "/images/blog/ef292ea0f9-image.png"
+  location = "新北市板橋區"
   oldBlog = "https://learnmusic-tw.blogspot.com/"

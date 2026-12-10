@@ -5,8 +5,10 @@ lastmod: 2016-10-15T10:27:15.227-07:00
 url: "/2016/09/8dio-majestica-laurie.html"
 tags: ["10 數位音樂創作與編曲學習"]
 blogger_id: "1559583907657592784"
+description: "目前筆者剛完成一首史詩風格的曲子（The 2nd Battle)，其中實驗了新購入的 8dio Majestica 大型管弦樂音色庫、以及之前所購買的 8dio Laurie 與 8dio Lacrimosa Epic Choir。筆者的新"
+categories: ["數位音樂與編曲"]
 ---
-目前筆者剛完成一首史詩風格的曲子（The 2nd Battle)，其中實驗了新購入的 8dio Majestica 大型管弦樂音色庫、以及之前所購買的 8dio Laurie 與 8dio Lacrimosa Epic Choir。筆者的新作品 The 2nd Battle 以及更早之前的作品 The 1st Battle 如下，其中 The 2nd Battle 也加入電吉他、及更多電子音樂的成分，並做了濾波器 cut off frequency 漸變的設計。就主要使用到的音色庫而言，The 2nd Battle 有使用了 8dio Majestica 音色，The 1st Battle 則無使用 8dio Majestica，但兩者都有使用 8dio Laurie 與 8dio Lacrimosa Epic Choir。  
+目前筆者剛完成一首史詩風格的曲子（The 2nd Battle)，其中實驗了新購入的 8dio Majestica 大型管弦樂音色庫、以及之前所購買的 8dio Laurie 與 8dio Lacrimosa Epic Choir。筆者的新作品 The 2nd Battle 以及更早之前的作品 The 1st Battle 如下，其中 The 2nd Battle 也加入電吉他、及更多[電子音樂](/p/blog-page_26.html)的成分，並做了濾波器 cut off frequency 漸變的設計。就主要使用到的音色庫而言，The 2nd Battle 有使用了 8dio Majestica 音色，The 1st Battle 則無使用 8dio Majestica，但兩者都有使用 8dio Laurie 與 8dio Lacrimosa Epic Choir。  
   
 The 2nd Battle (使用音色庫：8dio Majestica, 8dio Laurie, 8dio Lacrimosa Epic Choir, VSL solo violin, VSL brass 等)
 

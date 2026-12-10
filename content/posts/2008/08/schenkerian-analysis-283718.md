@@ -5,8 +5,10 @@ lastmod: 2011-08-18T04:32:32.106-07:00
 url: "/2008/08/schenkerian-analysis.html"
 tags: ["07 音樂理論雜談"]
 blogger_id: "10146834078283718"
+description: "應該使用 Harmony and Voice Leading 這本和聲學的人都會知道此書的理論基礎是在 Schenkerian Analysis 的理論上。然而若要真的研究這門學問，光是專有名詞的定義，就可能讓人昏頭轉向了，目前現有的中文書"
+categories: ["音樂理論"]
 ---
-應該使用 Harmony and Voice Leading 這本和聲學的人都會知道此書的理論基礎是在 Schenkerian Analysis 的理論上。然而若要真的研究這門學問，光是專有名詞的定義，就可能讓人昏頭轉向了，目前現有的中文書籍只有大陸人出的兩本，一本是翻譯著作 Free Composition，必須搭配原文的譜例才能使用，另一本是大陸學者自己寫的 「申克音樂分析」理論概要。  
+應該使用 Harmony and Voice Leading 這本[和聲學](/p/blog-page_7675.html)的人都會知道此書的理論基礎是在 Schenkerian Analysis 的理論上。然而若要真的研究這門學問，光是專有名詞的定義，就可能讓人昏頭轉向了，目前現有的中文書籍只有大陸人出的兩本，一本是翻譯著作 Free Composition，必須搭配原文的譜例才能使用，另一本是大陸學者自己寫的 「申克音樂分析」理論概要。  
   
 國外有幾個入門的網站，有清晰的宣克分析專有名詞介紹，列出來給大家參考：  
 <http://www.ltrc.mcmaster.ca/schenkeranalysis/>  

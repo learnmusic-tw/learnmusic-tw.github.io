@@ -172,3 +172,8 @@ for f in _g.glob(os.path.join(OUT, 'content/posts/**/*.md'), recursive=True):
                     break
     open(f, 'w').write(head + '\n---\n' + '\n'.join(lines))
 print('keyword links added:', nl)
+
+# --- Literal \*\*text\*\* typed inside Blogger's editor was meant as bold.
+for f in _g.glob(os.path.join(OUT, 'content/**/*.md'), recursive=True):
+    s = open(f).read(); s2 = re.sub(r'\\\*\\\*([^*\n]{1,80}?)\\\*\\\*', r'**\1**', s)
+    if s2 != s: open(f, 'w').write(s2)

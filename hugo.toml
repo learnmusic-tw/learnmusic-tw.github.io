@@ -34,8 +34,8 @@ summaryLength = 80
     weight = 10
 
 [markup.tableOfContents]
-  startLevel = 2
-  endLevel = 3
+  startLevel = 3
+  endLevel = 4
 
 [sitemap]
   changeFreq = "weekly"

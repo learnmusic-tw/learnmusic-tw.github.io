@@ -6,7 +6,7 @@ description: "Learnmusic 一般課程（音樂理論、樂器演奏、升學輔�
 ---
 <p class="callout">不確定適合哪一種？先用 <a href="https://lin.ee/XOWrNHg" rel="noopener">LINE</a> 問我們。<br>要準備<strong>應用音樂、理論作曲、Film Scoring</strong> 碩士班，請看<a href="/p/blog-page_30.html">音樂創作碩士班預備課程面談與諮詢</a>。</p>
 
-除了上述三種碩士班預備課程之外，其他課程（音樂理論、樂器演奏、考大學音樂系、數位音樂等）都以線上或電話諮詢為主。
+<strong>各類課程都可以透過 LINE 諮詢，我們會為你安排合適的老師</strong>，並透過 LINE 提供授課老師的聯絡方式。除了上述三種碩士班預備課程之外，其他課程（音樂理論、樂器演奏、考大學音樂系、數位音樂等）都以線上或電話諮詢為主。
 
 ## LINE 線上諮詢（建議）
 

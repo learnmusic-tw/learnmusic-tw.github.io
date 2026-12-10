@@ -5,7 +5,7 @@ lastmod: 2024-11-22T10:23:05.998-08:00
 url: "/p/blog-page_30.html"
 description: "線上問題諮詢 / 課程報名表： 報名流程： 1. 請先用 e mail 來信報名： 2. 跟我們以電子郵件確認過相關課程項目、內容、師資之後，再請您至下表填寫相關資訊，完成報名流程。（ 尚未透過電子郵件跟我們聯絡者，請勿填寫報名表 ） 預約"
 ---
-<p class="callout">不確定適合哪一種？先用 <a href="https://lin.ee/XOWrNHg" rel="noopener">LINE</a> 問我們。其他課程請看<a href="/p/consult.html">一般課程線上/電話諮詢</a>。</p>
+<p class="callout">各類課程都可以透過 <a href="https://lin.ee/XOWrNHg" rel="noopener">LINE</a> 諮詢，我們會為你安排合適的老師。其他課程請看<a href="/p/consult.html">一般課程線上/電話諮詢</a>。</p>
 
 面談適用於<strong>應用音樂、理論作曲、Film Scoring</strong> 三種碩士班的預備課程。其他課程的報名或問題，歡迎直接用 LINE 諮詢。
 

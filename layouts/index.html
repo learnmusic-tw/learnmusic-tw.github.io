@@ -1,5 +1,12 @@
 {{ define "main" }}
-<section class="hero-full" style="background-image:linear-gradient(90deg,rgba(8,12,30,.88) 0%,rgba(8,12,30,.6) 45%,rgba(8,12,30,.1) 75%),url('{{ "images/site/hero.jpg" | relURL }}?v=2')">
+<section class="hero-full" style="background-image:url('{{ "images/site/hero.jpg" | relURL }}?v=2')">
+  {{- if fileExists "static/video/hero.mp4" }}
+  <video class="hero-video" data-src="{{ "video/hero.mp4" | relURL }}?v=2" poster="{{ "images/site/hero.jpg" | relURL }}?v=2" muted loop playsinline preload="none" aria-hidden="true"></video>
+  {{- end }}
+  <div class="hero-shade" aria-hidden="true"></div>
+  <canvas class="fx-wave" aria-hidden="true"></canvas>
+  <div class="notes-layer hero-notes" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
   <div class="wrap">
     <p class="eyebrow">Learnmusic 音樂研究所考試輔導中心</p>
     <h1>{{ site.Params.heroTitle }}</h1>
@@ -8,7 +15,23 @@
   </div>
 </section>
 <section class="sec wrap"><h2 class="sec-t">學員錄取成果</h2><p class="sec-s">個別班學員回報的真實錄取紀錄，多數為非科班背景。</p>{{ partial "results.html" . }}</section>
-<section class="sec alt"><div class="wrap"><h2 class="sec-t">課程介紹</h2><p class="sec-s">由留美作曲博士、資深應用音樂作曲家親自授課，具多年大學音樂系教學經驗，支援面授與遠距線上。</p>{{ partial "course-cards.html" . }}</div></section>
+<section class="sec piano-sec" aria-labelledby="piano-t"><div class="notes-layer" aria-hidden="true"></div>
+  <div class="wrap piano-grid">
+    <div class="piano-copy">
+      <p class="eyebrow">互動體驗</p>
+      <h2 id="piano-t">彈一下，聽見和聲的力量</h2>
+      <p>拖曳可以旋轉鋼琴，點琴鍵就能彈奏；用電腦鍵盤 <kbd>A</kbd>～<kbd>K</kbd> 也能彈出一個八度。往下捲動，琴蓋會慢慢打開。</p>
+      <p>按下方按鈕，聽聽 <a href="/p/blog-page_7675.html">和聲學</a> 第一堂課就會學到的 I–IV–V–I 正格終止式。</p>
+      <p><button type="button" class="btn gold piano-cadence">▶ 播放 I–IV–V–I 終止式</button></p>
+    </div>
+    <div class="piano-stage" data-module="{{ "js/piano3d.js" | relURL }}?v=1">
+      <img class="piano-poster" src="{{ "images/site/piano3d.jpg" | relURL }}" alt="3D 三角鋼琴" width="1200" height="800" loading="lazy">
+      <button type="button" class="piano-load">▶ 載入 3D 鋼琴</button>
+      <span class="piano-hint">拖曳旋轉・點琴鍵彈奏</span>
+    </div>
+  </div>
+</section>
+<section class="sec alt has-notes"><div class="notes-layer" aria-hidden="true"></div><div class="wrap"><h2 class="sec-t">課程介紹</h2><p class="sec-s">由留美作曲博士、資深應用音樂作曲家親自授課，具多年大學音樂系教學經驗，支援面授與遠距線上。</p>{{ partial "course-cards.html" . }}</div></section>
 {{ $all := dict }}{{ range site.Data.videos.topics }}{{ range .items }}{{ $all = merge $all (dict .id .) }}{{ end }}{{ end }}
 <section class="sec wrap"><h2 class="sec-t">音樂知識談：最新影片</h2><p class="sec-s">「新舊音樂知識談」：數位音樂、AI 創作與作曲知識。</p>
 <div class="vgrid">{{ range site.Data.videos.latest }}{{ with index $all . }}{{ partial "video-card.html" . }}{{ end }}{{ end }}</div>
@@ -20,4 +43,5 @@
 <p class="center"><a class="btn ghost" href="/categories/">依主題瀏覽文章 →</a></p></section>
 <section class="sec cta-band"><div class="wrap"><h2>不確定自己適合哪種課程？</h2><p>告訴我們你的背景與目標，我們會幫你規劃最適合的準備方式。</p>
 <a class="btn gold" href="/p/blog-page_30.html">音樂創作碩士升學面談</a> {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 諮詢</a>{{ end }} <a class="btn fb-btn" href="{{ site.Params.facebook }}" rel="noopener">Facebook 粉絲專頁</a></div></section>
+{{ $fx := resources.Get "js/fx.js" | minify | fingerprint }}<script src="{{ $fx.RelPermalink }}" integrity="{{ $fx.Data.Integrity }}" defer></script>
 {{ end }}

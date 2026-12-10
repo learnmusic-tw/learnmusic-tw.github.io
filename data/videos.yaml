@@ -6,31 +6,31 @@ topics:
     title: AI 音樂創作
     desc: Suno、AIVA 等 AI 工具如何成為作曲的夥伴，以及作曲家在 AI 時代的新思維。
     items:
-      - { id: AVg8S-Zqid4, no: "03", title: "AI 音樂創作：AIVA 實用指南" }
-      - { id: plhEbSmSn9E, no: "02", title: "從 AI 新奇玩具到創作夥伴 Suno AI v5 與 Suno Studio" }
-      - { id: wwq6jisvWzo, no: "01", title: "Suno AI：你的即時共同作曲家？" }
-      - { id: Dq2s3JGsIp0, no: "", title: "AI 衝擊下的作曲家新思維與進修之路" }
+      - { id: AVg8S-Zqid4, ep: "03", title: "AI 音樂創作：AIVA 實用指南" }
+      - { id: plhEbSmSn9E, ep: "02", title: "從 AI 新奇玩具到創作夥伴 Suno AI v5 與 Suno Studio" }
+      - { id: wwq6jisvWzo, ep: "01", title: "Suno AI：你的即時共同作曲家？" }
+      - { id: Dq2s3JGsIp0, ep: "", title: "AI 衝擊下的作曲家新思維與進修之路" }
   - id: tools
     title: 虛擬歌手與數位音樂工具
     desc: Synthesizer V、ACE Studio 等 AI 歌聲合成，以及 MPE MIDI 鍵盤等新世代硬體。
     items:
-      - { id: D-66Mfe5w_k, no: "14", title: "ACE Studio：你 DAW 中的 AI 專屬歌手" }
-      - { id: b9TIKg5Nlko, no: "13", title: "機器裡的歌手：解析 Synthesizer V" }
-      - { id: XjMM5kRS2k0, no: "04", title: "MPE 與水平 After Touch 的 MIDI 鍵盤" }
+      - { id: D-66Mfe5w_k, ep: "14", title: "ACE Studio：你 DAW 中的 AI 專屬歌手" }
+      - { id: b9TIKg5Nlko, ep: "13", title: "機器裡的歌手：解析 Synthesizer V" }
+      - { id: XjMM5kRS2k0, ep: "04", title: "MPE 與水平 After Touch 的 MIDI 鍵盤" }
   - id: game
     title: 遊戲與互動音樂
     desc: 適應性音樂與遊戲音訊中介軟體 Wwise、FMOD 入門。
     items:
-      - { id: aYUbRXFvKR0, no: "11", title: "FMOD 與適應性音訊的藝術" }
-      - { id: 0t5VPzmPFE4, no: "10", title: "從 DAW 到動態：Wwise 入門介紹" }
-      - { id: _tqXipkjN9Y, no: "08", title: "製作適性音樂的最佳工具 FMOD vs Wwise" }
-      - { id: 8v5MtG_Z8J0, no: "06", title: "自動調整配樂：電玩遊戲的完美配樂" }
+      - { id: aYUbRXFvKR0, ep: "11", title: "FMOD 與適應性音訊的藝術" }
+      - { id: 0t5VPzmPFE4, ep: "10", title: "從 DAW 到動態：Wwise 入門介紹" }
+      - { id: _tqXipkjN9Y, ep: "08", title: "製作適性音樂的最佳工具 FMOD vs Wwise" }
+      - { id: 8v5MtG_Z8J0, ep: "06", title: "自動調整配樂：電玩遊戲的完美配樂" }
   - id: theory
     title: 和聲、對位、配器與配樂
     desc: 從古典和聲、對位、配器法到電影配樂的作曲基本功。
     items:
-      - { id: UxbpJ2cNJpY, no: "15", title: "配器法的科學：大腦如何聽見管弦樂" }
-      - { id: GsFbf-tqEgE, no: "12", title: "Peabody Conservatory 你的配樂家之路" }
-      - { id: 3SSK2MXJn7I, no: "09", title: "神奇的半音和聲進行公式" }
-      - { id: vGMt3sqt6tA, no: "07", title: "為何古典和聲仍主宰電影配樂？" }
-      - { id: TOdAnvDoDyw, no: "05", title: "對位法導論" }
+      - { id: UxbpJ2cNJpY, ep: "15", title: "配器法的科學：大腦如何聽見管弦樂" }
+      - { id: GsFbf-tqEgE, ep: "12", title: "Peabody Conservatory 你的配樂家之路" }
+      - { id: 3SSK2MXJn7I, ep: "09", title: "神奇的半音和聲進行公式" }
+      - { id: vGMt3sqt6tA, ep: "07", title: "為何古典和聲仍主宰電影配樂？" }
+      - { id: TOdAnvDoDyw, ep: "05", title: "對位法導論" }

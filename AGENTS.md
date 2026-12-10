@@ -14,6 +14,7 @@
 | `data/courses.yaml` | 首頁與「課程總覽」的課程卡片（圖示、說明、適合對象、價格） |
 | `data/videos.yaml` | 「學習影片」專區（/videos/）的主題與影片清單；`latest` 為首頁顯示的 4 支 |
 | `data/results.yaml` | 首頁「學員錄取成果」數字與卡片（新增錄取時放最上面） |
+| `data/filmscoring.yaml` | 主力課程 /p/film-scoring.html 上方區塊（作品集、時程、錄取學校人次、官網連結），版型 `layouts/_default/flagship.html` |
 | `hugo.toml` 的 `heroTitle`/`heroSub`/`line` | 首頁大標語、副標、LINE 官方帳號加好友網址 |
 | `static/images/` | 圖片（舊站圖片在 `static/images/blog/`） |
 | `layouts/`、`assets/css/site.css` | 版型與樣式 |
@@ -59,3 +60,10 @@ hugo server
 - 一律使用繁體中文（台灣用語）。
 - 課程費用、師資、聯絡方式等資訊變動時，請一併檢查首頁與 `content/pages/learnmusic.md`、`blog-page_7681.md`（聯絡與交通）。
 - 舊頁面「私人筆記」兩頁（`blog-page_15.md`、`blog-page_71.md`）未放入選單。
+
+
+## 定位與隱私規則
+
+- 主力課程是「Film Scoring 碩士班留學申請預備課程」（/p/film-scoring.html），只做電影配樂碩士，不含樂器演奏主修。主選單第一項、首頁主標與第一張課程卡都導向它。
+- 學員通常不希望被知道來這裡上課：網站上不放學員姓名、照片、可辨識的個案或署名作品，只用匿名的學校與人次統計。
+- Email 只能以圖片呈現，不可寫成文字或 mailto。

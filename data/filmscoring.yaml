@@ -1,0 +1,49 @@
+# Film Scoring 留學旗艦頁（/p/film-scoring.html）上方區塊的資料。
+# 學員隱私：只放匿名的學校統計，不放姓名、照片、可辨識的個案或署名作品。
+lead: "專為申請美國電影配樂、影視與遊戲配樂碩士班的同學設計，從和聲基礎一路帶到可以送件的作品集。不含樂器演奏主修。"
+duration:
+  - { who: "大學非音樂系", time: "約一年半至兩年" }
+  - { who: "音樂系非作曲主修（和聲能力不差）", time: "約一年" }
+pillars:
+  - icon: "🎼"
+    title: "作品集"
+    points:
+      - "配樂碩士班審查以作品為關鍵：需繳交樂譜與錄音"
+      - "通常要求至少一首真人演出；大型管弦樂可用數位 mock-up"
+      - "部分學校要求作品與影片同步（影片配樂）"
+      - "課程依序帶你完成：進階和聲 → 配樂風格寫作 → 電腦記譜 → 數位管弦樂製作"
+  - icon: "🎓"
+    title: "目標學校"
+    points:
+      - "依你的背景與作品風格，挑選適合的學校組合"
+      - "多數學校的托福門檻在 100 分上下，英文要提早規劃"
+      - "各校要求每年調整，送件前一律以官網最新公告為準"
+  - icon: "🗓️"
+    title: "輔導流程"
+    points:
+      - "先面談了解程度與目標學校，再排出個人時程"
+      - "每週一次（1 小時），或兩週一次（1.5～2 小時）"
+      - "分散學習比最後一年密集上課更能把理論內化成作品"
+timeline:
+  - { when: "入學前約兩年", what: "開始進階和聲學與鍵盤和聲，同時規劃托福準備" }
+  - { when: "和聲學約學到一半", what: "開始嘗試配樂創作與風格寫作" }
+  - { when: "入學前一年", what: "完成作品集：電腦記譜、數位管弦樂製作、混音，並安排真人演出錄音" }
+  - { when: "前一年 10 月初", what: "NYU 春季班（一月入學）送件截止" }
+  - { when: "前一年 12 月～1 月", what: "多數學校秋季班（八月入學）送件截止，秋季班獎學金機會也較多" }
+admits:
+  years: "106～112 學年"
+  total: 29
+  schools:
+    - { name: "紐約市立大學 Brooklyn College", program: "影視配樂碩士（MFA Media Scoring）", n: 9 }
+    - { name: "舊金山藝術大學 Academy of Art University", program: "電影配樂碩士", n: 5 }
+    - { name: "印第安納大學 Jacobs School of Music", program: "視覺媒體配樂碩士", n: 4 }
+    - { name: "北卡羅來納藝術大學 UNCSA", program: "電影音樂作曲碩士", n: 3 }
+    - { name: "哥倫比亞音樂院 Columbia College Chicago", program: "影視配樂碩士", n: 3 }
+    - { name: "紐約大學 NYU Steinhardt", program: "電影配樂碩士", n: 2 }
+    - { name: "西雅圖電影研究所 Seattle Film Institute", program: "電影配樂碩士", n: 2 }
+    - { name: "舊金山音樂院 SFCM", program: "科技與應用音樂作曲碩士", n: 1 }
+  note: "為保護學員隱私，不公開姓名與個人資料，僅列學校與人次。完整匿名紀錄見「錄取成果」。"
+links:
+  - { name: "NYU Steinhardt：MM Screen Scoring", url: "https://steinhardt.nyu.edu/degree/mm-music-theory-and-composition-screen-scoring" }
+  - { name: "Berklee（Valencia 校區）：MM Scoring for Film, Television and Video Games", url: "https://college.berklee.edu/graduate/master-music-scoring-film-television-and-video-games" }
+  - { name: "Peabody：Music for New Media", url: "https://peabody.jhu.edu/academics/instruments-areas-of-study/music-for-new-media/admissions-requirements" }

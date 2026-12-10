@@ -1,0 +1,37 @@
+{{ define "main" }}
+{{ $d := site.Data.filmscoring }}
+<nav class="breadcrumb"><a href="{{ "/" | relURL }}">首頁</a> › <span>Film Scoring 留學</span></nav>
+<article class="post flagship">
+  <header class="fs-hero">
+    <p class="eyebrow">本中心主力課程</p>
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ $d.lead }}</p>
+    <ul class="fs-dur">{{ range $d.duration }}<li><b>{{ .who }}</b>{{ .time }}</li>{{ end }}</ul>
+    <p class="fs-btns">{{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 諮詢留學規劃</a>{{ end }} <a class="btn" href="/p/blog-page_30.html">預約升學面談</a></p>
+  </header>
+
+  <section class="fs-pillars">
+  {{ range $d.pillars }}<div class="card"><div class="icon">{{ .icon }}</div><h3>{{ .title }}</h3><ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}
+  </section>
+
+  <h2 id="fs-timeline">準備時程（以秋季班入學為例）</h2>
+  <ol class="fs-timeline">{{ range $d.timeline }}<li><b>{{ .when }}</b><span>{{ .what }}</span></li>{{ end }}</ol>
+
+  <h2 id="fs-admits">學員錄取學校（{{ $d.admits.years }}，共 {{ $d.admits.total }} 人次）</h2>
+  <div class="fs-admits">{{ range $d.admits.schools }}<div class="fs-adm"><span class="n">{{ .n }}</span><div><b>{{ .name }}</b><small>{{ .program }}</small></div></div>{{ end }}</div>
+  <p class="note">{{ $d.admits.note }} <a href="/p/blog-page_4.html">看錄取成果 →</a></p>
+
+  <h2 id="fs-links">常見目標學校官網</h2>
+  <ul>{{ range $d.links }}<li><a href="{{ .url }}" rel="noopener" target="_blank">{{ .name }}</a></li>{{ end }}</ul>
+  <p class="note">下方「各校申請要求」是過往整理，學校每年會調整，送件前請以官網最新公告為準。</p>
+
+  <section class="cta"><p>想知道自己需要準備多久、適合哪些學校？</p>
+  {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 諮詢</a>{{ end }} <a class="btn" href="/p/blog-page_30.html">預約升學面談</a></section>
+
+  <h2 id="fs-detail">完整課程內容與常見問題</h2>
+  {{ if ge (len (findRE `<h[23]` .Content)) 3 }}<details class="toc"><summary>本段目錄</summary>{{ .TableOfContents }}</details>{{ end }}
+  <div class="body">{{ .Content }}</div>
+</article>
+<section class="cta"><p>開始準備你的電影配樂作品集</p>
+  {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 諮詢</a>{{ end }} <a class="btn" href="/p/blog-page_30.html">課程報名＆預約面談</a> <a class="btn" href="/p/learnmusic.html">課程費用</a></section>
+{{ end }}

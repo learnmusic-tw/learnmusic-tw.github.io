@@ -235,3 +235,29 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 @media (max-width:1100px){.vgrid,.content .vgrid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.vgrid,.content .vgrid{grid-template-columns:1fr}}
 .hero-video.ready~.hero-notes{display:none}
+/* ===== Film Scoring flagship page ===== */
+.fs-hero{background:linear-gradient(135deg,#0d1430,#3a1030);color:#fff;border-radius:16px;padding:28px 28px 22px;margin-bottom:24px}
+.fs-hero h1{color:#fff;margin:.1em 0 .3em}
+.fs-hero .eyebrow{color:var(--gold);font-weight:700;letter-spacing:.1em;font-size:.85rem;margin:0}
+.fs-hero .lead{font-size:1.05rem;opacity:.92}
+.fs-dur{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin:.6em 0}
+.fs-dur li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:6px 12px;font-size:.92rem}
+.fs-dur b{display:block;font-size:.78rem;opacity:.8;font-weight:500}
+.fs-btns{margin:.8em 0 0}
+.fs-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 10px}
+.fs-pillars ul{padding-left:1.1em;margin:.3em 0;font-size:.93rem}
+.fs-pillars li{margin:.25em 0}
+.fs-timeline{list-style:none;padding:0;border-left:3px solid var(--gold);margin:0 0 0 8px}
+.fs-timeline li{position:relative;padding:4px 0 12px 20px}
+.fs-timeline li::before{content:"";position:absolute;left:-9px;top:10px;width:14px;height:14px;border-radius:50%;background:var(--gold);border:3px solid #fff}
+.fs-timeline b{display:block;color:var(--accent-d)}
+.fs-admits{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.fs-adm{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.fs-adm .n{font-size:1.6rem;font-weight:700;color:var(--accent);min-width:2ch;text-align:center;font-family:"Noto Serif TC",serif}
+.fs-adm small{display:block;color:var(--muted)}
+.flagship .note{color:var(--muted);font-size:.88rem}
+.card.featured{grid-column:1/-1;border:2px solid var(--gold);background:linear-gradient(135deg,#fffaf0,#fff)}
+.card.featured .badge{align-self:flex-start;background:var(--gold);color:#3a2a00;font-size:.78rem;font-weight:700;border-radius:999px;padding:2px 10px}
+.videos-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#0d1430;color:#fff;border-radius:14px;padding:16px 20px;margin:18px 0}
+.videos-cta p{margin:0}
+@media (max-width:760px){.fs-pillars,.fs-admits{grid-template-columns:1fr}.fs-hero{padding:20px 16px}}

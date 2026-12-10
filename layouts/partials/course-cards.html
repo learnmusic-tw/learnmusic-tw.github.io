@@ -1,7 +1,7 @@
 <div class="cards courses">
 {{ range site.Data.courses }}
-  <a class="card" href="{{ .url }}">
-    <div class="icon">{{ .icon }}</div>
+  <a class="card{{ if .featured }} featured{{ end }}" href="{{ .url }}">
+    {{ with .badge }}<span class="badge">{{ . }}</span>{{ end }}<div class="icon">{{ .icon }}</div>
     <h3>{{ .title }}</h3>
     <p>{{ .desc }}</p>
     <p class="aud"><b>適合：</b>{{ .audience }}</p>

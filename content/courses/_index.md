@@ -1,5 +1,5 @@
 ---
 title: 課程總覽
-description: Learnmusic 課程總覽：研究所共同科目、理論作曲、數位音樂編曲、電影配樂留學、升大學音樂系、鋼琴彈奏與分析。
+description: Learnmusic 全部課程：音樂理論、創作課程（含 Film Scoring 電影配樂碩士留學申請預備）、樂器演奏、升學輔導。
 layout: courses
 ---

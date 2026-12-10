@@ -209,3 +209,4 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .videos-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#0d1430;color:#fff;border-radius:14px;padding:16px 20px;margin:18px 0}
 .videos-cta p{margin:0}
 @media (max-width:760px){.fs-pillars,.fs-admits{grid-template-columns:1fr}.fs-hero{padding:20px 16px}}
+.csec{margin-top:28px}

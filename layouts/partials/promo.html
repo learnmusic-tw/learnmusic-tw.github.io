@@ -1,25 +1,13 @@
 {{ with site.Data.promo }}
-<aside class="promo" aria-label="主力課程" aria-live="polite">
-  {{ range $i, $p := . }}
-  <div class="promo-card" data-i="{{ $i }}"{{ if ne $i 0 }} hidden{{ end }}>
-    <span class="promo-tag">{{ .tag }}</span>
-    <a class="promo-main" href="{{ .url }}"><span class="promo-icon">{{ .icon }}</span><b>{{ .title }}</b><span class="promo-text">{{ .text }}</span><span class="promo-more">看課程 →</span></a>
-    {{ with site.Params.line }}<a class="promo-line" href="{{ . }}" rel="noopener">💬 LINE 諮詢</a>{{ end }}
-  </div>
-  {{ end }}
-  <div class="promo-dots">{{ range $i, $p := . }}<button type="button" data-i="{{ $i }}" aria-label="{{ .title }}"></button>{{ end }}</div>
-</aside>
+<div class="promo-bg" aria-label="主力課程">
+  {{ range $i, $p := . }}<a class="promo-word{{ if eq $i 0 }} on{{ end }}" href="{{ .url }}" tabindex="-1"><span class="w">{{ .word }}</span><span class="s">{{ .sub }}</span></a>{{ end }}
+</div>
 <script>
 (function(){
-  var box=document.querySelector('.promo');if(!box)return;
-  var cards=box.querySelectorAll('.promo-card'),dots=box.querySelectorAll('.promo-dots button'),n=cards.length,cur=Math.floor(Math.random()*n),timer=null;
-  function show(i){cur=(i+n)%n;cards.forEach(function(c,k){c.hidden=k!==cur;});dots.forEach(function(d,k){d.classList.toggle('on',k===cur);});}
-  function start(){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;stop();timer=setInterval(function(){show(cur+1);},6000);}
-  function stop(){if(timer)clearInterval(timer);timer=null;}
-  dots.forEach(function(d,k){d.addEventListener('click',function(){show(k);start();});});
-  box.addEventListener('mouseenter',stop);box.addEventListener('mouseleave',start);
-  box.addEventListener('focusin',stop);box.addEventListener('focusout',start);
-  show(cur);start();
+  var w=document.querySelectorAll('.promo-bg .promo-word'),n=w.length,cur=Math.floor(Math.random()*n);
+  function show(i){cur=(i+n)%n;w.forEach(function(e,k){e.classList.toggle('on',k===cur);});}
+  show(cur);
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){show(cur+1);},6000);
 })();
 </script>
 {{ end }}

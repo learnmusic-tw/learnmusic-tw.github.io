@@ -1,16 +1,4 @@
-# 首頁主視覺右側的半透明宣傳卡（每次開首頁隨機一張，約 6 秒輪播）。
-- tag: 主力課程
-  icon: "🎬"
-  title: Film Scoring 碩士班留學申請預備
-  text: 從和聲到作品集，申請美國電影配樂、影視與遊戲配樂碩士。
-  url: /p/film-scoring.html
-- tag: 主力課程
-  icon: "🎹"
-  title: 鋼琴主修
-  text: 考音樂系、音樂碩士班鋼琴主修，由專業鋼琴師資一對一指導。
-  url: /p/blog-page_10.html#鋼琴主修師資
-- tag: 主力課程
-  icon: "🎧"
-  title: 應用音樂
-  text: 數位音樂、流行音樂與應用音樂創作，考大學與碩士班的升學準備。
-  url: /p/blog-page_25.html
+# 首頁主視覺背景上的半透明大字（主力課程），每次開首頁隨機起始，約 6 秒淡入淡出輪替。
+- { word: "Film Scoring", sub: "電影配樂碩士留學", url: /p/film-scoring.html }
+- { word: "鋼琴主修", sub: "Piano Major", url: "/p/blog-page_10.html#鋼琴主修師資" }
+- { word: "應用音樂", sub: "Applied Music", url: /p/blog-page_25.html }

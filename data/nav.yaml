@@ -27,6 +27,7 @@ groups:
   - title: 樂器演奏
     courses: true   # 這組課程也會自動出現在 /courses/ 課程總覽
     items:
+      - /p/piano-major.html
       - /p/blog-page_27.html
       - { name: 鋼琴主修師資, url: "/p/blog-page_10.html#鋼琴主修師資" }
       - { name: 大提琴主修師資, url: "/p/blog-page_10.html#大提琴主修師資" }

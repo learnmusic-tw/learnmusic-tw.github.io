@@ -1,4 +1,4 @@
 # 首頁主視覺背景上的半透明大字（主力課程），每次開首頁隨機起始，約 6 秒淡入淡出輪替。
 - { word: "Film Scoring", sub: "電影配樂碩士留學", url: /p/film-scoring.html }
-- { word: "鋼琴主修", sub: "Piano Major", url: "/p/blog-page_10.html#鋼琴主修師資" }
+- { word: "鋼琴主修", sub: "Piano Major", url: /p/piano-major.html }
 - { word: "應用音樂", sub: "Applied Music", url: /p/blog-page_25.html }

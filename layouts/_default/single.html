@@ -11,6 +11,11 @@
   <div class="body">{{ .Content }}</div>
   {{ if $isPost }}{{ with .Params.tags }}<p class="tags">標籤：{{ range . }}{{ with site.GetPage (printf "/tags/%s" .) }}<a class="tag" href="{{ .RelPermalink }}">{{ replaceRE `^\d+\s*` "" .Title }}</a> {{ end }}{{ end }}</p>{{ end }}{{ end }}
 </article>
+{{ with .Params.related_category }}{{ with site.GetPage (printf "/categories/%s" .) }}
+<section class="related"><h2>相關文章</h2><ul>
+  {{ range first 8 .Pages.ByDate.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+</ul><p><a href="{{ .RelPermalink }}">看全部「{{ .Title }}」文章 →</a></p></section>
+{{ end }}{{ end }}
 {{ $related := site.RegularPages.Related . | first 6 }}
 {{ with $related }}
 <section class="related"><h2>延伸閱讀</h2><ul>

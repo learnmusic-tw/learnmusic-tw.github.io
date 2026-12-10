@@ -43,7 +43,7 @@ tags: ["02 非科班考音樂系所"]
 - YouTube 影片：`{{< youtube 影片ID >}}`。
 - 草稿：front matter 加 `draft: true`。
 - **SEO**：請填 `description:`（約 80–120 字摘要，會用於 Google 搜尋結果與社群分享）與 `categories:`（從下方分類擇一或多個）。
-- **分類**：`研究所升學`、`大學升學`、`留學申請`、`音樂理論`、`數位音樂與編曲`、`音樂生涯漫談`（分類頁介紹文字在 `content/categories/<分類>/_index.md`）。
+- **分類**：`研究所升學`、`大學升學`、`留學申請`、`音樂理論`、`數位音樂與編曲`、`音樂生涯漫談`、`應用音樂升學`（分類頁介紹文字在 `content/categories/<分類>/_index.md`）。
 - **站內連結**：內文第一次提到課程名稱（和聲學、對位法、理論作曲…）時，請連到對應課程頁，例如 `[和聲學](/p/blog-page_7675.html)`。文章底部的「延伸閱讀」會依標籤與分類自動產生。
 - **小標**：段落標題請用 `## 標題`（次層用 `### `），不要跳過層級；超過 3 個小標會自動產生「本文目錄」。
 
@@ -69,3 +69,5 @@ hugo server
 - Email 只能以圖片呈現，不可寫成文字或 mailto。
 
 - 課程總覽 /courses/ 由 data/nav.yaml 中標了 `courses: true` 的選單組自動產生；新增課程時只要加進選單對應的組即可。
+
+- **應用音樂升學文章**：考國內應用音樂、流行音樂、數位音樂、音樂科技碩士班或大學部的文章，`categories:` 加上 `"應用音樂升學"`，就會自動出現在「升學輔導 › 應用音樂升學文章」（/categories/應用音樂升學/）以及 /p/applied-music.html 底部的「相關文章」（頁面 front matter 的 `related_category` 控制）。每年的考試整理只更新 /p/applied-music-exam.html（content/pages/applied-music-exam.md），內容須對照各校官方簡章並附連結。

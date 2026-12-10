@@ -6,7 +6,7 @@ url: "/2026/01/blog-post.html"
 tags: ["00 Learnmusic 升大學課程FAQ"]
 blogger_id: "8938548605521242968"
 description: "【升學指南】北藝大 IMPACT vs. 輔大應音：該如何選擇？ 許多熱愛音樂的同學常在「北藝大影像與配樂跨域學程（IMPACT/MIT）」與「輔大音樂系應用音樂組」之間猶豫不決。這兩所頂尖學府各有千秋，本中心資深輔導師資邱老師，針對兩校特"
-categories: ["大學升學"]
+categories: ["大學升學", "應用音樂升學"]
 ---
 ## 【升學指南】北藝大 IMPACT vs. 輔大應音：該如何選擇？
 

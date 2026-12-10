@@ -40,11 +40,13 @@ groups:
       - { name: 課程總覽, url: "/courses/" }
       - /p/blog-page_04.html
       - /p/applied-music.html
+      - /p/applied-music-exam.html
       - /p/blog-page_1347.html
       - /p/blog-page_25.html
       - /p/faq.html
       - /p/faq_21.html
       - /p/faq_5.html
+      - { name: 應用音樂升學文章, url: "/categories/應用音樂升學/" }
       - { name: 文章分類, url: "/categories/" }
       - { name: 所有文章, url: "/posts/" }
       - { name: 搜尋文章, url: "/search/" }

@@ -85,7 +85,7 @@ h1,h2,.brand,.sec-t,.hero-full h1,.card h3{font-family:"Noto Serif TC","Songti T
 .btn.gold{background:var(--gold);color:#2b1a0e}
 .btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
 .btn.ghost-light{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.8)}
-.hero-full{background-size:cover;background-position:center;color:#fff;padding:96px 0 88px}
+.hero-full{background-size:cover;background-position:right center;color:#fff;padding:96px 0 88px}
 .hero-full .eyebrow{color:var(--gold);font-weight:700;letter-spacing:.12em;margin:0}
 .hero-full h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.35;margin:.3em 0 .4em;max-width:780px}
 .hero-full .sub{font-size:1.1rem;max-width:640px;opacity:.95}
@@ -135,3 +135,5 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 }
 .btn.line-btn{background:#06c755;color:#fff}
 .btn.fb-btn{background:#1877f2;color:#fff}
+.hero-full{min-height:520px;display:flex;align-items:center;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+@media (max-width:860px){.hero-full{min-height:0;background-position:70% center}}

@@ -2,7 +2,7 @@
 <nav class="main-nav" id="main-nav" aria-label="主選單"><div class="wrap">
   <a href="{{ "/" | relURL }}">首頁</a>
   {{ range $i, $g := site.Data.nav.groups }}
-    {{ if $g.url }}<a href="{{ $g.url }}">{{ $g.title }}</a>
+    {{ if $g.url }}<a href="{{ $g.url }}"{{ if $g.cta }} class="nav-cta"{{ end }}>{{ $g.title }}</a>
     {{ else }}<div class="dd"><button type="button" aria-expanded="false" aria-controls="dd-{{ $i }}">{{ $g.title }} ▾</button><div class="dd-menu" id="dd-{{ $i }}">
       {{ range $g.items }}{{ if reflect.IsMap . }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ with index $byURL . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}{{ end }}
     </div></div>{{ end }}

@@ -47,13 +47,14 @@ groups:
       - { name: 和聲、對位、配器與配樂, url: "/videos/#theory" }
   - title: 錄取成果
     url: /p/blog-page_4.html
-  - title: 課程與費用
-    url: /p/learnmusic.html
-  - title: 關於與聯絡
+  - title: 關於我們
     items:
       - /p/blog-page_10.html
-      - { name: Facebook 粉絲專頁, url: "https://www.facebook.com/learnmusic.fans" }
-      - /p/blog-page_30.html
-      - /p/blog-page_11.html
+      - { name: 主力課程：Film Scoring 留學, url: "/p/film-scoring.html" }
+      - { name: 課程與費用, url: "/p/learnmusic.html" }
+      - { name: 課程總覽, url: "/courses/" }
       - /p/blog-page_76.html
-      - /p/blog-page_7681.html
+      - { name: Facebook 粉絲專頁, url: "https://www.facebook.com/learnmusic.fans" }
+  - title: 預約面談
+    url: /p/blog-page_30.html
+    cta: true   # 右側醒目按鈕；聯絡與交通、團體班報名方法放在頁尾

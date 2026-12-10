@@ -3,7 +3,7 @@ groups:
   - title: 關於我們
     items:
       - /p/blog-page_10.html
-      - { name: 主力課程：Film Scoring 留學, url: "/p/film-scoring.html" }
+      - { name: 主力課程 Film Scoring 留學, url: "/p/film-scoring.html" }
       - { name: 課程與費用, url: "/p/learnmusic.html" }
       - { name: 課程總覽, url: "/courses/" }
       - /p/blog-page_76.html

@@ -29,7 +29,7 @@ Berklee 面試流程：
 
 <https://www.berklee.edu/admissions/undergraduate/auditionandinterview?utm_medium=social&utm_source=youtube&utm_campaign=bcm-ug-youtube-how-to-audition>
 
-## 其他申請國外音樂院大學部之相關 FAQ：
+## 其他申請國外音樂院大學部之相關 FAQ
 
 出國留學哪一個時期 CP 值最高？學士、碩士、博士？
 

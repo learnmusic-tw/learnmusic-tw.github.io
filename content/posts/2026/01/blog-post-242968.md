@@ -88,7 +88,7 @@ categories: ["大學升學"]
 
   
 
-## 給學生與家長的建議：
+## 給學生與家長的建議
 
 1. <strong>想走「大師路線」（John Williams, Hildur Guðnadóttir）：推北藝大</strong>
 

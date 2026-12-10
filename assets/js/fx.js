@@ -103,6 +103,7 @@
         s.style.fontSize = (18 + Math.random() * 34) + 'px';
         s.style.animationDelay = (-Math.random() * 12) + 's'; s.style.animationDuration = (9 + Math.random() * 8) + 's';
         s.dataset.k = (Math.random() * .5 + .15).toFixed(2);
+        if (L.classList.contains('hero-notes')) { s.style.left = (45 + Math.random() * 50) + '%'; s.style.top = (35 + Math.random() * 55) + '%'; s.style.animationDuration = (6 + Math.random() * 6) + 's'; s.dataset.k = 0; }
         L.appendChild(s);
       }
     });

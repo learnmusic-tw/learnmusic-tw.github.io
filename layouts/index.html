@@ -10,7 +10,7 @@
 <section class="sec wrap"><h2 class="sec-t">學員錄取成果</h2><p class="sec-s">個別班學員回報的真實錄取紀錄，多數為非科班背景。</p>{{ partial "results.html" . }}</section>
 <section class="sec alt"><div class="wrap"><h2 class="sec-t">課程介紹</h2><p class="sec-s">由留美作曲博士、資深應用音樂作曲家親自授課，具多年大學音樂系教學經驗，支援面授與遠距線上。</p>{{ partial "course-cards.html" . }}</div></section>
 {{ $all := dict }}{{ range site.Data.videos.topics }}{{ range .items }}{{ $all = merge $all (dict .id .) }}{{ end }}{{ end }}
-<section class="sec wrap"><h2 class="sec-t">最新學習影片</h2><p class="sec-s">「音樂新舊知識談」：數位音樂、AI 創作與作曲知識。</p>
+<section class="sec wrap"><h2 class="sec-t">音樂知識談：最新影片</h2><p class="sec-s">「新舊音樂知識談」：數位音樂、AI 創作與作曲知識。</p>
 <div class="vgrid">{{ range site.Data.videos.latest }}{{ with index $all . }}{{ partial "video-card.html" . }}{{ end }}{{ end }}</div>
 <p class="center"><a class="btn ghost" href="/videos/">看全部影片 →</a></p>{{ partial "video-js.html" . }}</section>
 <section class="sec wrap"><h2 class="sec-t">最新文章</h2>

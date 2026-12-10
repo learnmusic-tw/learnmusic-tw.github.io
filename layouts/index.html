@@ -1,7 +1,7 @@
 {{ define "main" }}
 <section class="hero-full" style="background-image:url('{{ "images/site/hero.jpg" | relURL }}?v=2')">
   {{- if fileExists "static/video/hero.mp4" }}
-  <video class="hero-video" data-src="{{ "video/hero.mp4" | relURL }}?v=1" poster="{{ "images/site/hero.jpg" | relURL }}?v=2" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <video class="hero-video" data-src="{{ "video/hero.mp4" | relURL }}?v=2" poster="{{ "images/site/hero.jpg" | relURL }}?v=2" muted loop playsinline preload="none" aria-hidden="true"></video>
   {{- end }}
   <div class="hero-shade" aria-hidden="true"></div>
   <canvas class="fx-wave" aria-hidden="true"></canvas>

@@ -286,7 +286,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .promo-dots button{width:9px;height:9px;border-radius:50%;border:0;background:rgba(255,255,255,.45);padding:0;cursor:pointer}
 .promo-dots button.on{background:var(--gold);width:22px;border-radius:5px}
 @keyframes promoIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@media (min-width:1100px){.promo{position:absolute;right:20px;top:50%;transform:translateY(-50%);width:320px;margin:0}}
+@media (min-width:1100px){.hero-full>.wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:center}.hero-full>.wrap>*{grid-column:1}.hero-full>.wrap>.promo{grid-column:2;grid-row:1 / span 5;margin:0;max-width:none}}
 @media (prefers-reduced-motion:reduce){.promo-card{animation:none}}
 .main-nav .nav-social{display:flex;gap:6px;align-items:center;margin-left:8px}
 .main-nav a.nav-ico{display:inline-flex;align-items:center;justify-content:center;height:28px;min-width:28px;padding:0 8px;border-radius:999px;font-weight:800;font-size:.75rem;color:#fff}

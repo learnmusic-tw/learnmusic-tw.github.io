@@ -47,4 +47,8 @@ summaryLength = 80
   keywords = ["音樂研究所", "非科班考音樂研究所", "音樂系升學", "理論作曲", "和聲學", "對位法", "樂曲分析", "應用音樂", "數位音樂編曲", "電影配樂留學", "音樂碩士留學"]
   image = "/images/blog/ef292ea0f9-image.png"
   location = "新北市板橋區"
+  heroTitle = "非科班，也能考上音樂研究所與音樂系"
+  heroSub = "和聲・對位・樂曲分析・理論作曲・數位音樂編曲・電影配樂留學，2008 年起陪伴上百位學員圓夢。"
+  # LINE 官方帳號「加好友」網址（lin.ee/...）。留空時，底部按鈕改連到「聯絡與交通」頁。
+  line = ""
   oldBlog = "https://learnmusic-tw.blogspot.com/"

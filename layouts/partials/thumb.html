@@ -1,0 +1,4 @@
+{{- $img := "" -}}
+{{- with findRE `/images/blog/[^"' >]+` .Content 1 }}{{ $img = index . 0 }}{{ end -}}
+{{- if $img -}}<img src="{{ $img | relURL }}" alt="{{ .Title }}" loading="lazy">
+{{- else -}}<div class="thumb-ph"><span>{{ index (.Params.categories | default (slice "Learnmusic")) 0 }}</span></div>{{- end -}}

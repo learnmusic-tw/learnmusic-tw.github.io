@@ -1,0 +1,37 @@
+# 課程卡片（首頁與 /courses/ 使用）。價格請以「課程種類與費用」頁為準，修改時兩邊一起改。
+- icon: "🎼"
+  title: 研究所共同科目
+  desc: 和聲、對位、樂曲分析，非科班考音樂碩士班的核心科目。
+  audience: 非音樂系、跨領域考音樂研究所
+  price: 個別班 2500/hr，雙人班每人 1500/hr
+  url: /p/blog-page_19.html
+- icon: "✍️"
+  title: 理論作曲主修
+  desc: 進階和聲、對位、風格寫作與作品輔導，由留美作曲博士授課。
+  audience: 考作曲組研究所或大學
+  price: 個別班 2500/hr
+  url: /p/blog-page.html
+- icon: "🎧"
+  title: 數位音樂編曲・電子音樂
+  desc: 編曲、混音、音樂軟體與電子音樂主修準備。
+  audience: 應用音樂、數位音樂、電子音樂考生
+  price: 個別班 2500/hr，三人班每人 1100/hr 起
+  url: /p/blog-page_3640.html
+- icon: "🎬"
+  title: Film Scoring 留學準備
+  desc: 電影配樂碩士班作品集、樂理入學測驗與申請規劃。
+  audience: 申請美國電影配樂碩士班
+  price: 依課程規劃，詳見課程頁
+  url: /p/film-scoring.html
+- icon: "🏫"
+  title: 升大學音樂系・應用音樂
+  desc: 作曲、應用音樂主修、視唱聽寫與樂理。
+  audience: 高中生（含非音樂班）
+  price: 個別班 2500/hr；碩士級師資 1200/hr 起
+  url: /p/blog-page_25.html
+- icon: "🎹"
+  title: 鋼琴彈奏與分析
+  desc: 鋼琴主副修升學輔導，結合彈奏與樂曲分析。
+  audience: 鋼琴主副修考生、在職專班考生
+  price: 2000/hr
+  url: /p/blog-page_27.html

@@ -1,11 +1,19 @@
 {{ define "main" }}
-<section class="hero">
-  <h1>{{ site.Title }}</h1>
-  <p>{{ site.Params.description }}</p>
-  <p><a class="btn" href="/p/learnmusic.html">課程種類與費用</a> <a class="btn" href="/p/blog-page_30.html">課程報名＆預約面談諮詢</a></p>
+<section class="hero-full" style="background-image:linear-gradient(90deg,rgba(40,8,20,.88),rgba(90,18,41,.55)),url('{{ "images/site/hero.jpg" | relURL }}')">
+  <div class="wrap">
+    <p class="eyebrow">Learnmusic 音樂研究所考試輔導中心</p>
+    <h1>{{ site.Params.heroTitle }}</h1>
+    <p class="sub">{{ site.Params.heroSub }}</p>
+    <p><a class="btn gold" href="/p/blog-page_30.html">預約免費諮詢</a> <a class="btn ghost-light" href="/p/learnmusic.html">課程與費用</a></p>
+  </div>
 </section>
-<h2>最新文章</h2>
-{{ $p := .Paginate (where site.RegularPages "Section" "posts") }}
+<section class="sec wrap"><h2 class="sec-t">學員錄取成果</h2><p class="sec-s">個別班學員回報的真實錄取紀錄，多數為非科班背景。</p>{{ partial "results.html" . }}</section>
+<section class="sec alt"><div class="wrap"><h2 class="sec-t">課程介紹</h2><p class="sec-s">由大學音樂系教授、留美作曲與配樂博士親自授課，支援面授與遠距線上。</p>{{ partial "course-cards.html" . }}</div></section>
+<section class="sec wrap"><h2 class="sec-t">最新文章</h2>
+{{ $p := .Paginate (where site.RegularPages "Section" "posts") 9 }}
 {{ partial "postlist.html" $p.Pages }}
 {{ template "_internal/pagination.html" . }}
+<p class="center"><a class="btn ghost" href="/categories/">依主題瀏覽文章 →</a></p></section>
+<section class="sec cta-band"><div class="wrap"><h2>不確定自己適合哪種課程？</h2><p>告訴我們你的背景與目標，我們會幫你規劃最適合的準備方式。</p>
+<a class="btn gold" href="/p/blog-page_30.html">預約免費諮詢</a></div></section>
 {{ end }}

@@ -11,6 +11,9 @@
 | `content/pages/*.md` | 固定頁面（課程、師資、FAQ、報名、聯絡…） |
 | `data/nav.yaml` | 上方主選單（分組下拉） |
 | `data/sidebar.yaml` | 側欄的標籤分組與外部連結 |
+| `data/courses.yaml` | 首頁與「課程總覽」的課程卡片（圖示、說明、適合對象、價格） |
+| `data/results.yaml` | 首頁「學員錄取成果」數字與卡片（新增錄取時放最上面） |
+| `hugo.toml` 的 `heroTitle`/`heroSub`/`line` | 首頁大標語、副標、LINE 官方帳號加好友網址 |
 | `static/images/` | 圖片（舊站圖片在 `static/images/blog/`） |
 | `layouts/`、`static/css/site.css` | 版型與樣式 |
 | `hugo.toml` | 網站名稱、描述、網址等設定 |

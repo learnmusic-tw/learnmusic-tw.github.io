@@ -1,0 +1,12 @@
+<div class="cards courses">
+{{ range site.Data.courses }}
+  <a class="card" href="{{ .url }}">
+    <div class="icon">{{ .icon }}</div>
+    <h3>{{ .title }}</h3>
+    <p>{{ .desc }}</p>
+    <p class="aud"><b>適合：</b>{{ .audience }}</p>
+    <p class="price">{{ .price }}</p>
+    <span class="more">看課程內容 →</span>
+  </a>
+{{ end }}
+</div>

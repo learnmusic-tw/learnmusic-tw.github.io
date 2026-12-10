@@ -1,6 +1,8 @@
-<ul class="post-list">
+<ul class="post-cards">
 {{ range . }}
-  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <time>{{ .Date.Format "2006-01-02" }}</time>
-  <p>{{ .Summary | plainify | truncate 110 }}</p></li>
+  <li><a class="thumb" href="{{ .RelPermalink }}">{{ partial "thumb.html" . }}</a>
+  <div><a class="t" href="{{ .RelPermalink }}">{{ .Title }}</a>
+  <p class="m"><time>{{ .Date.Format "2006-01-02" }}</time>{{ with .Params.categories }} · {{ index . 0 }}{{ end }}</p>
+  <p>{{ .Description | default (.Summary | plainify) | truncate 90 }}</p></div></li>
 {{ end }}
 </ul>

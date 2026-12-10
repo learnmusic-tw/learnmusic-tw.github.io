@@ -1,0 +1,14 @@
+# 錄取成果卡片（取自「個別班學員錄取紀錄」頁）。新增時放在最上面。
+stats:
+  - { num: "150+", label: "筆錄取紀錄" }
+  - { num: "27+", label: "筆美國電影配樂碩士錄取" }
+  - { num: "2008", label: "年起專注音樂升學輔導" }
+items:
+  - { school: "國立台北藝術大學", program: "碩士在職專班 音樂專業教育師資組", background: "大學非科班・鋼琴演奏", year: "115" }
+  - { school: "輔仁大學音樂系", program: "應用音樂創作組", background: "非科班高中生", year: "115" }
+  - { school: "國立台南藝術大學", program: "應用音樂系", background: "非科班高中生", year: "115" }
+  - { school: "印第安納大學 Jacobs School of Music", program: "視覺媒體配樂碩士", background: "大學音樂系作曲主修", year: "112" }
+  - { school: "紐約市立大學 Brooklyn College", program: "影視配樂碩士", background: "大學音樂系", year: "112" }
+  - { school: "紐約大學 NYU", program: "電影配樂碩士", background: "大學非音樂系", year: "110" }
+  - { school: "哥倫比亞音樂院", program: "影視配樂碩士", background: "大學非音樂系", year: "110" }
+  - { school: "國立台北教育大學", program: "理論作曲組", background: "高中非音樂班", year: "114" }

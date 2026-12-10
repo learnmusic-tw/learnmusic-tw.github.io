@@ -1,0 +1,7 @@
+{{ define "main" }}
+<nav class="breadcrumb"><a href="{{ "/" | relURL }}">首頁</a> › <span>{{ .Title }}</span></nav>
+<h1>{{ .Title }}</h1>
+<p class="intro">{{ .Description }}</p>
+{{ partial "course-cards.html" . }}
+<p class="note">※ 費用為每小時鐘點費，完整說明請見<a href="/p/learnmusic.html">課程種類與費用</a>。</p>
+{{ end }}

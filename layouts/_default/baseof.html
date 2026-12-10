@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{ partial "head-seo.html" . }}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
 </head>
@@ -19,15 +21,21 @@
     {{ range site.Data.nav.groups }}<div class="dd"><button>{{ .title }} ▾</button><div class="dd-menu">
       {{ range .items }}{{ with index $byURL . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
     </div></div>{{ end }}
+    <a href="{{ "/courses/" | relURL }}">課程總覽</a>
     <a href="{{ "/categories/" | relURL }}">文章分類</a>
     <a href="{{ "/posts/" | relURL }}">所有文章</a>
     <a href="{{ "/search/" | relURL }}">搜尋</a>
   </div></nav>
 </header>
-<div class="wrap layout">
+{{ if .IsHome }}<main class="home">{{ block "main" . }}{{ end }}</main>
+{{ else }}<div class="wrap layout">
   <main class="content">{{ block "main" . }}{{ end }}</main>
   <aside class="sidebar">{{ partial "sidebar.html" . }}</aside>
-</div>
+</div>{{ end }}
 <footer class="site-footer"><div class="wrap">© {{ now.Year }} Learnmusic 音樂研究所考試輔導中心 · <a href="{{ site.Params.facebook }}">Facebook 粉絲團</a> · <a href="{{ "index.xml" | relURL }}">RSS</a></div></footer>
+<nav class="bottom-bar">
+  <a class="line" href="{{ with site.Params.line }}{{ . }}{{ else }}/p/blog-page_7681.html{{ end }}">💬 LINE 諮詢</a>
+  <a class="apply" href="/p/blog-page_30.html">📝 預約／報名</a>
+</nav>
 </body>
 </html>

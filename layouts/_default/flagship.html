@@ -18,7 +18,7 @@
   <ol class="fs-timeline">{{ range $d.timeline }}<li><b>{{ .when }}</b><span>{{ .what }}</span></li>{{ end }}</ol>
 
   <h2 id="fs-admits">學員錄取學校（{{ $d.admits.years }}，共 {{ $d.admits.total }} 人次）</h2>
-  <div class="fs-admits">{{ range $d.admits.schools }}<div class="fs-adm"><span class="n">{{ .n }}</span><div><b>{{ .name }}</b><small>{{ .program }}</small></div></div>{{ end }}</div>
+  <div class="fs-admits">{{ range $d.admits.schools }}<div class="fs-adm"><span class="n">{{ .count }}</span><div><b>{{ .name }}</b><small>{{ .program }}</small></div></div>{{ end }}</div>
   <p class="note">{{ $d.admits.note }} <a href="/p/blog-page_4.html">看錄取成果 →</a></p>
 
   <h2 id="fs-links">常見目標學校官網</h2>

@@ -34,14 +34,14 @@ admits:
   years: "106～112 學年"
   total: 29
   schools:
-    - { name: "紐約市立大學 Brooklyn College", program: "影視配樂碩士（MFA Media Scoring）", n: 9 }
-    - { name: "舊金山藝術大學 Academy of Art University", program: "電影配樂碩士", n: 5 }
-    - { name: "印第安納大學 Jacobs School of Music", program: "視覺媒體配樂碩士", n: 4 }
-    - { name: "北卡羅來納藝術大學 UNCSA", program: "電影音樂作曲碩士", n: 3 }
-    - { name: "哥倫比亞音樂院 Columbia College Chicago", program: "影視配樂碩士", n: 3 }
-    - { name: "紐約大學 NYU Steinhardt", program: "電影配樂碩士", n: 2 }
-    - { name: "西雅圖電影研究所 Seattle Film Institute", program: "電影配樂碩士", n: 2 }
-    - { name: "舊金山音樂院 SFCM", program: "科技與應用音樂作曲碩士", n: 1 }
+    - { name: "紐約市立大學 Brooklyn College", program: "影視配樂碩士（MFA Media Scoring）", count: 9 }
+    - { name: "舊金山藝術大學 Academy of Art University", program: "電影配樂碩士", count: 5 }
+    - { name: "印第安納大學 Jacobs School of Music", program: "視覺媒體配樂碩士", count: 4 }
+    - { name: "北卡羅來納藝術大學 UNCSA", program: "電影音樂作曲碩士", count: 3 }
+    - { name: "哥倫比亞音樂院 Columbia College Chicago", program: "影視配樂碩士", count: 3 }
+    - { name: "紐約大學 NYU Steinhardt", program: "電影配樂碩士", count: 2 }
+    - { name: "西雅圖電影研究所 Seattle Film Institute", program: "電影配樂碩士", count: 2 }
+    - { name: "舊金山音樂院 SFCM", program: "科技與應用音樂作曲碩士", count: 1 }
   note: "為保護學員隱私，不公開姓名與個人資料，僅列學校與人次。完整匿名紀錄見「錄取成果」。"
 links:
   - { name: "NYU Steinhardt：MM Screen Scoring", url: "https://steinhardt.nyu.edu/degree/mm-music-theory-and-composition-screen-scoring" }

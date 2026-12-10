@@ -1,0 +1,16 @@
+{{ define "main" }}
+<h1>搜尋文章</h1>
+<input id="q" class="search" placeholder="輸入關鍵字，例如：和聲、留學、北藝大" autofocus>
+<ul id="results" class="post-list"></ul>
+<script>
+fetch('{{ "index.json" | relURL }}').then(r=>r.json()).then(data=>{
+  const q=document.getElementById('q'), out=document.getElementById('results');
+  const run=()=>{const k=q.value.trim().toLowerCase(); out.innerHTML='';
+    if(!k) return;
+    data.filter(d=>(d.title+' '+d.summary+' '+(d.tags||[]).join(' ')).toLowerCase().includes(k)).slice(0,100)
+      .forEach(d=>{const li=document.createElement('li'); const a=document.createElement('a'); a.href=d.url; a.textContent=d.title;
+        const t=document.createElement('time'); t.textContent=' '+d.date; li.append(a,t); out.append(li);});};
+  q.addEventListener('input',run); const p=new URLSearchParams(location.search).get('q'); if(p){q.value=p;run();}
+});
+</script>
+{{ end }}

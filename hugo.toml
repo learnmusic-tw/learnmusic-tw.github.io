@@ -1,0 +1,24 @@
+baseURL = "https://example.github.io/"
+languageCode = "zh-TW"
+defaultContentLanguage = "zh-tw"
+title = "Learnmusic 音樂研究所考試輔導中心"
+enableRobotsTXT = true
+hasCJKLanguage = true
+summaryLength = 80
+
+[pagination]
+  pagerSize = 15
+
+[taxonomies]
+  tag = "tags"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  description = "Learnmusic 音樂研究所考試輔導中心：非科班考音樂研究所、音樂系、留學申請、理論作曲、和聲、對位、曲式分析、數位音樂編曲課程。"
+  facebook = "https://www.facebook.com/learnmusic.fans"
+  oldBlog = "https://learnmusic-tw.blogspot.com/"

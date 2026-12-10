@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>{{ site.Title }}</h1>
+  <p>{{ site.Params.description }}</p>
+  <p><a class="btn" href="/p/learnmusic.html">課程種類與費用</a> <a class="btn" href="/p/blog-page_30.html">課程報名＆預約面談諮詢</a></p>
+</section>
+<h2>最新文章</h2>
+{{ $p := .Paginate (where site.RegularPages "Section" "posts") }}
+{{ partial "postlist.html" $p.Pages }}
+{{ template "_internal/pagination.html" . }}
+{{ end }}

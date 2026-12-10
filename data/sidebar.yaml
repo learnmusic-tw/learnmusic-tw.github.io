@@ -1,0 +1,36 @@
+# 側欄標籤分組：與舊 Blogger 側欄相同。新增標籤時，把標籤名稱加到適當群組即可。
+groups:
+  - title: 音樂所升學考試相關文章
+    tags:
+      - 00 Learnmusic 升研究所課程 FAQ
+      - 01 音樂所考試參考書目
+      - 02 非科班考音樂系所
+      - 03 音樂所在職專班考試
+      - 04 音樂所考生心得分享
+      - 05 音樂所考試共同科目準備秘訣
+      - 06 音樂系所招生資訊
+      - 07 音樂理論雜談
+      - 08 音樂碩士班留學申請
+      - 09 音樂工作坊密集課程
+      - 10 數位音樂創作與編曲學習
+  - title: 音樂系升學考試相關文章
+    tags:
+      - 00 Learnmusic 升大學課程FAQ
+      - 00 Learnmusic 升學課程 FAQ
+  - title: 音樂創作與教學漫談
+    tags:
+      - 01 音樂教學甘苦談
+      - 02 音樂創作閒聊
+      - 03 音樂系的出路
+      - 04 數位音樂資訊
+      - 05 音樂會資訊
+      - 06 Learnmusic 私房筆記
+      - 06 音樂比賽資訊
+links:
+  - title: 音樂升學相關網站連結
+    items:
+      - { name: 大學入學歷史資料查詢, url: "https://www.cac.edu.tw/" }
+      - { name: 大學招生委員會聯合會, url: "https://www.jbcrc.edu.tw/" }
+      - { name: 大學術科考試委員會聯合會, url: "https://www.cape.edu.tw/" }
+      - { name: 全國學生音樂比賽網路系統, url: "https://web.arte.gov.tw/music/" }
+      - { name: Norton Music History Study Space, url: "https://wwnorton.com/" }

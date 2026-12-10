@@ -1,0 +1,9 @@
+<section class="box"><h3>LearnMusic 粉絲團</h3><a href="{{ site.Params.facebook }}">前往 Facebook 粉絲團 →</a></section>
+{{ range site.Data.sidebar.groups }}
+<section class="box"><h3>{{ .title }}</h3><ul>
+  {{ range .tags }}{{ with site.GetPage (printf "/tags/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="count">({{ len .Pages }})</span></li>{{ end }}{{ end }}
+</ul></section>
+{{ end }}
+{{ range site.Data.sidebar.links }}
+<section class="box"><h3>{{ .title }}</h3><ul>{{ range .items }}<li><a href="{{ .url }}" rel="noopener">{{ .name }}</a></li>{{ end }}</ul></section>
+{{ end }}

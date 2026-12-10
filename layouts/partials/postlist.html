@@ -1,0 +1,6 @@
+<ul class="post-list">
+{{ range . }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <time>{{ .Date.Format "2006-01-02" }}</time>
+  <p>{{ .Summary | plainify | truncate 110 }}</p></li>
+{{ end }}
+</ul>

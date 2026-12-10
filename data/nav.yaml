@@ -1,0 +1,44 @@
+# 主選單（分組下拉）。新增頁面時，把 /p/xxx.html 加到合適群組即可。
+groups:
+  - title: 關於 Learnmusic
+    items:
+      - /p/learnmusic.html
+      - /p/blog-page_10.html
+      - /p/blog-page_4.html
+      - /p/blog-page_55.html
+      - /p/fb.html
+  - title: 研究所升學課程
+    items:
+      - /p/blog-page_7675.html
+      - /p/blog-page_2330.html
+      - /p/blog-page_12.html
+      - /p/blog-page_19.html
+      - /p/blog-page.html
+      - /p/blog-page_44.html
+      - /p/blog-page_04.html
+      - /p/blog-page_7.html
+      - /p/blog-page_27.html
+  - title: 數位音樂與編曲
+    items:
+      - /p/blog-page_3640.html
+      - /p/blog-page_26.html
+      - /p/blog-page_6.html
+  - title: 升大學課程
+    items:
+      - /p/blog-page_1347.html
+      - /p/blog-page_25.html
+  - title: 留學申請
+    items:
+      - /p/film-scoring.html
+      - /p/film-scoring_9.html
+  - title: 升學 FAQ
+    items:
+      - /p/faq.html
+      - /p/faq_21.html
+      - /p/faq_5.html
+  - title: 報名與聯絡
+    items:
+      - /p/blog-page_30.html
+      - /p/blog-page_11.html
+      - /p/blog-page_76.html
+      - /p/blog-page_7681.html

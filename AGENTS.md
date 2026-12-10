@@ -1,0 +1,52 @@
+# Learnmusic 網站：AI agent 操作說明
+
+這是「Learnmusic 音樂研究所考試輔導中心」的官方網站，從 Blogger（learnmusic-tw.blogspot.com）搬遷而來。
+網站用 **Hugo** 產生靜態網頁，推送到 `main` 分支後，GitHub Actions 會自動建置並發佈到 GitHub Pages。
+
+## 目錄結構
+
+| 路徑 | 內容 |
+|---|---|
+| `content/posts/YYYY/MM/*.md` | 部落格文章（一篇一檔） |
+| `content/pages/*.md` | 固定頁面（課程、師資、FAQ、報名、聯絡…） |
+| `data/nav.yaml` | 上方主選單（分組下拉） |
+| `data/sidebar.yaml` | 側欄的標籤分組與外部連結 |
+| `static/images/` | 圖片（舊站圖片在 `static/images/blog/`） |
+| `layouts/`、`static/css/site.css` | 版型與樣式 |
+| `hugo.toml` | 網站名稱、描述、網址等設定 |
+| `_archive/blogger/` | 舊 Blogger 原始匯出資料（僅供參考，不要修改） |
+| `scripts/blogger_convert.py` | 當初從 Blogger 轉換的程式 |
+
+## 常見工作
+
+### 新增文章
+建立 `content/posts/2026/12/my-slug.md`：
+
+```markdown
+---
+title: "文章標題"
+date: 2026-12-10T10:00:00+08:00
+tags: ["02 非科班考音樂系所"]
+---
+內文（Markdown）。
+```
+
+- 標籤請優先沿用 `data/sidebar.yaml` 中既有的標籤名稱（含前面的編號），才會出現在側欄。
+- 新文章不需要 `url:`；舊文章的 `url:` 是為了保留 Blogger 舊網址，**不要更改**。
+- 圖片放到 `static/images/2026/`，內文以 `![說明](/images/2026/xxx.jpg)` 引用。
+- YouTube 影片：`{{< youtube 影片ID >}}`。
+- 草稿：front matter 加 `draft: true`。
+
+### 修改課程頁面
+直接編輯 `content/pages/` 下對應檔案。要把頁面放進選單，在 `data/nav.yaml` 加入它的網址（例如 `/p/learnmusic.html`）。
+
+### 本機預覽
+```
+hugo server
+```
+開啟 http://localhost:1313 。提交前請執行 `hugo --gc --minify` 確認沒有錯誤。
+
+## 注意事項
+- 一律使用繁體中文（台灣用語）。
+- 課程費用、師資、聯絡方式等資訊變動時，請一併檢查首頁與 `content/pages/learnmusic.md`、`blog-page_7681.md`（聯絡與交通）。
+- 舊頁面「私人筆記」兩頁（`blog-page_15.md`、`blog-page_71.md`）未放入選單。

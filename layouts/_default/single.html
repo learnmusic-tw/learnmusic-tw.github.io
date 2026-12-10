@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="post">
+  <h1>{{ .Title }}</h1>
+  {{ if eq .Section "posts" }}<p class="meta"><time>{{ .Date.Format "2006-01-02" }}</time>
+  {{ with .Params.tags }}· {{ range . }}{{ with site.GetPage (printf "/tags/%s" .) }}<a class="tag" href="{{ .RelPermalink }}">{{ .Title }}</a> {{ end }}{{ end }}{{ end }}</p>{{ end }}
+  <div class="body">{{ .Content }}</div>
+</article>
+{{ if eq .Section "posts" }}
+<nav class="prevnext">
+  {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+  {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+</nav>
+{{ end }}
+{{ end }}

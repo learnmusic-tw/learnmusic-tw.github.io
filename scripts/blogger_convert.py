@@ -1,0 +1,89 @@
+import json, glob, re, os, hashlib, sys, html
+from markdownify import MarkdownConverter
+RAW, OUT = sys.argv[1], sys.argv[2]
+IMGMAP = {}  # remote url -> local path
+
+def img_key(url):
+    ma = re.match(r'https?://blogger\.googleusercontent\.com/img/a/([^=/?#]+)', url)
+    if ma: return hashlib.sha1(ma.group(1).encode()).hexdigest()[:10] + '.jpg'
+    m = re.match(r'https?://blogger\.googleusercontent\.com/img/(?:b/[^/]+/|a/)?([^/]+)(?:/[^/]+)?/([^/?#]+)$', url)
+    m2 = re.match(r'https?://\d\.bp\.blogspot\.com/(.+?)/(?:s\d+[^/]*|w\d+[^/]*)/([^/]+)$', url)
+    if 'blogger.googleusercontent.com/img' in url:
+        parts = url.split('/')
+        name = parts[-1]
+        ident = '/'.join(p for p in parts[:-1] if not re.match(r'^(s|w|h)\d', p))
+    elif m2:
+        ident, name = m2.group(1), m2.group(2)
+    else:
+        return None
+    name = re.sub(r'[^A-Za-z0-9._-]', '_', html.unescape(name))[-60:] or 'image'
+    if '.' not in name: name += '.jpg'
+    return hashlib.sha1(ident.encode()).hexdigest()[:10] + '-' + name
+
+def full_url(url):
+    ma = re.match(r'(https?://blogger\.googleusercontent\.com/img/a/[^=/?#]+)', url)
+    if ma: return ma.group(1) + '=s1600'
+    if 'blogger.googleusercontent.com/img' in url:
+        parts = url.split('/')
+        if re.match(r'^(s|w|h)\d', parts[-2]): parts[-2] = 's1600'
+        else: parts.insert(-1, 's1600')
+        return '/'.join(parts)
+    return re.sub(r'/(s|w)\d+[^/]*/([^/]+)$', r'/s1600/\2', url)
+
+def localize(url):
+    k = img_key(url)
+    if not k: return url
+    IMGMAP[k] = full_url(url)
+    return '/images/blog/' + k
+
+class Conv(MarkdownConverter):
+    def convert_iframe(self, el, text, parent_tags=None, **kw):
+        src = el.get('src', '')
+        m = re.search(r'youtube(?:-nocookie)?\.com/embed/([\w-]+)', src)
+        if m: return '\n\n{{< youtube %s >}}\n\n' % m.group(1)
+        return '\n\n<iframe src="%s" width="100%%" height="400" loading="lazy" allowfullscreen></iframe>\n\n' % src
+    def convert_script(self, el, text, parent_tags=None, **kw): return ''
+    def convert_style(self, el, text, parent_tags=None, **kw): return ''
+
+def to_md(h):
+    h = re.sub(r'<(img|a)\b([^>]*?)(src|href)="([^"]+)"', lambda m: '<%s%s%s="%s"' % (m.group(1), m.group(2), m.group(3), localize(html.unescape(m.group(4)))), h)
+    md = Conv(heading_style='ATX', bullets='-', strip=['span','font','wbr','u']).convert(h)
+    md = re.sub(r'\n{3,}', '\n\n', md).strip() + '\n'
+    md = md.replace(' ', ' ')
+    md = re.sub(r'!\[([^\]]*)\]\(https?://static\.xx\.fbcdn\.net/[^)]*\)', r'\1', md)
+    md = re.sub(r'https?://learnmusic-tw\.blogspot\.(?:com|tw)(/[^\s)>"]*)?', lambda m: re.sub(r'[?&](fbclid|m)=[^\s)>"&]*', '', m.group(1) or '/'), md)
+    return md
+
+def yq(s): return json.dumps(s, ensure_ascii=False)
+
+def alt(e): return [l['href'] for l in e['link'] if l['rel'] == 'alternate'][0]
+
+posts = []
+for f in sorted(glob.glob(RAW + '/posts_*.json')):
+    posts += json.load(open(f))['feed'].get('entry', [])
+for e in posts:
+    url = alt(e); path = re.sub(r'^https?://[^/]+', '', url)
+    y, mo, slug = re.match(r'/(\d{4})/(\d{2})/(.+)\.html$', path).groups()
+    pid = e['id']['$t'].split('post-')[-1]
+    tags = [c['term'] for c in e.get('category', [])]
+    d = os.path.join(OUT, 'content/posts', y, mo); os.makedirs(d, exist_ok=True)
+    fn = os.path.join(d, f'{slug}-{pid[-6:]}.md')
+    fm = ['---', 'title: ' + yq(e['title']['$t'].strip() or '(無標題)'), 'date: ' + e['published']['$t'],
+          'lastmod: ' + e['updated']['$t'], 'url: ' + yq(path), 'tags: ' + yq(tags), 'blogger_id: ' + yq(pid), '---', '']
+    open(fn, 'w').write('\n'.join(fm) + to_md(e['content']['$t']))
+
+MENU = ['learnmusic','blog-page_10','blog-page_7675','blog-page_12','blog-page_2330','blog-page_19','blog-page','blog-page_3640','blog-page_44','blog-page_26','blog-page_04','faq','film-scoring','blog-page_7','blog-page_27','blog-page_6','faq_21','blog-page_1347','blog-page_25','faq_5','film-scoring_9','blog-page_4','blog-page_11','blog-page_30','blog-page_76','fb','blog-page_7681','blog-page_55']
+pages = json.load(open(RAW + '/pages.json'))['feed'].get('entry', [])
+os.makedirs(os.path.join(OUT, 'content/pages'), exist_ok=True)
+for e in pages:
+    path = re.sub(r'^https?://[^/]+', '', alt(e)); slug = re.match(r'/p/(.+)\.html$', path).group(1)
+    body = e['content']['$t']
+    draft = len(re.sub(r'<[^>]+>|\s', '', body)) < 20
+    fm = ['---', 'title: ' + yq(e['title']['$t'].strip()), 'date: ' + e['published']['$t'], 'lastmod: ' + e['updated']['$t'],
+          'url: ' + yq(path)]
+    if draft: fm.append('draft: true')
+    fm += ['---', '']
+    open(os.path.join(OUT, 'content/pages', slug + '.md'), 'w').write('\n'.join(fm) + to_md(body))
+
+json.dump(IMGMAP, open(os.path.join(OUT, 'scripts/imgmap.json'), 'w'), indent=1)
+print(len(posts), 'posts', len(pages), 'pages', len(IMGMAP), 'images')

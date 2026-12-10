@@ -313,7 +313,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .promo-word .w{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(3rem,7.5vw,7rem);line-height:1.05;color:rgba(255,255,255,.34);-webkit-text-stroke:1.5px rgba(255,255,255,.6);letter-spacing:.04em;white-space:nowrap}
 .promo-word .s{margin-top:10px;font-size:clamp(1rem,1.5vw,1.25rem);font-weight:700;color:rgba(255,236,190,.95);background:rgba(10,12,30,.35);border-radius:8px;padding:4px 12px}
 .promo-word:hover .w{color:rgba(255,255,255,.5)}
-@media (max-width:1099px){.promo-bg{position:relative;top:auto;right:auto;transform:none;width:100%;height:150px;margin-top:18px;z-index:0}.promo-word{align-items:flex-start;text-align:left}.promo-word .w{font-size:clamp(2.6rem,12vw,4.5rem)}}
+@media (max-width:1099px){.promo-bg{overflow:hidden;position:relative;top:auto;right:auto;transform:none;width:100%;height:150px;margin-top:18px;z-index:0}.promo-word{align-items:flex-start;text-align:left}.promo-word .w{font-size:clamp(2.6rem,12vw,4.5rem)}}
 @media (prefers-reduced-motion:reduce){.promo-word{transition:none}}
 .main-nav .nav-social{display:flex;gap:6px;align-items:center;margin-left:8px}
 .main-nav a.nav-ico{display:inline-flex;align-items:center;justify-content:center;height:28px;min-width:28px;padding:0 8px;border-radius:999px;font-weight:800;font-size:.75rem;color:#fff}

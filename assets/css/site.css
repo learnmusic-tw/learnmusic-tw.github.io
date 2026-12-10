@@ -265,3 +265,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .main-nav a.nav-cta{margin-left:auto;background:var(--gold);color:#2b1a0e;font-weight:700;padding:4px 14px;border-radius:999px}
 .main-nav a.nav-cta:hover{background:#d8b66c}
 @media (max-width:760px){.main-nav a.nav-cta{margin:6px 0 0;text-align:center}}
+.main-nav .dd.nav-cta-dd{margin-left:auto}
+.main-nav .dd.nav-cta-dd>button{background:var(--gold);color:#2b1a0e;font-weight:700;padding:4px 14px;border-radius:999px}
+.main-nav .dd.nav-cta-dd:hover>button{background:#d8b66c}
+.main-nav .dd.nav-cta-dd .dd-menu{right:0;left:auto}

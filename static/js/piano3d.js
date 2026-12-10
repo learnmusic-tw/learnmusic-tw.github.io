@@ -286,7 +286,7 @@ export function init(stage) {
   const NAMES = ['C', 'C♯', 'D', 'D♯', 'E', 'F', 'F♯', 'G', 'G♯', 'A', 'A♯', 'B'];
   const nm = (m) => NAMES[m % 12] + (Math.floor(m / 12) - 1);
   let oct = 0;
-  const label = stage.querySelector('.oct-label');
+  const label = stage.parentElement.querySelector('.oct-label');
   function setOct(o) {
     oct = Math.max(-3, Math.min(2, o));
     const lo = 60 + oct * 12, hi = lo + 16;
@@ -296,9 +296,33 @@ export function init(stage) {
       if (!pressed.has(k)) k.material = k.userData.base;
     }
     if (label) label.textContent = nm(lo) + '–' + nm(hi);
-    stage.querySelectorAll('[data-oct]').forEach((b) => { b.disabled = (b.dataset.oct < 0 && oct <= -3) || (b.dataset.oct > 0 && oct >= 2); });
+    if (typeof buildStrip === 'function' && strip) buildStrip();
+    stage.parentElement.querySelectorAll('[data-oct]').forEach((b) => { b.disabled = (b.dataset.oct < 0 && oct <= -3) || (b.dataset.oct > 0 && oct >= 2); });
   }
-  stage.querySelectorAll('[data-oct]').forEach((b) => b.addEventListener('click', () => setOct(oct + Number(b.dataset.oct))));
+  // 觸控琴鍵（手機、平板也能彈；與 3D 琴鍵同步）
+  const strip = document.createElement('div'); strip.className = 'piano-keys'; strip.setAttribute('aria-label', '觸控琴鍵');
+  stage.after(strip);
+  const octBox = stage.querySelector('.piano-oct'); if (octBox) strip.after(octBox);
+  function buildStrip() {
+    const lo = 60 + oct * 12; strip.innerHTML = ''; let w = 0;
+    const whites = [], blacks = [];
+    for (let m = lo; m <= lo + 16; m++) {
+      const isB = [1, 3, 6, 8, 10].includes(m % 12);
+      const b = document.createElement('button'); b.type = 'button'; b.dataset.m = m;
+      b.className = isB ? 'pk b' : 'pk w'; b.setAttribute('aria-label', nm(m));
+      if (isB) { b.style.left = 'calc(' + (w / 10 * 100) + '% - 3.2%)'; blacks.push(b); }
+      else { if (m % 12 === 0) b.textContent = nm(m); whites.push(b); w++; }
+    }
+    whites.concat(blacks).forEach((b) => strip.appendChild(b));
+  }
+  const held = new Map();
+  strip.addEventListener('pointerdown', (e) => {
+    const b = e.target.closest('.pk'); if (!b) return; e.preventDefault();
+    press(Number(b.dataset.m)); b.classList.add('on'); held.set(e.pointerId, b);
+  });
+  const release = (e) => { const b = held.get(e.pointerId); if (b) { b.classList.remove('on'); held.delete(e.pointerId); } };
+  strip.addEventListener('pointerup', release); strip.addEventListener('pointercancel', release); strip.addEventListener('pointerleave', release);
+  stage.parentElement.querySelectorAll('[data-oct]').forEach((b) => b.addEventListener('click', () => setOct(oct + Number(b.dataset.oct))));
   setOct(0);
   let kbActive = false;
   new IntersectionObserver((en) => { kbActive = en[0].isIntersecting; }).observe(stage);

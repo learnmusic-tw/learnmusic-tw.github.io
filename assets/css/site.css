@@ -270,7 +270,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .main-nav .dd.nav-cta-dd:hover>button{background:#d8b66c}
 .main-nav .dd.nav-cta-dd .dd-menu{right:0;left:auto}
 .callout{background:#fffaf0;border:1px solid var(--gold);border-left:5px solid var(--gold);border-radius:10px;padding:12px 16px;margin:0 0 18px}
-.piano-oct{position:absolute;z-index:2;left:50%;bottom:12px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;background:rgba(10,13,29,.72);border:1px solid rgba(200,164,90,.45);border-radius:999px;padding:4px 6px;opacity:0;pointer-events:none;transition:opacity .4s}
+.piano-oct{position:absolute;z-index:2;left:50%;bottom:12px;transform:translateX(-50%);display:flex;white-space:nowrap;align-items:center;gap:8px;background:rgba(10,13,29,.72);border:1px solid rgba(200,164,90,.45);border-radius:999px;padding:4px 6px;opacity:0;pointer-events:none;transition:opacity .4s}
 .piano-stage.live .piano-oct{opacity:1;pointer-events:auto}
 .piano-oct button{border:0;border-radius:999px;background:var(--gold);color:#2b1a0e;font-weight:700;padding:6px 12px;cursor:pointer;font-size:.85rem}
 .piano-oct button:disabled{opacity:.35;cursor:default}
@@ -278,3 +278,12 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .piano-songs{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}
 .piano-songs label{color:var(--gold);font-weight:700}
 .piano-songs select{background:#1b2244;color:#fff;border:1px solid rgba(200,164,90,.6);border-radius:8px;padding:8px 10px;font:inherit;max-width:100%}
+/* 觸控琴鍵 */
+.piano-keys{position:relative;display:flex;height:120px;margin-top:12px;user-select:none;-webkit-user-select:none;touch-action:none;-webkit-touch-callout:none}
+.pk{border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pk.w{flex:1;background:linear-gradient(#fff,#efe9dc);border:1px solid #2a2a2a;border-radius:0 0 8px 8px;color:#8a6d2f;font-size:.72rem;font-weight:700;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px}
+.pk.b{position:absolute;top:0;width:6.4%;height:62%;background:linear-gradient(#333,#0b0b0c);border-radius:0 0 6px 6px;z-index:1;box-shadow:0 3px 6px rgba(0,0,0,.4)}
+.pk.w.on{background:linear-gradient(#f6d78e,#e0b85a)}
+.pk.b.on{background:linear-gradient(#a8782c,#6b4a10)}
+@media (max-width:860px){.piano-keys{height:140px}}
+.piano-keys+.piano-oct{position:static;transform:none;width:max-content;margin:12px auto 0;opacity:1;pointer-events:auto}

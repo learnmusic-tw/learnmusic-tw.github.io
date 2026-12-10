@@ -1,5 +1,12 @@
 # 主選單（分組下拉），也是 /courses/ 課程總覽的資料來源（courses: true 的組）。items 可以是頁面網址（自動抓標題），或 {name, url}；group 有 url 時為直接連結。
 groups:
+  - title: 關於我們
+    items:
+      - /p/blog-page_10.html
+      - { name: 主力課程：Film Scoring 留學, url: "/p/film-scoring.html" }
+      - { name: 課程與費用, url: "/p/learnmusic.html" }
+      - { name: 課程總覽, url: "/courses/" }
+      - /p/blog-page_76.html
   - title: 音樂理論
     courses: true   # 這組課程也會自動出現在 /courses/ 課程總覽
     items:
@@ -47,13 +54,6 @@ groups:
       - { name: 和聲、對位、配器與配樂, url: "/videos/#theory" }
   - title: 錄取成果
     url: /p/blog-page_4.html
-  - title: 關於我們
-    items:
-      - /p/blog-page_10.html
-      - { name: 主力課程：Film Scoring 留學, url: "/p/film-scoring.html" }
-      - { name: 課程與費用, url: "/p/learnmusic.html" }
-      - { name: 課程總覽, url: "/courses/" }
-      - /p/blog-page_76.html
   - title: 聯絡與諮詢
     cta: true   # 右側醒目樣式
     items:

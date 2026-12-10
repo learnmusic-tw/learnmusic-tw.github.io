@@ -1,0 +1,22 @@
+{{ with site.Params.line }}
+<dialog class="line-modal" id="line-modal" aria-labelledby="line-modal-t">
+  <button type="button" class="lm-close" aria-label="關閉">×</button>
+  <h2 id="line-modal-t">加入 LINE 官方帳號</h2>
+  <p>用手機 LINE 掃描 QR code 加入好友，各類課程都可以諮詢。</p>
+  <img src="{{ "images/site/line-qr.svg" | relURL }}" width="220" height="220" alt="Learnmusic LINE 官方帳號 QR code">
+  <p><a class="btn line-btn" href="{{ . }}" target="_blank" rel="noopener">💬 在電腦上開啟 LINE 加入好友</a></p>
+</dialog>
+<script>
+(function(){
+  var d=document.getElementById('line-modal');if(!d||!d.showModal)return;
+  function desktop(){return window.matchMedia('(hover:hover) and (pointer:fine) and (min-width:768px)').matches;}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href*="lin.ee"]');
+    if(!a||d.contains(a)||!desktop()||e.ctrlKey||e.metaKey||e.shiftKey)return;
+    e.preventDefault();d.showModal();
+  });
+  d.querySelector('.lm-close').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+})();
+</script>
+{{ end }}

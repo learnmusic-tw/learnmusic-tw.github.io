@@ -1,4 +1,17 @@
-# 首頁主視覺背景上的半透明大字（三種主力課程），每次開首頁隨機起始，約 6 秒滑入輪替。
-- { word: "Film Scoring", sub: "Film Scoring 碩士留學申請預備課程", tag: "國外", url: /p/film-scoring.html }
-- { word: "鋼琴主修", sub: "鋼琴主修課程", tag: "國內升學", url: /p/piano-major.html }
-- { word: "應用音樂", sub: "國內應用音樂考碩士班、考大學課程", tag: "國內升學", url: /p/applied-music.html }
+# 首頁主視覺輪替（三種主力課程）：每次開首頁隨機起始，約 7 秒淡入淡出換下一門。
+# title/sub 為主標與說明；btn 為該課程按鈕。第一筆沿用 hugo.toml 的 heroTitle/heroSub。
+- tag: 國外碩士留學
+  title: ""
+  sub: ""
+  btn: "🎬 Film Scoring 碩士留學申請預備課程"
+  url: /p/film-scoring.html
+- tag: 國內升學
+  title: 鋼琴主修，一對一準備升學考試
+  sub: 考國中、高中音樂班，大學音樂系與音樂碩士班（含在職專班）鋼琴主修。由鋼琴演奏碩士、國家音樂廳獨奏會演奏家授課，非科班也能準備。
+  btn: "🎹 鋼琴主修課程"
+  url: /p/piano-major.html
+- tag: 國內升學
+  title: 考應用音樂碩士班、大學部
+  sub: 以音樂創作為核心：進階和聲、數位音樂作曲、混音後製到面試準備，帶你完成送審代表作品。留美作曲博士、資深應用音樂作曲家授課。
+  btn: "🎧 國內應用音樂考碩士班、考大學課程"
+  url: /p/applied-music.html

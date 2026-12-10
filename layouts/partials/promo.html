@@ -1,13 +1,22 @@
-{{ with site.Data.promo }}
-<div class="promo-bg" aria-label="主力課程">
-  {{ range $i, $p := . }}<a class="promo-word{{ if eq $i 0 }} on{{ end }}" href="{{ .url }}" tabindex="-1"><span class="t">{{ .tag }}</span><span class="w">{{ .word }}</span><span class="s">{{ .sub }} →</span></a>{{ end }}
+<h1 class="sr-only">{{ site.Title }}：Film Scoring 碩士留學、鋼琴主修、應用音樂升學課程</h1>
+<div class="hero-slides" aria-live="polite">
+{{ range $i, $p := site.Data.promo }}
+  <div class="hero-slide{{ if eq $i 0 }} on{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
+    <span class="hero-tag">{{ .tag }}</span>
+    <p class="hero-h">{{ .title | default site.Params.heroTitle }}</p>
+    <p class="sub">{{ .sub | default site.Params.heroSub }}</p>
+    <p><a class="btn gold" href="{{ .url }}">{{ .btn }}</a></p>
+  </div>
+{{ end }}
 </div>
+<div class="hero-dots">{{ range $i, $p := site.Data.promo }}<button type="button" aria-label="{{ .btn }}"{{ if eq $i 0 }} class="on"{{ end }}></button>{{ end }}</div>
 <script>
 (function(){
-  var w=document.querySelectorAll('.promo-bg .promo-word'),n=w.length,cur=Math.floor(Math.random()*n);
-  function show(i){cur=(i+n)%n;w.forEach(function(e,k){e.classList.toggle('on',k===cur);});}
-  show(cur);
-  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){show(cur+1);},6000);
+  var s=document.querySelectorAll('.hero-slide'),d=document.querySelectorAll('.hero-dots button'),n=s.length,cur=Math.floor(Math.random()*n),t=null;
+  function show(i){cur=(i+n)%n;s.forEach(function(e,k){e.classList.toggle('on',k===cur);e.setAttribute('aria-hidden',k===cur?'false':'true');});d.forEach(function(e,k){e.classList.toggle('on',k===cur);});}
+  function go(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;clearInterval(t);t=setInterval(function(){show(cur+1);},7000);}
+  d.forEach(function(e,k){e.addEventListener('click',function(){show(k);go();});});
+  var w=document.querySelector('.hero-slides');w.addEventListener('mouseenter',function(){clearInterval(t);});w.addEventListener('mouseleave',go);
+  show(cur);go();
 })();
 </script>
-{{ end }}

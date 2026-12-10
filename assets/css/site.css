@@ -305,16 +305,17 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 @keyframes promoIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (min-width:1100px){.promo{position:absolute;right:20px;top:50%;transform:translateY(-50%);width:320px;margin:0}}
 @media (prefers-reduced-motion:reduce){.promo-card{animation:none}}
-/* ===== Homepage promo: translucent rotating words on hero ===== */
-.promo-bg{position:absolute;right:20px;top:50%;transform:translateY(-50%);z-index:-1;width:min(48%,600px);height:240px;pointer-events:none}
-.promo-word{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;text-align:right;text-decoration:none;opacity:0;transform:translateX(60px);transition:opacity 1.2s ease,transform 1.2s ease;text-shadow:0 2px 20px rgba(0,0,0,.35)}
-.promo-word.on{opacity:1;transform:none;pointer-events:auto}
-.promo-word .t{font-size:.85rem;font-weight:700;letter-spacing:.2em;color:#2b1a0e;background:rgba(232,201,138,.85);border-radius:999px;padding:2px 12px;margin-bottom:8px}
-.promo-word .w{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(3rem,7.5vw,7rem);line-height:1.05;color:rgba(255,255,255,.34);-webkit-text-stroke:1.5px rgba(255,255,255,.6);letter-spacing:.04em;white-space:nowrap}
-.promo-word .s{margin-top:10px;font-size:clamp(1rem,1.5vw,1.25rem);font-weight:700;color:rgba(255,236,190,.95);background:rgba(10,12,30,.35);border-radius:8px;padding:4px 12px}
-.promo-word:hover .w{color:rgba(255,255,255,.5)}
-@media (max-width:1099px){.promo-bg{overflow:hidden;position:relative;top:auto;right:auto;transform:none;width:100%;height:150px;margin-top:18px;z-index:0}.promo-word{align-items:flex-start;text-align:left}.promo-word .w{font-size:clamp(2.6rem,12vw,4.5rem)}}
-@media (prefers-reduced-motion:reduce){.promo-word{transition:none}}
+/* ===== Homepage hero: rotating core-course slides ===== */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-slides{display:grid}
+.hero-slide{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity 1s ease,transform 1s ease,visibility 1s}
+.hero-slide.on{opacity:1;visibility:visible;transform:none}
+.hero-tag{display:inline-block;margin-top:10px;font-size:.82rem;font-weight:700;letter-spacing:.15em;color:#2b1a0e;background:rgba(232,201,138,.9);border-radius:999px;padding:2px 12px;text-shadow:none}
+.hero-h{font-family:"Noto Serif TC","Songti TC",serif;font-weight:700;letter-spacing:.03em;font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.35;margin:.3em 0 .4em;max-width:780px}
+.hero-dots{display:flex;gap:8px;margin:4px 0 12px}
+.hero-dots button{width:10px;height:10px;border-radius:5px;border:0;background:rgba(255,255,255,.45);padding:0;cursor:pointer;transition:width .3s}
+.hero-dots button.on{background:var(--gold);width:26px}
+@media (prefers-reduced-motion:reduce){.hero-slide{transition:none}}
 .main-nav .nav-social{display:flex;gap:6px;align-items:center;margin-left:8px}
 .main-nav a.nav-ico{display:inline-flex;align-items:center;justify-content:center;height:28px;min-width:28px;padding:0 8px;border-radius:999px;font-weight:800;font-size:.75rem;color:#fff}
 .main-nav a.ico-line{background:#06c755}

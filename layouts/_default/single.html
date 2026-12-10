@@ -18,7 +18,7 @@
 </ul></section>
 {{ end }}
 <section class="cta"><p>想了解課程或預約諮詢？</p>
-  <a class="btn" href="/p/learnmusic.html">課程種類與費用</a> <a class="btn" href="/p/blog-page_30.html">課程報名＆預約面談</a></section>
+  <a class="btn" href="/p/learnmusic.html">課程種類與費用</a> <a class="btn" href="/p/blog-page_30.html">課程報名＆預約面談</a> {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 諮詢</a>{{ end }}</section>
 {{ if $isPost }}
 <nav class="prevnext">
   {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}

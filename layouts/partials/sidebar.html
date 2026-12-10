@@ -1,3 +1,4 @@
+{{ with site.Params.line }}<section class="box"><h3>LINE 官方帳號諮詢</h3><a class="btn line-btn" href="{{ . }}" rel="noopener">💬 加入 LINE 好友</a></section>{{ end }}
 <section class="box"><h3>LearnMusic 粉絲團</h3><a href="{{ site.Params.facebook }}">前往 Facebook 粉絲團 →</a></section>
 {{ range site.Data.sidebar.groups }}
 <section class="box"><h3>{{ .title }}</h3><ul>

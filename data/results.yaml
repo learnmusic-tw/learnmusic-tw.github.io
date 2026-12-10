@@ -2,7 +2,7 @@
 stats:
   - { num: "150+", label: "筆錄取紀錄" }
   - { num: "27+", label: "筆美國電影配樂碩士錄取" }
-  - { num: "2008", label: "年起專注音樂升學輔導" }
+  - { num: "1998", label: "年成立，專注音樂升學輔導" }
 items:
   - { school: "國立台北藝術大學", program: "碩士在職專班 音樂專業教育師資組", background: "大學非科班・鋼琴演奏", year: "115" }
   - { school: "輔仁大學音樂系", program: "應用音樂創作組", background: "非科班高中生", year: "115" }

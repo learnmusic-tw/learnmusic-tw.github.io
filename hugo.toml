@@ -34,8 +34,8 @@ summaryLength = 80
     weight = 10
 
 [markup.tableOfContents]
-  startLevel = 3
-  endLevel = 4
+  startLevel = 2
+  endLevel = 3
 
 [sitemap]
   changeFreq = "weekly"
@@ -48,7 +48,7 @@ summaryLength = 80
   image = "/images/blog/ef292ea0f9-image.png"
   location = "新北市板橋區"
   heroTitle = "非科班，也能考上音樂研究所與音樂系"
-  heroSub = "和聲・對位・樂曲分析・理論作曲・數位音樂編曲・電影配樂留學，2008 年起陪伴上百位學員圓夢。"
+  heroSub = "和聲・對位・樂曲分析・理論作曲・數位音樂編曲・電影配樂留學，1998 年成立至今，陪伴上百位學員圓夢。"
   # LINE 官方帳號「加好友」網址（lin.ee/...）。留空時，底部按鈕改連到「聯絡與交通」頁。
   line = "https://lin.ee/XOWrNHg"
   oldBlog = "https://learnmusic-tw.blogspot.com/"

@@ -9,7 +9,7 @@
   {{ range .Params.categories }}{{ with site.GetPage (printf "/categories/%s" .) }}· <a class="cat" href="{{ .RelPermalink }}">{{ .Title }}</a> {{ end }}{{ end }}</p>{{ end }}
   {{ if ge (len (findRE `<h[23]` .Content)) 3 }}<details class="toc" open><summary>本文目錄</summary>{{ .TableOfContents }}</details>{{ end }}
   <div class="body">{{ .Content }}</div>
-  {{ if $isPost }}{{ with .Params.tags }}<p class="tags">標籤：{{ range . }}{{ with site.GetPage (printf "/tags/%s" .) }}<a class="tag" href="{{ .RelPermalink }}">{{ .Title }}</a> {{ end }}{{ end }}</p>{{ end }}{{ end }}
+  {{ if $isPost }}{{ with .Params.tags }}<p class="tags">標籤：{{ range . }}{{ with site.GetPage (printf "/tags/%s" .) }}<a class="tag" href="{{ .RelPermalink }}">{{ replaceRE `^\d+\s*` "" .Title }}</a> {{ end }}{{ end }}</p>{{ end }}{{ end }}
 </article>
 {{ $related := site.RegularPages.Related . | first 6 }}
 {{ with $related }}

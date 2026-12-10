@@ -8,7 +8,7 @@ blogger_id: "5950727107070449976"
 description: "商用音樂編曲軟體 Propellerhead Reason 精修課程 軟體簡介： Reason 是擁有廣大客群的數位音樂軟體，Reason 雖然不及 Cubase 或 Pro tools 在傳統樂器的音色上可以透過外掛 Kontakt 或其"
 categories: ["數位音樂與編曲"]
 ---
-### 商用音樂編曲軟體  Propellerhead Reason 精修課程
+## 商用音樂編曲軟體  Propellerhead Reason 精修課程
 
   
   

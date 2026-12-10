@@ -28,17 +28,17 @@ description: "筆試科目綜合課程，乃針對研究所升學考試、欲申
 <strong>以下所列為「完整綜合課程」之課程大綱</strong> (依照每次 2 小時所規劃之進度)<strong>：</strong>  
   
 
-### 基礎班課程
+## 基礎班課程
 
   
-### 第一週：
+## 第一週：
 和聲學：和絃性質練習；四部寫作基礎 (Ch.1~5)  
 樂曲分析：樂曲分析概論、動機發展、終止式結構、phrase、period   
 (譜例：Chopin, Prelude in e minor, Op.28 #4)  
   
   
 
-### 第二週：
+## 第二週：
 
 和聲學：I、V、V7 (Ch. 6)
 
@@ -47,7 +47,7 @@ description: "筆試科目綜合課程，乃針對研究所升學考試、欲申
 (譜例：Chopin, Prelude in e minor, Op.28 #4)
 
   
-### 第三週：
+## 第三週：
 和聲學：I6、V6、vii°6  (Ch.7)  
 樂曲分析：double period、triple period、phrase chain、phrase group、一段體  
 (譜例：Chopin, Prelude in G Major, Op.28#3)  
@@ -63,18 +63,18 @@ description: "筆試科目綜合課程，乃針對研究所升學考試、欲申
 
 (譜例：Chopin, Prelude in G Major, Op.28#3)
 
-### (譜例：Brahms, Op.105 #1)
+## (譜例：Brahms, Op.105 #1)
 
   
   
-### 第五週：
+## 第五週：
 和聲學：IV, ii, ii6 (Ch.9)  
 樂曲分析：一段體、句法結構進階探討 (Sentence)   
 (譜例：Chopin, Prelude in G Major, Op.28#3)  
 (譜例：Bach, Well-Tempered Klavier, C Major Prelude)   
   
   
-### 第六週：
+## 第六週：
 和聲學：Cadential 6 4 (Ch.10)  
 樂曲分析：二段體 (sectional vs. continuous binary)、曲式術語複習、轉調法種類介紹  
 (譜例：Bach, French Suite No.2, Menuet)  
@@ -95,14 +95,14 @@ description: "筆試科目綜合課程，乃針對研究所升學考試、欲申
 
   
   
-### 第八週：
+## 第八週：
 和聲學：ii7, IV7 (Ch.12)  
 樂曲分析：二段體 vs 奏名曲式（rounded binary vs sonata form）  
 (Mozart, Symphony K.183, 3rd mov. 片段）  
 (譜例：Mozart, K.355, Menuet )  
   
 
-### 第九週：
+## 第九週：
 
 和聲學：IV, IV6, vi (Ch.13)
 
@@ -112,28 +112,28 @@ description: "筆試科目綜合課程，乃針對研究所升學考試、欲申
 
 (譜例：Mozart, K.355, Menuet )
 
-### 第十週：
+## 第十週：
 和聲學：V 調區 (Ch.14)  
 樂曲分析：三段體  
 (譜例：Brahms, Op.116, #2, Intermezzo)  
   
 
-### 進階班課程
+## 進階班課程
 
   
-### 第十一週：
+## 第十一週：
 和聲學：III, VII (Ch.15)  
 樂曲分析：三段體  
 (譜例：Mondelssohn - Song without Words, Book 2, No.6)  
   
   
-### 第十二週：
+## 第十二週：
 和聲學：5 3 和絃技巧 (Ch.16)  
 樂曲分析：三段體  
 (譜例：Chopin, Mazuka in a minor, Op.17#4)  
   
   
-### 第十三週：
+## 第十三週：
 和聲學：自然音階模進 (Ch.17)  
 樂曲分析：多段體、特殊曲式  
 (譜例：Schumann, Nachtstucke, op.23, No.4)  
@@ -179,7 +179,7 @@ description: "筆試科目綜合課程，乃針對研究所升學考試、欲申
   
   
 
-### 第十九週：
+## 第十九週：
 
 和聲學：導音七和絃（Ch.23)
 
@@ -239,12 +239,12 @@ description: "筆試科目綜合課程，乃針對研究所升學考試、欲申
 進階考古題解析  
   
   
-### 第二十八週： （選擇性課程）
+## 第二十八週： （選擇性課程）
 進階考古題解析  
   
   
-### 第二十九週： （選擇性課程）
+## 第二十九週： （選擇性課程）
 進階考古題解析  
   
-### 第三十週： （選擇性課程）
+## 第三十週： （選擇性課程）
 進階考古題解析

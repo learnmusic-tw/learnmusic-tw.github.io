@@ -5,7 +5,7 @@ lastmod: 2019-06-18T04:50:56.155-07:00
 url: "/p/blog-page_15.html"
 description: "作曲的被動收入與時間規劃： 被動收入（ 音樂商品）、主動收入（委託創作）同等重要，為了維持一個穩定的收入來源，被動收入 甚至可能更為重要， Steve Melin （ ）建議達成 80％ 時間用來經營與製造音樂商品（spotify, pon"
 ---
-### 作曲的被動收入與時間規劃：
+## 作曲的被動收入與時間規劃：
 被動收入（ 音樂商品）、主動收入（委託創作）同等重要，為了維持一個穩定的收入來源，被動收入 甚至可能更為重要， [Steve Melin](https://www.stevenmelin.com/meet-steven) （<https://www.stevenmelin.com/meet-steven> ）建議達成 80％ 時間用來經營與製造音樂商品（spotify, pond5, premium beat, audio jungle, unity, unreal , youtube streaming, udemy )， 20% 用來接客製化音樂製作為佳。  
   
 1. 作曲家時間分配：  
@@ -48,6 +48,6 @@ Unreal
 
   
   
-### 音樂的合約範本：
+## 音樂的合約範本：
 
 {{< youtube 9QNSRL_yJ-k >}}

@@ -1,8 +1,8 @@
 {{ define "main" }}
-<h1>{{ if eq .Kind "term" }}{{ if eq .Type "categories" }}分類：{{ else }}標籤：{{ end }}{{ end }}{{ .Title }}</h1>
+<h1>{{ if eq .Kind "term" }}{{ if eq .Type "categories" }}分類：{{ else }}標籤：{{ end }}{{ end }}{{ replaceRE `^\d+\s*` "" .Title }}</h1>
 {{ with .Content }}<div class="intro">{{ . }}</div>{{ end }}
 {{ if eq .Kind "taxonomy" }}
-<ul class="terms">{{ range .Data.Terms.ByCount }}<li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> ({{ .Count }}){{ with .Page.Description }}<br><small>{{ . }}</small>{{ end }}</li>{{ end }}</ul>
+<ul class="terms">{{ range .Data.Terms.ByCount }}<li><a href="{{ .Page.RelPermalink }}">{{ replaceRE `^\d+\s*` "" .Page.Title }}</a> ({{ .Count }}){{ with .Page.Description }}<br><small>{{ . }}</small>{{ end }}</li>{{ end }}</ul>
 {{ else }}
 {{ $p := .Paginate .Pages }}
 {{ partial "postlist.html" $p.Pages }}

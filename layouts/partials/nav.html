@@ -1,0 +1,20 @@
+{{ $byURL := dict }}{{ range where site.RegularPages "Section" "pages" }}{{ $byURL = merge $byURL (dict .RelPermalink .) }}{{ end }}
+<nav class="main-nav" id="main-nav" aria-label="主選單"><div class="wrap">
+  <a href="{{ "/" | relURL }}">首頁</a>
+  {{ range $i, $g := site.Data.nav.groups }}
+    {{ if $g.url }}<a href="{{ $g.url }}">{{ $g.title }}</a>
+    {{ else }}<div class="dd"><button type="button" aria-expanded="false" aria-controls="dd-{{ $i }}">{{ $g.title }} ▾</button><div class="dd-menu" id="dd-{{ $i }}">
+      {{ range $g.items }}{{ if reflect.IsMap . }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ with index $byURL . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}{{ end }}
+    </div></div>{{ end }}
+  {{ end }}
+</div></nav>
+<script>
+(function(){
+  var dds=document.querySelectorAll('.main-nav .dd');
+  function closeAll(except){dds.forEach(function(d){if(d!==except){d.classList.remove('open');d.querySelector('button').setAttribute('aria-expanded','false');}});}
+  dds.forEach(function(d){var b=d.querySelector('button');b.addEventListener('click',function(e){e.stopPropagation();var o=!d.classList.contains('open');closeAll(d);d.classList.toggle('open',o);b.setAttribute('aria-expanded',o);});});
+  document.addEventListener('click',function(){closeAll();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();document.body.classList.remove('nav-open');var t=document.querySelector('.menu-toggle');if(t)t.setAttribute('aria-expanded','false');}});
+  var t=document.querySelector('.menu-toggle');if(t)t.addEventListener('click',function(){var o=document.body.classList.toggle('nav-open');t.setAttribute('aria-expanded',o);});
+})();
+</script>

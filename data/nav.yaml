@@ -20,6 +20,7 @@ groups:
     courses: true   # 這組課程也會自動出現在 /courses/ 課程總覽
     items:
       - { name: Film Scoring 留學（主力課程）, url: "/p/film-scoring.html" }
+      - /p/applied-music.html
       - /p/blog-page.html
       - /p/blog-page_3640.html
       - /p/blog-page_26.html
@@ -38,6 +39,7 @@ groups:
     items:
       - { name: 課程總覽, url: "/courses/" }
       - /p/blog-page_04.html
+      - /p/applied-music.html
       - /p/blog-page_1347.html
       - /p/blog-page_25.html
       - /p/faq.html

@@ -2,6 +2,7 @@
 <nav class="breadcrumb"><a href="{{ "/" | relURL }}">首頁</a> › <span>學習影片</span></nav>
 <h1>{{ .Title }}</h1>
 <div class="intro">{{ .Content }}</div>
+<div class="videos-cta"><p>🎬 想把這些技巧用在作品集、申請海外電影配樂碩士？</p><a class="btn gold" href="/p/film-scoring.html">看 Film Scoring 留學課程 →</a></div>
 <p class="vtoc">{{ range site.Data.videos.topics }}<a class="tag" href="#{{ .id }}">{{ .title }}</a> {{ end }}</p>
 {{ range site.Data.videos.topics }}
 <section class="vsec" id="{{ .id }}"><h2>{{ .title }}</h2><p class="intro">{{ .desc }}</p>

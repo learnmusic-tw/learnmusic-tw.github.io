@@ -1,11 +1,14 @@
 ---
-title: "Film Scoring 留學申請準備課程"
+title: "Film Scoring 碩士班留學申請預備課程"
+layout: flagship
 date: 2020-08-03T10:35:00.000-07:00
 lastmod: 2024-01-13T12:05:22.420-08:00
 url: "/p/film-scoring.html"
-description: "LearnMusic 為 Film Scoring ( 電影配樂）碩士班留學申請者所規劃的課程內容為何？ 考量碩士班申請者的學習效益以及需求，LearnMusic 為同學所設計的課程主要包含下列幾個部分（依照學生音樂能力，非音樂系約需一年半"
+description: "申請美國電影配樂、影視與遊戲配樂碩士班的預備課程：作品集製作、目標學校規劃與準備時程。留美作曲博士、資深應用音樂作曲家授課，1998 年成立。"
 ---
-<strong>LearnMusic</strong> <strong>為</strong> <strong>Film Scoring (電影配樂）碩士班留學申請者所規劃的課程內容為何？</strong>
+## 課程內容
+
+<strong>LearnMusic 為 Film Scoring（電影配樂）碩士班留學申請者所規劃的課程內容為何？</strong>
 
 考量碩士班申請者的學習效益以及需求，LearnMusic
 為同學所設計的課程主要包含下列幾個部分（依照學生音樂能力，非音樂系約需一年半至兩年完成留學申請的作品準備工作與音樂理論的相關訓練。音樂系非作曲主修者，但和聲能力不差者，約需一年完成作品準備工作。）：
@@ -42,7 +45,7 @@ PS：另有輔助性的「鋼琴彈奏與分析」課程，也可以加速上述
 
 [新推出為音樂創作、鋼琴即興而設計的「鋼琴彈奏與分析」課程](/2015/08/blog-post.html)
 
-## 其他相關問題：
+## 常見問題
 
 - <strong>Film Scoring 留學申請準備之課程師資之資歷如何？</strong>
 
@@ -167,6 +170,8 @@ Learnmusic 的收費標準可能逐年調整，最新資訊請參考此網頁：
   
 對於碩士的申請者而言，由於只有兩年的時間，因此剛開始的確會比較難步入軌道，但國內有留學獎學金、公費留考都是可以嘗試的方向。非科班生若是選擇傳統音樂為主修，那麼申請教育部獎學金時便會很難跟科班生競爭，但若是念應用音樂、流行音樂、電影配樂、爵士音樂等相關的碩士班，由於目前獎學金競爭者較少，應用音樂相關科系上來的學生又常音樂理論的底子不好，若非科班生能夠好好準備音樂理論與音樂作品，並且增加自己的業界經驗與資歷，也是會有機會獲得教育部的獎學金。筆者曾經收過一名學生專門為公費留學中的樂曲分析考題來上課，他是非科班生，反應能力不錯，外加有長期參與業界的配樂與配音製作，竟順利考取公費留學考試，以應用音樂創作為攻讀的方向，考上之後還特別寫信來致謝。當然，這個案例也很讓我訝異，但沒有嘗試，誰也不會知道結果，再者既然美國的音樂碩士班多半有入學的樂理與音樂史考試，基礎不好的非科班生，藉由準備公費留考的機會，順便把這些缺少的能力補起來，即使公費留考沒著落，卻也能用來準備入學的音樂史、音樂理論測驗。另外，提昇自己的語文能力與音樂能力也非常重要，有了能力，到了國外才比較有機會展現自己的能耐而獲得專業領域內的獎學金。再者，若作品夠優秀，技術夠好，也可以藉由接案網站接一些編曲、配樂的案子，現在網路非常發達，有一些運用 paypal 跨國接案收費的網站，應該也是一個不錯的賺錢以及累積經驗的管道。值得注意的是學費昂貴的地方，打工通常也有較高的鐘點費；若能拿到獎學金，生活費與學費較高的地區，獎學金的金額也會比較高。大概最差的情況便是先念一年，沒錢再回台灣工作一年，賺夠了錢再復學也是一樣可行。因此留學者要有一點冒險的勇氣，由於其所帶來的效益與名聲卻是終身的，其實是很值得追求的一段人生旅程。
 
+## 各校申請要求（過往整理，以官網最新公告為準）
+
 - <strong>英美數位音樂、電影配樂相關的碩士學位有哪些學校可申請？有哪些能力要求？</strong>
 
 許多學生在問如何申請影視配樂相關的碩士、非音樂科班可否申請等，本中心也有一些學員正在準備明年度的影視配樂碩士班申請，因此特別列出一些相關學校的入學要求中，音樂相關的要求，提供給同學們做參考。另外，也列出歐美最有名的十間影視配樂學校之文章介紹。  
@@ -176,7 +181,7 @@ Learnmusic 的收費標準可能逐年調整，最新資訊請參考此網頁：
   
   
   
-<strong>紐約大學：Scoring for Film and Multimedia (碩士文憑 MM）</strong>  
+### 紐約大學：Scoring for Film and Multimedia (碩士文憑 MM）
 <http://steinhardt.nyu.edu/music/scoring>  
   
 入學之音樂相關要求：  
@@ -200,7 +205,7 @@ Learnmusic 的收費標準可能逐年調整，最新資訊請參考此網頁：
 <http://www.cw.com.tw/article/article.action?id=5036674#>  
 <http://www.cheers.com.tw/article/article.action?id=5030292&page=1>  
   
-<strong>哥倫比亞音樂院：Music Composition for the Screen  (碩士文憑 MFA)</strong>  
+### 哥倫比亞音樂院：Music Composition for the Screen  (碩士文憑 MFA)
 <http://www.colum.edu/admissions/requirements/graduate.html>  
   
 入學之音樂相關要求：  
@@ -215,7 +220,7 @@ PS: 哥倫比亞音樂院學生作品
 <http://www.colum.edu/academics/fine-and-performing-arts/music/program-detail/music-composition-for-the-screen-mfa.html>  
   
   
-<strong>西雅圖電影研究所：Master of Music for Film Composition (碩士文憑 MM)</strong>  
+### 西雅圖電影研究所：Master of Music for Film Composition (碩士文憑 MM)
 <http://seattlefilminstitute.com/graduate/mm/master-music-film-composition-application>  
   
 入學之音樂相關要求：  
@@ -240,7 +245,7 @@ Steven Brush 的作品：<http://www.stevebrush.com/Film_Music.html>
 
   
   
-<strong>北凱羅萊納大學電影音樂作曲碩士班: MFA program in Film Composition (碩士文憑 MFA)</strong>  
+### 北凱羅萊納大學電影音樂作曲碩士班: MFA program in Film Composition (碩士文憑 MFA)
 <http://www.uncsa.edu/filmmaking/graduate-programs/film-music-composition.aspx>  
   
 入學之音樂相關要求：  
@@ -253,7 +258,7 @@ Steven Brush 的作品：<http://www.stevebrush.com/Film_Music.html>
 其他相關事項:  
 此碩士學位是設在 Filmmaking 學院，非在音樂院底下。  
   
-<strong>舊金山藝術學院視覺媒體與音樂製作碩士班: School of Music Production & Sound Design for Visual Media (碩士文憑 MFA)</strong>  
+### 舊金山藝術學院視覺媒體與音樂製作碩士班: School of Music Production & Sound Design for Visual Media (碩士文憑 MFA)
 <http://www.academyart.edu/academics/music_production>  
   
 入學之相關要求：  
@@ -261,7 +266,7 @@ Steven Brush 的作品：<http://www.stevebrush.com/Film_Music.html>
 2. 需通過校方提供的音樂能力測驗，未通過者需補修學分。  
 3. 托福無訂定標準，可先入學再進行測驗，沒通過者補修學分。  
   
-<strong>白克理 (Berklee) 音樂學院影視電玩配樂碩士班：Scoring for film, TV, and Video Games (一年期碩士文憑 MM），西班牙分校</strong>  
+### 白克理 (Berklee) 音樂學院影視電玩配樂碩士班：Scoring for film, TV, and Video Games (一年期碩士文憑 MM），西班牙分校
 <https://www.berklee.edu/graduate/master-music-scoring-film-television-and-video-games>  
 <https://www.berklee.edu/sites/default/files/Graduate-Bulletin-14-15-Web.pdf>  
 <http://valencia.berklee.edu/admissions-berklee-valencia/#.tab_how-to-apply>  
@@ -283,7 +288,7 @@ Berklee Film Scoring 系所介紹
   
   
 
-<strong>南加大影視配樂碩士班: USC Thorntone School of Music, Screen Scoring(一年期碩士文憑 MM）</strong>
+### 南加大影視配樂碩士班: USC Thornton School of Music, Screen Scoring(一年期碩士文憑 MM）
 
 <https://music.usc.edu/departments/scoring/gc-smpt/>
 
@@ -308,7 +313,7 @@ USC 電影配樂的學生音樂會演出片段
 
   
   
-<strong>紐約市立大學 Brooklyn College 影視配樂碩士班: Brooklyn College Media Scoring MFA program</strong>  
+### 紐約市立大學 Brooklyn College 影視配樂碩士班: Brooklyn College Media Scoring MFA program
   
 入學之音樂相關要求：  
 1. 二至三首音樂作品之總譜、錄音，及作品說明。  
@@ -332,7 +337,7 @@ USC 電影配樂的學生音樂會演出片段
   
   
 
-<strong>Eastman 音樂學院  Master of Music in Contemporary Media/Film Composition 當代媒體、影片作曲碩士班</strong>
+### Eastman 音樂學院  Master of Music in Contemporary Media/Film Composition 當代媒體、影片作曲碩士班
 
 入學之音樂相關要求：  
 1. 三首音樂作品之總譜、錄音，及作品說明。  
@@ -343,7 +348,7 @@ USC 電影配樂的學生音樂會演出片段
 <https://www.esm.rochester.edu/admissions/grad/mm/#media>  
   
 
-<strong>邁阿密音樂學院 M.M. in Media Writing and Production 之媒體寫作與製作碩士班</strong>  
+### 邁阿密音樂學院 M.M. in Media Writing and Production 之媒體寫作與製作碩士班
   
 入學之音樂相關要求：繳交原創代表作品 （收件截止日期為 1 月 1 日）、除了托福成績之外，需加考 GRE  
 <https://admissions.frost.miami.edu/graduate/audition-requirements/media-writing-and-production/index.html>  
@@ -352,7 +357,7 @@ USC 電影配樂的學生音樂會演出片段
 <http://bulletin.miami.edu/graduate-academic-programs/music/music-media-industry/mm-in-media-writing-and-production/>  
   
   
-<strong>印地安那大學音樂院 Jacob School of Music M.M in Music Scoring for Visual Media 視覺媒體配樂碩士班</strong>  
+### 印地安那大學音樂院 Jacob School of Music M.M in Music Scoring for Visual Media 視覺媒體配樂碩士班
   
 入學之音樂相關要求：繳交原創代表作品，最常不超過 12 分鐘（收件截止日期為 12 月 1 日）  
 <https://music.indiana.edu/admissions/auditions/Musical%20Scoring%20for%20Visual%20Media.shtml?fbclid=IwAR3TL3w6w5Lvtx937MpElwuNHOWzPnMEUnYYNSmqh-zl1Vz7-Pz09gOGhQc>  
@@ -361,7 +366,7 @@ USC 電影配樂的學生音樂會演出片段
 其他相關課程：  
 <https://music.indiana.edu/departments/academic/composition/courses/>
 
-<strong>舊金山音樂院 Technology and Applied Composition 科技與應用音樂作曲碩士班</strong>  
+### 舊金山音樂院 Technology and Applied Composition 科技與應用音樂作曲碩士班
 
 <https://sfcm.edu/departments/technology-and-applied-composition/tac-master-music>
 
@@ -388,6 +393,8 @@ USC 電影配樂的學生音樂會演出片段
 > (e) 使用電子樂器和/或音樂性的聲音設計。
 
 (3) 包括關於每個作品集作品的作曲過程、技術規格和創意目標的詳細文檔。(4) 撰寫一篇關於你對電影和遊戲配樂感興趣的文章。包括對你產生共鳴的特定電影或遊戲的描述，以及音樂如何支持整體體驗。(5) 基礎能力測驗 - 通過初篩的申請者將通過電子郵件被通知此要求及相關截止日期，面試前。考試通過網絡進行。
+
+## 準備時程、送件與選校
 
 - <strong>流行音樂或配樂為何需要到國外念？國內的流行音樂相關系所與美國的流行音樂、配樂相關系所有何不同？</strong>
 

@@ -1,4 +1,12 @@
 # 課程卡片（首頁與 /courses/ 使用）。價格請以「課程種類與費用」頁為準，修改時兩邊一起改。
+- icon: "🎬"
+  featured: true
+  badge: 主力課程
+  title: Film Scoring 碩士班留學申請預備
+  desc: 從進階和聲、配樂風格寫作、電腦記譜到數位管弦樂製作，完成申請美國電影配樂碩士的作品集，並規劃選校與送件時程。
+  audience: 申請美國電影配樂、影視與遊戲配樂碩士班（非音樂系約需一年半至兩年）
+  price: 依課程規劃，詳見課程頁
+  url: /p/film-scoring.html
 - icon: "🎼"
   title: 研究所共同科目
   desc: 和聲、對位、樂曲分析，非科班考音樂碩士班的核心科目。
@@ -17,12 +25,6 @@
   audience: 應用音樂、數位音樂、電子音樂考生
   price: 個別班 2500/hr，三人班每人 1100/hr 起
   url: /p/blog-page_3640.html
-- icon: "🎬"
-  title: Film Scoring 留學準備
-  desc: 電影配樂碩士班作品集、樂理入學測驗與申請規劃。
-  audience: 申請美國電影配樂碩士班
-  price: 依課程規劃，詳見課程頁
-  url: /p/film-scoring.html
 - icon: "🏫"
   title: 升大學音樂系・應用音樂
   desc: 作曲、應用音樂主修、視唱聽寫與樂理。

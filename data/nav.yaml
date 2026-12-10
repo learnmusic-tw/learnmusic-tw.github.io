@@ -1,5 +1,7 @@
 # 主選單（6 大項，分組下拉）。items 可以是頁面網址（自動抓標題），或 {name, url}。
 groups:
+  - title: Film Scoring 留學
+    url: /p/film-scoring.html
   - title: 關於我們
     items:
       - /p/blog-page_10.html
@@ -7,6 +9,7 @@ groups:
   - title: 課程與費用
     items:
       - { name: 課程總覽, url: "/courses/" }
+      - /p/film-scoring.html
       - /p/learnmusic.html
       - /p/blog-page_19.html
       - /p/blog-page_7675.html
@@ -22,8 +25,6 @@ groups:
       - /p/blog-page_6.html
       - /p/blog-page_1347.html
       - /p/blog-page_25.html
-      - /p/film-scoring.html
-      - /p/film-scoring_9.html
   - title: 學習影片
     items:
       - { name: 全部影片, url: "/videos/" }

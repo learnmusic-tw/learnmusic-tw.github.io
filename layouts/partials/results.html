@@ -1,7 +1,7 @@
 <div class="stats">{{ range site.Data.results.stats }}<div><b>{{ .num }}</b><span>{{ .label }}</span></div>{{ end }}</div>
 <div class="cards results">
 {{ range site.Data.results.items }}
-  <div class="card result"><span class="yr">{{ .year }} 學年度</span><h3>{{ .school }}</h3><p class="prog">{{ .program }}</p><p class="bg">學員背景：{{ .background }}</p></div>
+  <div class="card result"><h3>{{ .school }}</h3><p class="prog">{{ .program }}</p><p class="bg">學員背景：{{ .background }}</p></div>
 {{ end }}
 </div>
 <p class="center"><a class="btn ghost" href="/p/blog-page_4.html">看完整錄取紀錄 →</a></p>

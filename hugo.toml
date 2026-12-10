@@ -43,12 +43,12 @@ summaryLength = 80
 [params]
   description = "Learnmusic 音樂研究所考試輔導中心：非科班考音樂研究所、音樂系、留學申請、理論作曲、和聲、對位、曲式分析、數位音樂編曲課程。"
   facebook = "https://www.facebook.com/learnmusic.fans"
-  tagline = "非科班考音樂研究所・音樂系升學・留學申請輔導"
+  tagline = "電影配樂碩士留學申請・音樂研究所升學輔導"
   keywords = ["音樂研究所", "非科班考音樂研究所", "音樂系升學", "理論作曲", "和聲學", "對位法", "樂曲分析", "應用音樂", "數位音樂編曲", "電影配樂留學", "音樂碩士留學"]
   image = "/images/blog/ef292ea0f9-image.png"
   location = "新北市板橋區"
-  heroTitle = "非科班，也能考上音樂研究所與音樂系"
-  heroSub = "和聲・對位・樂曲分析・理論作曲・數位音樂編曲・電影配樂留學，1998 年成立至今，陪伴上百位學員圓夢。"
+  heroTitle = "申請海外電影配樂碩士，從作品集開始"
+  heroSub = "Film Scoring 碩士班留學申請預備課程：進階和聲、配樂風格寫作、電腦記譜到數位管弦樂製作，一步步完成申請作品集。1998 年成立，也輔導非科班考國內音樂研究所與音樂系。"
   # LINE 官方帳號「加好友」網址（lin.ee/...）。留空時，底部按鈕改連到「聯絡與交通」頁。
   line = "https://lin.ee/XOWrNHg"
   oldBlog = "https://learnmusic-tw.blogspot.com/"

@@ -7,6 +7,7 @@
       {{ range $g.items }}{{ if reflect.IsMap . }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ with index $byURL . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}{{ end }}
     </div></div>{{ end }}
   {{ end }}
+  <span class="nav-social">{{ with site.Params.line }}<a class="nav-ico ico-line" href="{{ . }}" rel="noopener" aria-label="LINE 官方帳號">LINE</a>{{ end }}{{ with site.Params.facebook }}<a class="nav-ico ico-fb" href="{{ . }}" rel="noopener" aria-label="Facebook 粉絲團">f</a>{{ end }}</span>
 </div></nav>
 <script>
 (function(){

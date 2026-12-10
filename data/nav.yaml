@@ -57,8 +57,9 @@ groups:
   - title: 聯絡與諮詢
     cta: true   # 右側醒目樣式
     items:
-      - { name: 💬 LINE 諮詢, url: "https://lin.ee/XOWrNHg" }
+      - { name: 音樂創作碩士班預備課程面談與諮詢, url: "/p/blog-page_30.html" }
+      - { name: 一般課程線上/電話諮詢, url: "/p/consult.html" }
+      - { name: 💬 LINE 官方帳號, url: "https://lin.ee/XOWrNHg" }
       - /p/blog-page_7681.html
       - /p/blog-page_11.html
-      - { name: 音樂創作碩士班預備課程面談與諮詢, url: "/p/blog-page_30.html" }
       - { name: Facebook 粉絲專頁, url: "https://www.facebook.com/learnmusic.fans" }

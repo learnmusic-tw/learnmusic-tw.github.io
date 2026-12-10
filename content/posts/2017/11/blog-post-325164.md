@@ -26,17 +26,17 @@ blogger_id: "8500312470803325164"
 
 Learnmusic 的師資介紹在此：
 
-</p/blog-page_10.html>
+[師資與環境](/p/blog-page_10.html)
 
 Learnmusic 的最新課程費用在此：  
 
-</p/learnmusic.html>
+[課程種類與費用](/p/learnmusic.html)
 
   
 Learnmusic 考大學應用音樂相關科系的課程說明在此：
 
-</p/blog-page_25.html>
+[考大學應用音樂、數位音樂、流行音樂升學課程](/p/blog-page_25.html)
 
 Learnmusic 考碩士班應用音樂的相關課程說明在此：
 
-</p/blog-page_3640.html>
+[數位音樂創作與編曲](/p/blog-page_3640.html)

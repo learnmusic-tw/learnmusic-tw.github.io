@@ -10,4 +10,4 @@ blogger_id: "2292885966423100871"
 
 課程費用請參考這裡：
 
-</p/learnmusic.html>
+[課程種類與費用](/p/learnmusic.html)

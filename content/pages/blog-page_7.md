@@ -3,11 +3,10 @@ title: "爵士和聲"
 date: 2016-09-11T17:12:00.000-07:00
 lastmod: 2016-09-11T17:12:09.583-07:00
 url: "/p/blog-page_7.html"
-weight: 14
 ---
 **課程說明：**  
 
-本課程內容探討爵士和聲的相關理論，課程架構以 Berklee 最新出版的 The Berklee Book of Jazz Harmony （作者：Joe Mulholland & Tom Hojnacki) 為藍本所進行的延伸（<https://www.amazon.com/Berklee-Book-Harmony-Online-Audio/dp/0876391420>），並解釋古典和聲系統與爵士和聲系統之異同，讓學習者徹底瞭解不同和聲系統所得到的相異特性，藉此使作曲的學習者得以在古典和聲、爵士和聲系統中尋找自己想要的聲音。（正統西方和聲與爵士和聲之異同可參考此篇：</2016/01/vs.html>）  
+本課程內容探討爵士和聲的相關理論，課程架構以 Berklee 最新出版的 The Berklee Book of Jazz Harmony （作者：Joe Mulholland & Tom Hojnacki) 為藍本所進行的延伸（<https://www.amazon.com/Berklee-Book-Harmony-Online-Audio/dp/0876391420>），並解釋古典和聲系統與爵士和聲系統之異同，讓學習者徹底瞭解不同和聲系統所得到的相異特性，藉此使作曲的學習者得以在古典和聲、爵士和聲系統中尋找自己想要的聲音。（正統西方和聲與爵士和聲之異同可參考此篇：[西方傳統和聲 v.s. 爵士和聲](/2016/01/vs.html)）  
 
 **課程特色：**  
 

@@ -87,3 +87,21 @@ for e in pages:
 
 json.dump(IMGMAP, open(os.path.join(OUT, 'scripts/imgmap.json'), 'w'), indent=1)
 print(len(posts), 'posts', len(pages), 'pages', len(IMGMAP), 'images')
+
+# --- Post-pass: turn relative autolinks like </p/faq.html> (invalid in Markdown)
+# into [頁面標題](/p/faq.html) links, using each target's title.
+import glob as _g
+titles = {'/': 'Learnmusic 首頁'}
+for f in _g.glob(os.path.join(OUT, 'content/**/*.md'), recursive=True):
+    s = open(f).read()
+    mu = re.search(r'^url: "([^"]+)"', s, re.M); mt = re.search(r'^title: (".*")$', s, re.M)
+    if mu and mt: titles[mu.group(1)] = json.loads(mt.group(1))
+def _fix(m):
+    u = m.group(1); base = u.split('#')[0].split('?')[0]
+    return '[%s](%s)' % (titles.get(base, u).replace('[', '［').replace(']', '］'), u)
+n = 0
+for f in _g.glob(os.path.join(OUT, 'content/**/*.md'), recursive=True):
+    s = open(f).read()
+    s2, k = re.subn(r'<(/(?:[^<>\s]*\.html[^<>\s]*|search/[^<>\s]*)?)>', _fix, s)
+    if k: open(f, 'w').write(s2); n += k
+print('fixed relative links:', n)

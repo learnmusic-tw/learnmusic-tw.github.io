@@ -85,6 +85,42 @@ function tone(midi, when = 0, vel = 1) {
   });
 }
 
+
+// 曲目（皆為公版古典／傳統曲，簡化改編）。格式：音名:拍數，和弦用 + 連接，R 為休止。
+const SONGS = {
+  twinkle: { bpm: 112, score:
+    'C3+C4:1 C4:1 E3+G4:1 G4:1 F3+A4:1 A4:1 E3+G4:2 D3+F4:1 F4:1 C3+E4:1 E4:1 G2+D4:1 D4:1 C3+C4:2 ' +
+    'C3+G4:1 G4:1 F3+F4:1 F4:1 C3+E4:1 E4:1 G2+D4:2 C3+G4:1 G4:1 F3+F4:1 F4:1 C3+E4:1 E4:1 G2+D4:2 ' +
+    'C3+C4:1 C4:1 E3+G4:1 G4:1 F3+A4:1 A4:1 E3+G4:2 D3+F4:1 F4:1 C3+E4:1 E4:1 G2+D4:1 D4:1 C3+G3+C4:3' },
+  joy: { bpm: 120, score:
+    'C3+E4:1 E4:1 F4:1 G4:1 G2+G4:1 F4:1 E4:1 D4:1 C3+C4:1 C4:1 D4:1 E4:1 G2+E4:1.5 D4:0.5 D4:2 ' +
+    'C3+E4:1 E4:1 F4:1 G4:1 G2+G4:1 F4:1 E4:1 D4:1 C3+C4:1 C4:1 D4:1 E4:1 G2+D4:1.5 C4:0.5 C3+G3+C4:3' },
+  elise: { bpm: 132, score:
+    'E5:0.5 D#5:0.5 E5:0.5 D#5:0.5 E5:0.5 B4:0.5 D5:0.5 C5:0.5 A2+A4:1 E3:0.5 A3:0.5 C4:0.5 E4:0.5 A4:0.5 ' +
+    'E2+B4:1 E3:0.5 G#3:0.5 E4:0.5 G#4:0.5 B4:0.5 A2+C5:1 E3:0.5 A3:0.5 E4:0.5 ' +
+    'E5:0.5 D#5:0.5 E5:0.5 D#5:0.5 E5:0.5 B4:0.5 D5:0.5 C5:0.5 A2+A4:1 E3:0.5 A3:0.5 C4:0.5 E4:0.5 A4:0.5 ' +
+    'E2+B4:1 E3:0.5 G#3:0.5 E4:0.5 C5:0.5 B4:0.5 A2+A4:2' },
+  bach: { bpm: 76, arp: [
+    'C4 E4 G4 C5 E5', 'C4 D4 A4 D5 F5', 'B3 D4 G4 D5 F5', 'C4 E4 G4 C5 E5',
+    'C4 E4 A4 E5 A5', 'C4 D4 F#4 A4 D5', 'B3 D4 G4 D5 G5', 'B3 C4 E4 G4 C5',
+    'A3 C4 E4 G4 C5', 'D3 A3 D4 F#4 C5', 'G3 B3 D4 G4 B4'], end: 'C3+G3+C4+E4+G4+C5:4' },
+};
+function midiOf(n) {
+  const m = /^([A-G])(#|b)?(-?\d)$/.exec(n); if (!m) return null;
+  return 12 * (Number(m[3]) + 1) + { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }[m[1]] + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0);
+}
+function parseScore(song) {
+  const ev = []; let t = 0;
+  const push = (tok) => { const [ns, d] = tok.split(':'); const dur = Number(d);
+    if (ns !== 'R') ev.push({ t, notes: ns.split('+').map(midiOf), dur }); t += dur; };
+  if (song.arp) {
+    for (const bar of song.arp) { const n = bar.split(' ');
+      for (let r = 0; r < 2; r++) [0, 1, 2, 3, 4, 2, 3, 4].forEach((i) => push(n[i] + ':0.25')); }
+    song.end.split(' ').forEach(push);
+  } else song.score.trim().split(/\s+/).forEach(push);
+  return { ev, total: t };
+}
+
 export function init(stage) {
   const canvas = document.createElement('canvas');
   canvas.className = 'piano-canvas';
@@ -122,6 +158,8 @@ export function init(stage) {
   const ivory = new THREE.MeshStandardMaterial({ color: 0xf7f3ea, roughness: 0.35 });
   const ebony = new THREE.MeshPhysicalMaterial({ color: 0x0b0b0c, roughness: 0.3, clearcoat: 0.6 });
   const pressedM = new THREE.MeshStandardMaterial({ color: 0xf0c060, roughness: 0.3, emissive: 0x8a5a10, emissiveIntensity: 0.6 });
+  const ivoryHL = new THREE.MeshStandardMaterial({ color: 0xfff0cc, roughness: 0.35, emissive: 0x6b4a10, emissiveIntensity: 0.35 });
+  const ebonyHL = new THREE.MeshPhysicalMaterial({ color: 0x3a2a12, roughness: 0.3, clearcoat: 0.6, emissive: 0x2a1a04, emissiveIntensity: 0.5 });
   const felt = new THREE.MeshStandardMaterial({ color: 0x7a1530, roughness: 0.95 });
 
   const turn = new THREE.Group(); scene.add(turn);
@@ -243,14 +281,59 @@ export function init(stage) {
     tone(m, when, vel);
     setTimeout(() => { k.material = pressedM; k.userData.t = hold; pressed.add(k); }, when * 1000);
   }
-  const map = { a: 60, w: 61, s: 62, e: 63, d: 64, f: 65, t: 66, g: 67, y: 68, h: 69, u: 70, j: 71, k: 72 };
+  // 電腦鍵盤：白鍵 A S D F G H J K L ;，黑鍵（半音）W E T Y U O P；Z／X 切換八度
+  const map = { a: 0, w: 1, s: 2, e: 3, d: 4, f: 5, t: 6, g: 7, y: 8, h: 9, u: 10, j: 11, k: 12, o: 13, l: 14, p: 15, ';': 16 };
+  const NAMES = ['C', 'C♯', 'D', 'D♯', 'E', 'F', 'F♯', 'G', 'G♯', 'A', 'A♯', 'B'];
+  const nm = (m) => NAMES[m % 12] + (Math.floor(m / 12) - 1);
+  let oct = 0;
+  const label = stage.parentElement.querySelector('.oct-label');
+  function setOct(o) {
+    oct = Math.max(-3, Math.min(2, o));
+    const lo = 60 + oct * 12, hi = lo + 16;
+    for (const [m, k] of keys) {
+      const isB = [1, 3, 6, 8, 10].includes(m % 12), inR = m >= lo && m <= hi;
+      k.userData.base = inR ? (isB ? ebonyHL : ivoryHL) : (isB ? ebony : ivory);
+      if (!pressed.has(k)) k.material = k.userData.base;
+    }
+    if (label) label.textContent = nm(lo) + '–' + nm(hi);
+    if (typeof buildStrip === 'function' && strip) buildStrip();
+    stage.parentElement.querySelectorAll('[data-oct]').forEach((b) => { b.disabled = (b.dataset.oct < 0 && oct <= -3) || (b.dataset.oct > 0 && oct >= 2); });
+  }
+  // 觸控琴鍵（手機、平板也能彈；與 3D 琴鍵同步）
+  const strip = document.createElement('div'); strip.className = 'piano-keys'; strip.setAttribute('aria-label', '觸控琴鍵');
+  stage.after(strip);
+  const octBox = stage.querySelector('.piano-oct'); if (octBox) strip.after(octBox);
+  function buildStrip() {
+    const lo = 60 + oct * 12; strip.innerHTML = ''; let w = 0;
+    const whites = [], blacks = [];
+    for (let m = lo; m <= lo + 16; m++) {
+      const isB = [1, 3, 6, 8, 10].includes(m % 12);
+      const b = document.createElement('button'); b.type = 'button'; b.dataset.m = m;
+      b.className = isB ? 'pk b' : 'pk w'; b.setAttribute('aria-label', nm(m));
+      if (isB) { b.style.left = 'calc(' + (w / 10 * 100) + '% - 3.2%)'; blacks.push(b); }
+      else { if (m % 12 === 0) b.textContent = nm(m); whites.push(b); w++; }
+    }
+    whites.concat(blacks).forEach((b) => strip.appendChild(b));
+  }
+  const held = new Map();
+  strip.addEventListener('pointerdown', (e) => {
+    const b = e.target.closest('.pk'); if (!b) return; e.preventDefault();
+    press(Number(b.dataset.m)); b.classList.add('on'); held.set(e.pointerId, b);
+  });
+  const release = (e) => { const b = held.get(e.pointerId); if (b) { b.classList.remove('on'); held.delete(e.pointerId); } };
+  strip.addEventListener('pointerup', release); strip.addEventListener('pointercancel', release); strip.addEventListener('pointerleave', release);
+  stage.parentElement.querySelectorAll('[data-oct]').forEach((b) => b.addEventListener('click', () => setOct(oct + Number(b.dataset.oct))));
+  setOct(0);
   let kbActive = false;
   new IntersectionObserver((en) => { kbActive = en[0].isIntersecting; }).observe(stage);
   window.addEventListener('keydown', (e) => {
     if (!kbActive || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
     const tag = (document.activeElement && document.activeElement.tagName) || '';
     if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;
-    const m = map[e.key.toLowerCase()]; if (m) press(m);
+    const c = e.key.toLowerCase();
+    if (c === 'z') { setOct(oct - 1); return; }
+    if (c === 'x') { setOct(oct + 1); return; }
+    if (c in map) { press(60 + oct * 12 + map[c]); e.preventDefault(); }
   });
 
   // 終止式 I–IV–V–I（C 大調）
@@ -258,6 +341,18 @@ export function init(stage) {
   function cadence() {
     chords.forEach((c, i) => c.forEach((m) => press(m, 0.8, 0.7, i * 0.95)));
   }
+
+  // 曲目播放
+  let timers = [], playing = null, onEnd = null;
+  function stopSong() { timers.forEach(clearTimeout); timers = []; playing = null; if (onEnd) { const f = onEnd; onEnd = null; f(); } }
+  function playSong(id, done) {
+    stopSong(); const song = SONGS[id]; if (!song) return;
+    audio(); const { ev, total } = parseScore(song), spb = 60 / song.bpm;
+    playing = id; onEnd = done || null;
+    ev.forEach((e) => timers.push(setTimeout(() => e.notes.forEach((m) => press(m, Math.max(0.12, e.dur * spb * 0.8), 0.6)), e.t * spb * 1000)));
+    timers.push(setTimeout(stopSong, (total * spb + 1.2) * 1000));
+  }
+  function toggleSong(id, done) { if (playing === id) { stopSong(); return false; } playSong(id, done); return true; }
 
   // 捲動開蓋
   let lidT = 0, lidA = 0;
@@ -289,5 +384,5 @@ export function init(stage) {
   }
   requestAnimationFrame(loop);
   stage.classList.remove('loading'); stage.classList.add('live');
-  return { cadence, press };
+  return { cadence, press, playSong, stopSong, toggleSong };
 }

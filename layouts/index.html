@@ -21,14 +21,24 @@
     <div class="piano-copy">
       <p class="eyebrow">互動體驗</p>
       <h2 id="piano-t">彈一下，聽見和聲的力量</h2>
-      <p>拖曳可以旋轉鋼琴，點琴鍵就能彈奏；用電腦鍵盤 <kbd>A</kbd>～<kbd>K</kbd> 也能彈出一個八度。往下捲動，琴蓋會慢慢打開。</p>
+      <p>拖曳可以旋轉鋼琴，點琴鍵（白鍵、黑鍵都可以）就能彈奏。用電腦鍵盤也能彈：<kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> 是白鍵，上一排 <kbd>W</kbd> <kbd>E</kbd> <kbd>T</kbd> <kbd>Y</kbd> <kbd>U</kbd> <kbd>O</kbd> <kbd>P</kbd> 是半音（黑鍵）；按 <kbd>Z</kbd>／<kbd>X</kbd> 或鋼琴下方的按鈕切換八度，可彈奏的範圍會在琴鍵上發亮。往下捲動，琴蓋會慢慢打開。</p>
+      <p>用手機或平板時，按「載入 3D 鋼琴」後，下方會出現大顆的觸控琴鍵（可以同時按和弦）。如果聽不到聲音，請先關閉手機的靜音模式。</p>
       <p>按下方按鈕，聽聽 <a href="/p/blog-page_7675.html">和聲學</a> 第一堂課就會學到的 I–IV–V–I 正格終止式。</p>
       <p><button type="button" class="btn gold piano-cadence">▶ 播放 I–IV–V–I 終止式</button></p>
+      <div class="piano-songs"><label for="song-select">自動演奏</label>
+        <select id="song-select" class="song-select">
+          <option value="bach">巴哈：C 大調前奏曲（BWV 846）</option>
+          <option value="elise">貝多芬：給愛麗絲</option>
+          <option value="joy">貝多芬：歡樂頌</option>
+          <option value="twinkle">小星星（莫札特變奏曲主題）</option>
+        </select>
+        <button type="button" class="btn ghost-light song-play">▶ 播放</button></div>
     </div>
-    <div class="piano-stage" data-module="{{ "js/piano3d.js" | relURL }}?v=1">
+    <div class="piano-stage" data-module="{{ "js/piano3d.js" | relURL }}?v=4">
       <img class="piano-poster" src="{{ "images/site/piano3d.jpg" | relURL }}" alt="3D 三角鋼琴" width="1200" height="800" loading="lazy">
       <button type="button" class="piano-load">▶ 載入 3D 鋼琴</button>
       <span class="piano-hint">拖曳旋轉・點琴鍵彈奏</span>
+      <div class="piano-oct"><button type="button" data-oct="-1" aria-label="降低八度">◀ 低八度</button><span class="oct-label" aria-live="polite">C4–E5</span><button type="button" data-oct="1" aria-label="升高八度">高八度 ▶</button></div>
     </div>
   </div>
 </section>

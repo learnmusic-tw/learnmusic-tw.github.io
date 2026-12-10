@@ -137,6 +137,14 @@
       return loading;
     }
     var cad = document.querySelector('.piano-cadence');
+    var sp = document.querySelector('.song-play'), sel = document.querySelector('.song-select');
+    if (sp && sel) {
+      var reset = function () { sp.textContent = '▶ 播放'; };
+      sp.addEventListener('click', function () {
+        load().then(function (api) { sp.textContent = api.toggleSong(sel.value, reset) ? '■ 停止' : '▶ 播放'; }).catch(function () {});
+      });
+      sel.addEventListener('change', function () { if (loading) loading.then(function (api) { api.stopSong(); }); reset(); });
+    }
     if (cad) cad.addEventListener('click', function () { load().then(function (api) { api.cadence(); }).catch(function () {}); });
     if (!gl) stage.classList.add('nogl');
     if (btn) btn.addEventListener('click', function () { load().catch(function () {}); });

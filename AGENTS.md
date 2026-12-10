@@ -15,7 +15,7 @@
 | `data/results.yaml` | 首頁「學員錄取成果」數字與卡片（新增錄取時放最上面） |
 | `hugo.toml` 的 `heroTitle`/`heroSub`/`line` | 首頁大標語、副標、LINE 官方帳號加好友網址 |
 | `static/images/` | 圖片（舊站圖片在 `static/images/blog/`） |
-| `layouts/`、`static/css/site.css` | 版型與樣式 |
+| `layouts/`、`assets/css/site.css` | 版型與樣式 |
 | `hugo.toml` | 網站名稱、描述、網址等設定 |
 | `_archive/blogger/` | 舊 Blogger 原始匯出資料（僅供參考，不要修改） |
 | `scripts/blogger_convert.py` | 當初從 Blogger 轉換的程式（**不要再執行**，會覆蓋之後所有修改） |

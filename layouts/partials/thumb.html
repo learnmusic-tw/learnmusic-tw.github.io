@@ -1,4 +1,5 @@
 {{- $img := "" -}}
-{{- with findRE `/images/blog/[^"' >]+` .Content 1 }}{{ $img = index . 0 }}{{ end -}}
-{{- if $img -}}<img src="{{ $img | relURL }}" alt="{{ .Title }}" loading="lazy">
+{{- with findRE `/images/blog/[^"' >]+` .Content 1 }}{{ $img = index . 0 | relURL }}{{ end -}}
+{{- if not $img }}{{ with findRESubmatch `youtube\s+([\w-]{6,})` .RawContent 1 }}{{ $img = printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" (index (index . 0) 1) }}{{ end }}{{ end -}}
+{{- if $img -}}<img src="{{ $img }}" alt="{{ .Title }}" loading="lazy">
 {{- else -}}<div class="thumb-ph"><span>{{ index (.Params.categories | default (slice "Learnmusic")) 0 }}</span></div>{{- end -}}

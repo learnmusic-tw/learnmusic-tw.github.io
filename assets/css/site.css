@@ -169,3 +169,45 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
  .home .post-cards,.cards.courses{grid-template-columns:1fr}
  .fgrid{grid-template-columns:1fr}
 }
+/* ===== Round 3: 3D／動態特效 ===== */
+.hero-full{position:relative;overflow:hidden;isolation:isolate}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;z-index:-3;opacity:0;transition:opacity 1.2s}
+.hero-video.ready{opacity:1}
+.hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(8,12,30,.88) 0%,rgba(8,12,30,.6) 45%,rgba(8,12,30,.1) 75%)}
+.fx-wave{position:absolute;left:0;top:0;width:62%;height:100%;z-index:-1;pointer-events:none;opacity:.9;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent);mask-image:linear-gradient(90deg,#000 55%,transparent)}
+.hero-full>.wrap{position:relative;z-index:1}
+@media (max-width:860px){.fx-wave{width:100%;opacity:.55}}
+/* 捲動進場：立體翻入 */
+.fx-on .rv{opacity:0;transform:perspective(900px) rotateX(28deg) translateY(36px);transform-origin:50% 100%;transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.fx-on .rv.in{opacity:1;transform:none}
+.fx-on .card.rv.in{transition:opacity .7s ease,transform .25s ease-out,box-shadow .2s}
+.home .card{position:relative;transform-style:preserve-3d;will-change:transform}
+.home a.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,236,190,.45),transparent 55%);opacity:0;transition:opacity .2s}
+.home a.card:hover::after{opacity:1}
+/* 飄浮音符 */
+.has-notes,.piano-sec{position:relative;overflow:hidden}
+.has-notes>.wrap,.piano-sec>.wrap{position:relative;z-index:1}
+.notes-layer{position:absolute;inset:0;pointer-events:none;z-index:0}
+.notes-layer span{position:absolute;color:var(--accent);opacity:.1;animation:noteFloat 12s ease-in-out infinite;font-family:"Noto Serif TC",serif}
+.piano-sec .notes-layer span{color:var(--gold);opacity:.16}
+@keyframes noteFloat{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(14px,-26px) rotate(8deg)}}
+/* 3D 鋼琴區 */
+.piano-sec{background:radial-gradient(ellipse at 70% 60%,#25305a 0%,#121833 45%,#0a0d1d 100%);color:#e9e4f2;padding:64px 0}
+.piano-sec::before{content:"";position:absolute;left:0;right:0;top:50%;height:64px;transform:translateY(-50%);background:repeating-linear-gradient(180deg,rgba(200,164,90,.14) 0 1px,transparent 1px 16px);pointer-events:none}
+.piano-grid{display:grid;grid-template-columns:5fr 7fr;gap:32px;align-items:center}
+.piano-copy .eyebrow{color:var(--gold);font-weight:700;letter-spacing:.12em;margin:0}
+.piano-copy h2{color:#fff;font-size:clamp(1.6rem,3vw,2.2rem);margin:.2em 0 .5em}
+.piano-copy a{color:#f0d9a6}
+.piano-copy kbd{background:#fff;color:#222;border-radius:4px;padding:0 6px;font-size:.85em;box-shadow:0 2px 0 #999}
+.piano-stage{position:relative;aspect-ratio:3/2;border-radius:18px;overflow:hidden}
+.piano-stage .piano-canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+.piano-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s}
+.piano-stage.live .piano-poster,.piano-stage.live .piano-load{opacity:0;pointer-events:none}
+.piano-load{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);border:0;border-radius:999px;padding:10px 22px;font-weight:700;background:rgba(255,255,255,.92);color:#2b1a0e;cursor:pointer;transition:opacity .3s}
+.piano-stage.loading .piano-load::after{content:"…"}
+.piano-stage.nogl .piano-load,.piano-stage.failed .piano-load{display:none}
+.piano-hint{position:absolute;right:14px;top:12px;font-size:.8rem;color:rgba(255,255,255,.7);opacity:0;transition:opacity .4s}
+.piano-stage.live .piano-hint{opacity:1}
+@media (min-width:861px) and (hover:hover){.fx-on:not(.fx-reduce) .piano-load{display:none}}
+@media (max-width:860px){.piano-grid{grid-template-columns:1fr}.piano-sec{padding:44px 0}}
+@media (prefers-reduced-motion:reduce){.notes-layer{display:none}.hero-video{display:none}}

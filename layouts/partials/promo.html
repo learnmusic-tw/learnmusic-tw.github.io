@@ -1,6 +1,6 @@
 {{ with site.Data.promo }}
 <div class="promo-bg" aria-label="主力課程">
-  {{ range $i, $p := . }}<a class="promo-word{{ if eq $i 0 }} on{{ end }}" href="{{ .url }}" tabindex="-1"><span class="w">{{ .word }}</span><span class="s">{{ .sub }}</span></a>{{ end }}
+  {{ range $i, $p := . }}<a class="promo-word{{ if eq $i 0 }} on{{ end }}" href="{{ .url }}" tabindex="-1"><span class="t">{{ .tag }}</span><span class="w">{{ .word }}</span><span class="s">{{ .sub }} →</span></a>{{ end }}
 </div>
 <script>
 (function(){

@@ -1,4 +1,4 @@
-# 首頁主視覺背景上的半透明大字（主力課程），每次開首頁隨機起始，約 6 秒淡入淡出輪替。
-- { word: "Film Scoring", sub: "電影配樂碩士留學", url: /p/film-scoring.html }
-- { word: "鋼琴主修", sub: "Piano Major", url: /p/piano-major.html }
-- { word: "應用音樂", sub: "Applied Music", url: /p/blog-page_25.html }
+# 首頁主視覺背景上的半透明大字（三種主力課程），每次開首頁隨機起始，約 6 秒滑入輪替。
+- { word: "Film Scoring", sub: "Film Scoring 碩士留學申請預備課程", tag: "國外", url: /p/film-scoring.html }
+- { word: "鋼琴主修", sub: "鋼琴主修課程", tag: "國內升學", url: /p/piano-major.html }
+- { word: "應用音樂", sub: "國內應用音樂考碩士班、考大學課程", tag: "國內升學", url: /p/blog-page_25.html }

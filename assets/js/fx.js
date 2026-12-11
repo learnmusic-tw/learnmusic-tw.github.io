@@ -7,6 +7,26 @@
   document.documentElement.classList.add('fx-on');
   if (reduce) document.documentElement.classList.add('fx-reduce');
 
+  /* ---------- 音訊解鎖：Safari／iOS 只允許在使用者操作的「當下」啟動聲音，
+     所以在任何點擊、觸控、按鍵時同步建立並喚醒 AudioContext，給 3D 鋼琴共用 ---------- */
+  function unlockAudio() {
+    try {
+      if (navigator.audioSession) navigator.audioSession.type = 'playback'; // iOS 17+：靜音模式下仍可發聲
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      var ac = window.__lmAudio || (window.__lmAudio = new AC());
+      if (ac.state !== 'running') {
+        ac.resume();
+        var b = ac.createBuffer(1, 1, 22050), src = ac.createBufferSource();
+        src.buffer = b; src.connect(ac.destination); src.start(0);
+      }
+    } catch (e) {}
+  }
+  ['pointerdown', 'touchend', 'mousedown', 'click', 'keydown'].forEach(function (t) {
+    document.addEventListener(t, function (e) {
+      if (t === 'keydown' || (e.target.closest && e.target.closest('.piano-sec'))) unlockAudio();
+    }, true);
+  });
+
   /* ---------- 1. 主視覺循環影片（桌機才載入） ---------- */
   var vid = document.querySelector('.hero-video');
   if (vid && desktop && !reduce && !saveData) {

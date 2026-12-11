@@ -63,12 +63,12 @@ function scoreTexture() {
 let actx, master;
 function audio() {
   if (!actx) {
-    actx = new (window.AudioContext || window.webkitAudioContext)();
+    actx = window.__lmAudio || (window.__lmAudio = new (window.AudioContext || window.webkitAudioContext)());
     master = actx.createGain(); master.gain.value = 0.22;
     const lp = actx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 5200;
     master.connect(lp); lp.connect(actx.destination);
   }
-  if (actx.state === 'suspended') actx.resume();
+  if (actx.state !== 'running') actx.resume();
   return actx;
 }
 function tone(midi, when = 0, vel = 1) {

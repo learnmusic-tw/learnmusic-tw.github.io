@@ -5,6 +5,7 @@
 {{- $desc := .Description | default (cond .IsPage (.Summary | plainify | truncate 120) site.Params.description) -}}
 {{- $img := site.Params.image -}}
 {{- with .Content }}{{ with findRE `/images/blog/[^"' >]+` . 1 }}{{ $img = index . 0 }}{{ end }}{{ end -}}
+{{- with .Params.image }}{{ $img = . }}{{ end -}}
 {{- $kw := slice -}}{{- range .Params.categories }}{{ $kw = $kw | append . }}{{ end -}}
 {{- range .Params.tags }}{{ $kw = $kw | append (replaceRE `^\d+\s*` "" .) }}{{ end -}}
 {{- $kw = $kw | append site.Params.keywords | uniq -}}

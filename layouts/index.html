@@ -13,6 +13,7 @@
     <p class="hero-static"><a class="btn ghost-light" href="/p/blog-page_30.html">音樂創作碩士升學面談</a> {{ with site.Params.line }}<a class="btn line-btn" href="{{ . }}" rel="noopener">💬 LINE 課程諮詢</a>{{ end }} <a class="btn fb-btn" href="{{ site.Params.facebook }}" rel="noopener">Facebook 粉絲專頁</a></p>
   </div>
 </section>
+<section class="recent wrap" aria-labelledby="recent-t"><h2 id="recent-t" class="recent-t">🆕 最近更新</h2><ul class="recent-list">{{ range first 3 (where site.RegularPages "Section" "posts").ByDate.Reverse }}<li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006/01/02" }}</time>{{ with .Params.categories }}<span class="recent-cat">{{ index . 0 }}</span>{{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul><a class="recent-more" href="/posts/">所有文章 →</a></section>
 <section class="sec wrap"><h2 class="sec-t">學員錄取成果</h2><p class="sec-s">個別班學員回報的真實錄取紀錄，多數為非科班背景。</p>{{ partial "results.html" . }}</section>
 <section class="sec piano-sec" aria-labelledby="piano-t"><div class="notes-layer" aria-hidden="true"></div>
   <div class="wrap piano-grid">

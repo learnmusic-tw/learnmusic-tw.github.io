@@ -331,3 +331,14 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .line-modal .lm-close{position:absolute;top:8px;right:12px;border:0;background:none;font-size:1.8rem;line-height:1;cursor:pointer;color:#777}
 .hero-since{font-size:.9rem;opacity:.85;letter-spacing:.08em;margin:0 0 12px}.hero-dots{margin-bottom:6px}
 .small-note{font-size:.85rem;color:var(--muted);margin:6px 0 16px}
+/* ===== Homepage recent posts strip ===== */
+.recent{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 20px;margin-top:-28px;position:relative;z-index:2;box-shadow:0 8px 24px rgba(90,18,41,.08)}
+.recent-t{font-size:1rem;margin:0;color:var(--accent-d);white-space:nowrap}
+.recent-list{list-style:none;margin:0;padding:0;flex:1;min-width:0;display:grid;gap:6px}
+.recent-list li{display:flex;gap:10px;align-items:baseline;min-width:0;font-size:.93rem}
+.recent-list time{color:var(--muted);font-size:.82rem;white-space:nowrap}
+.recent-cat{background:#f3ece4;color:var(--accent-d);font-size:.75rem;border-radius:999px;padding:1px 8px;white-space:nowrap}
+.recent-list a{color:var(--fg);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.recent-list a:hover{color:var(--accent);text-decoration:underline}
+.recent-more{font-size:.88rem;font-weight:700;color:var(--accent);white-space:nowrap}
+@media (max-width:760px){.recent{margin-top:16px;padding:12px 14px}.recent-list li{flex-wrap:wrap;gap:4px 8px}.recent-list a{white-space:normal}}

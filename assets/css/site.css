@@ -341,4 +341,4 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(90,18,41,.12
 .recent-list a{color:var(--fg);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .recent-list a:hover{color:var(--accent);text-decoration:underline}
 .recent-more{font-size:.88rem;font-weight:700;color:var(--accent);white-space:nowrap}
-@media (max-width:760px){.recent{margin-top:16px;padding:12px 14px}.recent-list li{flex-wrap:wrap;gap:4px 8px}.recent-list a{white-space:normal}}
+@media (max-width:760px){.recent{margin-top:16px;padding:12px 14px;flex-direction:column;align-items:stretch}.recent-more{align-self:flex-end}.recent-list li{flex-wrap:wrap;gap:4px 8px}.recent-list a{white-space:normal}}

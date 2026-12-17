@@ -31,11 +31,13 @@ description: "本中心提供升國高中音樂班、大學音樂系共同科目
 ## 使用書目
   
 ## 和聲學
-和聲與聲部導進（Harmony and Voice Leading) / 張己任翻譯  
+Harmony and Voice Leading / Edward Aldwell & Carl Schachter  
+中文譯本：和聲與聲部導進 / 張己任翻譯  
   
   
 ## 對位法
-對位法 - 古典聲樂複音音樂教本 / 游昌發校訂、翻譯  
+Counterpoint: The Polyphonic Vocal Style of the Sixteenth Century / Knud Jeppesen  
+中文譯本：對位法 - 古典聲樂複音音樂教本 / 游昌發校訂、翻譯  
   
   
 ## 曲式學

@@ -21,7 +21,7 @@ groups:
     items:
       - { name: Film Scoring 留學（主力課程）, url: "/p/film-scoring.html" }
       - /p/applied-music.html
-      - /p/blog-page.html
+      - { name: 理論作曲主修（主力課程）, url: "/p/blog-page.html" }
       - /p/blog-page_3640.html
       - /p/blog-page_26.html
       - /p/blog-page_6.html

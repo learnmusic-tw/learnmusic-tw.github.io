@@ -14,10 +14,11 @@
   price: 個別班 2500/hr，雙人班每人 1500/hr
   url: /p/blog-page_19.html
 - icon: "✍️"
+  badge: 主力課程
   title: 理論作曲主修
   desc: 進階和聲、對位、風格寫作與作品輔導，由留美作曲博士授課。
-  audience: 考作曲組研究所或大學
-  price: 個別班 2500/hr
+  audience: 考作曲組研究所或大學音樂系
+  price: 碩士班 2500/hr，大學部 1500/hr
   url: /p/blog-page.html
 - icon: "🎧"
   title: 數位音樂編曲・電子音樂

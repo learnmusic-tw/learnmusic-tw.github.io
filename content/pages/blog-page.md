@@ -39,11 +39,11 @@ description: "本中心提供升國高中音樂班、大學音樂系共同科目
   
   
 ## 曲式學
-Form in Tonal Music / Douglas Green （目前無中文翻譯，本中心課程備有中文講義。)  
+Form in Tonal Music / Douglas Green  
   
   
 ## 樂曲分析
-A Guide to Musical Analysis / Nicholas Cook  (本中心備有中文講義。）  
+A Guide to Musical Analysis / Nicholas Cook  
   
   
 <strong>現代音樂：</strong>Materials and Techniques of Twentieth-Century Music / Kostka  

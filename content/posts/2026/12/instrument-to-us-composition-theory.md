@@ -1,7 +1,7 @@
 ---
 title: "樂器主修轉申美國理論作曲碩博士：可行性、優缺點、學校、電子音樂與課程方向"
 date: 2026-12-17T18:00:00+08:00
-description: "大學念樂器主修，能不能轉申請美國作曲或音樂理論碩士、博士班？本文依各校官網整理 Eastman、密西根、印第安納、西北、普林斯頓、UCSD、德州奧斯汀、耶魯的申請要求與課程內容，並介紹電子音樂／電腦音樂研究所方向，分析轉主修的優缺點，並討論 AI 對作曲生涯的影響與因應之道。"
+description: "大學念樂器主修，能不能轉申請美國作曲或音樂理論碩士、博士班？本文依各校官網整理 Eastman、密西根、印第安納、西北、普林斯頓、UCSD、德州奧斯汀、北德州、耶魯的申請要求與課程內容，並介紹電子音樂／電腦音樂研究所方向，分析轉主修的優缺點，並討論 AI 對作曲生涯的影響與因應之道。"
 image: "/images/2026/instrument-to-composition-usa.jpg"
 tags: ["08 音樂碩士班留學申請", "03 音樂系的出路"]
 categories: ["留學申請", "研究所升學", "音樂生涯漫談"]
@@ -20,6 +20,7 @@ categories: ["留學申請", "研究所升學", "音樂生涯漫談"]
 
 - **Eastman 音樂院**要求 3 到 4 首代表作品，並要「所有大學階段修課成績單」，沒有寫明必須是作曲學士。
 - **西北大學（Northwestern）作曲博士**只要求繳交「每一所就讀過的大專院校」成績單，同樣沒有設定前一個學位必須是作曲。
+- **北德州大學（University of North Texas）作曲碩博士**官網直接寫明：沒有作曲學位的申請者，需要證明配器法、電子／電腦音樂等領域的能力，而且這些能力「可以在新生訓練時鑑定」，不一定要先補修課程。這等於明白告訴非作曲本科生：可以申請，但基本功要到位。
 - **德州大學奧斯汀分校（UT Austin）作曲碩士**沒有列出先修課程，但期待學生具備「完整的音樂理論與音樂史基礎」，入學後另有診斷考試。
 
 換句話說，大學主修是什麼不是重點，**作品夠不夠成熟才是重點**。樂器主修的同學只要能在一到兩年內寫出 3 到 5 首有份量、編制多元的作品，並且有錄音，就能跟作曲本科生站在同一條起跑線上。
@@ -67,11 +68,13 @@ categories: ["留學申請", "研究所升學", "音樂生涯漫談"]
 | [Princeton University](https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/music-composition) | PhD（5 年） | — | 約 3 首作品（建議用個人網站呈現），寫作樣本可選繳，不收 GRE |
 | [UC San Diego](https://catalog.ucsd.edu/curric/MUS-gr.html) | PhD（另有電腦音樂方向） | — | 3 份器樂作品樂譜（至少一首傳統器樂寫法）、作品表、至少兩份寫作樣本；免 GRE |
 | [UT Austin](https://music.utexas.edu/apply/composition-mm-composition) | MM、DMA | — | 3–5 首不同編制作品，至少一首大型合奏或較長室內樂；入學後有診斷考試 |
+| [University of North Texas](https://music.unt.edu/composition/graduate-application-information.html) | MA、PhD（音樂學位，作曲組） | [MA、PhD（理論組）](https://music.unt.edu/admissions/graduate-degree-specific.html) | 作曲 3 首代表作品樂譜＋3 首錄音（至少兩首與樂譜對應）、作品履歷、學術寫作樣本；初審通過者到校面試。理論組繳學術寫作樣本並面試。入學須考研究所分級考試（Graduate Placement Examinations） |
 | [Yale University](https://music.yale.edu/how-apply) | 音樂院（MM、MMA、DMA 等） | [研究所 PhD](https://gsas.yale.edu/programs-of-study/music) | 作曲 2–3 首近作，樂譜＋錄音，通過初審者到校面試 30 分鐘；理論 PhD 需寫作樣本，博士生通常全額資助 |
 
 幾個提醒：
 
 - 表中「—」表示本文沒有查證該校此學位，不代表學校沒有開設。
+- 北德州的 GRE 規定兩個官方頁面說法不同：作曲組申請頁仍列 GRE，音樂學院研究所申請頁則寫已不再要求，申請前請直接向系上確認。
 - 作曲與理論在很多學校是同一個系，但申請材料完全不同，**不能用作曲作品集申請理論組**，反之亦然。
 - 獎學金差異很大。耶魯音樂院官網提到全額學費獎學金與生活津貼，耶魯研究所的音樂博士生「通常全額資助」；其他學校多半要看助教缺額與個人表現。
 
@@ -84,6 +87,7 @@ categories: ["留學申請", "研究所升學", "音樂生涯漫談"]
 | [Indiana University Jacobs](https://music.indiana.edu/admissions/auditions/computer-music-comp.html) | 電腦音樂作曲 MM | 3–4 首原創作品，至少一首使用電子；附錄音或演出影片、樂譜、patch 等技術文件與作品年表；面試約 30 分鐘並有簡短聽力測驗 |
 | [Peabody Institute（約翰霍普金斯）](https://peabody.jhu.edu/academics/instruments-areas-of-study/computer-music/auditions) | 電腦音樂 MM（作曲、演奏、研究／技術三組） | 作曲組繳交含電腦音樂的作品集；**演奏組準備一整場獨奏會，曲目要包含電腦音樂作品**；研究組繳交專題報告或研究論文 |
 | [Stanford CCRMA](https://ccrma.stanford.edu/academics/masters) | MA／MST（音樂、科學與科技），[博士](https://ccrma.stanford.edu/academics/phd)為電腦音樂理論與聲學 | 碩士兩年、至少 45 學分，課程橫跨作曲、電腦科學、工程與神經科學；鼓勵附上專題報告或發表論文 |
+| [University of North Texas CEMI](https://music.unt.edu/cemi/index.html) | 作曲組 MA、PhD（電子音樂中心） | 實驗音樂與跨媒體中心（CEMI）隸屬作曲組，1963 年成立，有四間錄音室與跨媒體劇場；作曲博士 60 學分、約 4 年，課程把音樂科技與原聲作曲整合，包含電腦音樂專題、跨媒體表演藝術 |
 | [UC San Diego](https://catalog.ucsd.edu/curric/MUS-gr.html) | 博士班電腦音樂方向 | 附上過去的論文、演出、跨媒體作品或程式等成果 |
 | [NYU Steinhardt](https://steinhardt.nyu.edu/degree/mm-music-technology) | 音樂科技 MM | 40–45 學分，可專攻錄音製作、遊戲音效、聲學與訊號處理、音樂認知、電子與電腦音樂、影視配樂；須修一門演奏類課程並完成碩士論文 |
 | [Columbia Computer Music Center](https://cmc.music.columbia.edu/content/info-applicants) | 音樂 PhD、DMA，以及聲音藝術 MFA | 電腦音樂中心本身不頒學位，博士申請走研究所（GSAS），聲音藝術 MFA 由藝術學院辦理 |
@@ -141,7 +145,7 @@ categories: ["留學申請", "研究所升學", "音樂生涯漫談"]
 
 - **申請前 18–24 個月**：補強和聲、對位、曲析與配器，開始寫第一批作品；理論組同學開始練習英文分析寫作。
 - **申請前 12 個月**：確定 3 到 5 首主力作品（至少一首大型合奏或較長的室內樂），安排錄音；理論組完成主要分析論文。
-- **申請前 6 個月**：確定學校名單、聯絡老師、準備英文自傳與推薦信，各校截止日多在 12 月初到中旬（例如印第安納 12 月 1 日、UCSD 12 月 4 日、耶魯研究所 12 月 15 日、普林斯頓 12 月 21 日，以當年度官網為準）。
+- **申請前 6 個月**：確定學校名單、聯絡老師、準備英文自傳與推薦信，各校截止日多在 12 月初到中旬（例如印第安納 12 月 1 日、北德州 12 月第一個星期一、UCSD 12 月 4 日、耶魯研究所 12 月 15 日、普林斯頓 12 月 21 日，以當年度官網為準）。
 - **1–3 月**：面試與試奏，面試常會被問到作品的創作理念與分析。
 
 本中心的作曲老師為留美作曲博士、資深應用音樂作曲家，可以協助從理論補強、作品集創作到申請文件的整體規劃。歡迎先到[理論作曲](/p/blog-page.html)課程頁了解課程，或預約[音樂創作碩士班預備課程面談與諮詢](/p/blog-page_30.html)，也可以參考[非科班音樂碩士班留學申請 FAQ](/p/faq_21.html)。

@@ -2,7 +2,7 @@
 title: "從 1998 年到今天：Learnmusic 陪音樂考生走過的路"
 date: 2026-12-25T22:00:00+08:00
 description: "Learnmusic 成立於 1998 年，從非科班考音樂研究所的第一批文章，到遠距課程、電影配樂留學與 AI 時代的音樂創作，回頭看看這些年我們和考生一起走過的路。文末附四大主力課程，並祝 116 學年度考生金榜題名。"
-tags: ["01 音樂教學甘苦談"]
+tags: ["02 非科班考音樂系所"]
 categories: ["音樂生涯漫談", "研究所升學"]
 image: /images/2026/learnmusic-review-video.jpg
 ---

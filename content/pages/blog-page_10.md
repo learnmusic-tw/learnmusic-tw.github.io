@@ -20,6 +20,8 @@ description: "師資介紹 研究所考試音樂理論共同科目、升大學�
 其曾於多項國內外作曲比賽獲獎，包括美國 VOC 作曲比賽首獎、台灣音樂中心國際作曲大賽獲獎、中正文化中心「聽見台灣的聲音」管弦樂徵曲比賽獲選由國家交響樂團演出、國立台灣交響樂團管弦樂作曲比賽獲獎、教育部文藝創作獎等。其作品曾演出於英、法、德、美、日、義大利、瑞士、古巴等地。除了活躍於音樂學術圈之外，其也具有豐富的跨界音樂、配樂製作經歷，曾參與華邦電子、立傑電子、清蔚科技、領航動感科技有限公司、巨馳科技、八達創新科技公司、丞燕國際股份有限公司、文創技研、瑞助營造、Good TV 電視台、藝視創意影像公司等專案之配樂，並多次參與藝文界的舞蹈配樂製作、以及各類動畫、微電影之委託配樂及數位編曲。 其數位音樂、應用音樂代表作品如下：  
   
 
+<strong>作品集創作年份：2007–2016 年</strong>
+
 <iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/259481987&color=ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false" width="100%" height="400" loading="lazy" allowfullscreen></iframe>
 
   

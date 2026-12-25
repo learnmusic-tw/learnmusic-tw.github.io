@@ -3,6 +3,7 @@ title: "五所電影配樂碩士班最新課程比較：Jacobs、Columbia Colleg
 date: 2026-12-24T01:00:00+08:00
 lastmod: 2026-12-25T01:00:00+08:00
 description: "依各校官網整理印第安納大學 Jacobs、Columbia College Chicago、紐約大學 NYU Steinhardt、南加大 USC Thornton 與 Berklee 西班牙瓦倫西亞校區電影配樂碩士班的最新課程、學分、修業時間與申請要求，並逐一查證是否開設 AI 相關課程，提供台灣學生選校與準備作品集的參考。"
+image: "/images/2026/film-scoring-masters-og.jpg"
 tags: ["08 音樂碩士班留學申請"]
 categories: ["留學申請", "研究所升學"]
 ---

@@ -1,11 +1,12 @@
 # 「學習影片」專區。新影片加在對應主題 items 的最上面；首頁會顯示 latest 清單的前 4 支。
 # 標題請與 YouTube 上的影片標題一致。
-latest: [UxbpJ2cNJpY, D-66Mfe5w_k, b9TIKg5Nlko, GsFbf-tqEgE]
+latest: [3uY2Nw2rNos, UxbpJ2cNJpY, D-66Mfe5w_k, b9TIKg5Nlko]
 topics:
   - id: ai
     title: AI 音樂創作
     desc: Suno、AIVA 等 AI 工具如何成為作曲的夥伴，以及作曲家在 AI 時代的新思維。
     items:
+      - { id: 3uY2Nw2rNos, ep: "16", title: "AI 時代念作曲有出路嗎？" }
       - { id: AVg8S-Zqid4, ep: "03", title: "AI 音樂創作：AIVA 實用指南" }
       - { id: plhEbSmSn9E, ep: "02", title: "從 AI 新奇玩具到創作夥伴 Suno AI v5 與 Suno Studio" }
       - { id: wwq6jisvWzo, ep: "01", title: "Suno AI：你的即時共同作曲家？" }

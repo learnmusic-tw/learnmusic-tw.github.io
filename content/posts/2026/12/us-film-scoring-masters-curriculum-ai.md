@@ -1,13 +1,13 @@
 ---
 title: "五所電影配樂碩士班最新課程比較：Jacobs、Columbia College Chicago、NYU、USC、Berklee 西班牙校區，有開 AI 課嗎？"
 date: 2026-12-24T01:00:00+08:00
-lastmod: 2026-12-25T01:00:00+08:00
+lastmod: 2026-12-26T19:00:00+08:00
 description: "依各校官網整理印第安納大學 Jacobs、Columbia College Chicago、紐約大學 NYU Steinhardt、南加大 USC Thornton 與 Berklee 西班牙瓦倫西亞校區電影配樂碩士班的最新課程、學分、修業時間與申請要求，並逐一查證是否開設 AI 相關課程，提供台灣學生選校與準備作品集的參考。"
 image: "/images/2026/film-scoring-masters-og.jpg"
 tags: ["08 音樂碩士班留學申請"]
 categories: ["留學申請", "研究所升學"]
 ---
-<p class="callout">本文依各校官方網站與課程手冊整理，查閱日期為 2026 年 12 月 24 日至 25 日。課程與申請規定每年可能調整，<strong>申請前請一定再回到官網確認</strong>。</p>
+<p class="callout">本文依各校官方網站與課程手冊整理，查閱日期為 2026 年 12 月 24 日至 26 日。課程與申請規定每年可能調整，<strong>申請前請一定再回到官網確認</strong>。</p>
 
 想出國念[電影配樂碩士](/p/film-scoring.html)，選校時有兩個問題值得先弄清楚：各校現在到底在教什麼？AI 這麼紅，學校有沒有開 AI 課？
 
@@ -176,13 +176,21 @@ Berklee 也公布了 [AI 指導原則](https://www.berklee.edu/about/ai-machine-
 | --- | --- | --- |
 | [Jacobs](https://www.music.indiana.edu/admissions/auditions/music-scoring.html) | 12 月 1 日（已截止） | 兩件以上樂譜或影音作品，至少兩段是影像或遊戲配樂，總長不超過 12 分鐘。初審通過後面試，考簡短聽力，並在兩天內為指定影片完成配樂 |
 | [Columbia College Chicago](https://colum.edu/admissions/requirements/graduate) | 2027 年 1 月 6 日 | 近兩年內的四首原創作品，總長不超過 12 分鐘：一首配合影像、兩首原聲編制附總譜、兩首使用 DAW（可重疊）。另需兩封推薦信與 500–800 字自述 |
-| [NYU](https://steinhardt.nyu.edu/degree/mm-music-theory-and-composition-screen-scoring/how-apply) | 1 月 15 日 | 三至四首原創並自行配器的作品，附樂譜與錄音。另需兩分鐘內的自我介紹影片與兩封推薦信，不需 GRE |
+| [NYU](https://steinhardt.nyu.edu/degree/mm-music-theory-and-composition-screen-scoring/how-apply) | 1 月 15 日（秋季班；春季班見下方說明） | 三至四首原創並自行配器的作品，附樂譜與錄音。另需兩分鐘內的自我介紹影片與兩封推薦信，不需 GRE |
 | [USC](https://music.usc.edu/admission/appreqs/screen-scoring-graduate/) | 12 月 1 日（已截止） | 三份完整總譜，加上三段配合影像的作品，影片總長 5–9 分鐘。另需兩至三分鐘未照稿的自我介紹影片與一至三封推薦信，並須會 Pro Tools |
 | [Berklee 瓦倫西亞](https://valencia.berklee.edu/graduate-admissions/entrance-requirements) | [1 月 15 日（一般）、3 月 10 日（延長）](https://valencia.berklee.edu/graduate-admissions/application-deadlines) | 三首配合影像的原創作品，每首最長 2 分鐘，各附樂譜；沒有配樂經驗者可用現成影片片段。另需三分鐘內的自我介紹影片、400–500 字自述與一封推薦信 |
 
 英文成績方面，[Jacobs 音樂碩士](https://music.indiana.edu/admissions/how-to-apply/international.html)最低為托福 iBT 84（新制 4.5）、雅思 6.5 或 Duolingo 115；[Columbia College Chicago](https://www.colum.edu/admissions/requirements/international/graduate) 建議為 2026 年 1 月 21 日以前的托福 iBT 90（新制 5）、雅思 7 或 Duolingo 115。[Berklee 瓦倫西亞](https://valencia.berklee.edu/graduate-admissions/how-to-apply)的配樂碩士要求較高，為托福 100（2026 年 1 月 21 日後的新制 5）、雅思 7.5 或 Duolingo 130。NYU 與 USC 請依官網的英語能力規定確認。
 
 Berklee 官網的截止日只寫月日、沒有標示年份，送件前請再確認。它的提早申請（11 月 1 日）已過；一般申請的獎學金截止日是 2 月 1 日，延長申請則與報名同為 3 月 10 日。
+
+### NYU 還有春季班嗎？
+
+過去準備申請時，NYU 常被當成少數可以在一月入學的選擇，送件時間大約在前一年 10 月初。不過 [NYU 配樂碩士的申請頁](https://steinhardt.nyu.edu/degree/mm-music-theory-and-composition-screen-scoring/how-apply)目前**只列出秋季入學，截止日為 1 月 15 日**，[學程介紹](https://steinhardt.nyu.edu/degree/mm-music-theory-and-composition-screen-scoring)的入學時間也只寫秋季。
+
+容易誤會的是，申請頁的放榜說明仍提到「春季入學者約 11 月下旬起通知」。同校音樂會作曲碩士的申請頁也有同樣的說明，而且一樣只列秋季截止日，所以這比較像學院共用的文字，不能當作配樂碩士有開春季班的依據。
+
+想在一月入學的同學，請先寫信向 NYU 確認當年度是否招收春季班；在得到答覆以前，建議以秋季班的 1 月 15 日來安排作品集與托福時程。
 
 ### 作品集可以用 AI 嗎？
 
